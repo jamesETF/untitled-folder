@@ -23,7 +23,7 @@ color_coat: Chocolate and Tan
 age_weeks: 5
 dob: 2026-10-27
 ready_date: 2026-12-22
-estimated_adult_weight_lbs: "25-28"
+estimated_adult_weight_lbs: "19-24"
 price: 0
 status: available
 microchipped: true
@@ -1194,7 +1194,7 @@ html, body {
         <span class="luna-hero__stat-label">Gender</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">~25-28 lbs</span>
+        <span class="luna-hero__stat-value">~19-24 lbs</span>
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
@@ -1565,7 +1565,7 @@ html, body {
               <li><strong>Color:</strong> Chocolate and Tan</li>
               <li><strong>Eye Color:</strong> Blue-Gray</li>
               <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready late December)</li>
-              <li><strong>Estimated Adult Weight:</strong> 25-28 lbs</li>
+              <li><strong>Estimated Adult Weight:</strong> 19-24 lbs</li>
               <li><strong>Date of Birth:</strong> October 27, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
@@ -1826,7 +1826,7 @@ block_title="false"
     { "@type": "PropertyValue", "name": "Gender", "value": "Male" },
     { "@type": "PropertyValue", "name": "Color/Coat", "value": "Chocolate and Tan" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
-    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "25-28 lbs" },
+    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "19-24 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Yes" },
     { "@type": "PropertyValue", "name": "AKC Papers", "value": "Yes" }
   ],
