@@ -1,9 +1,9 @@
 ---
-title: Faline
-description: Meet Faline, a blue fawn French Bulldog girl with tall ears, a smoky blue muzzle and tan brows — spirited, cheeky and tender-hearted.
-subtitle: Blue Fawn Frenchie Faline
+title: Dodger
+description: Meet Dodger, a blue fawn French Bulldog boy with blue eyes, a warm fawn face and a soft blue coat — confident, charming and a born adventurer.
+subtitle: Blue Fawn Frenchie Dodger
 width: full
-image: /uploads/french-bulldog-puppies/faline/faline-1.webp
+image: /uploads/french-bulldog-puppies/dodger/dodger-1.webp
 topics: [Our Puppies, "Blue Fawn French Bulldog"]
 
 navbar:
@@ -14,22 +14,22 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/faline
+permalink: /french-bulldog-puppies/dodger
 hubspotneeded: true
 chat: true
 
-gender: Female
+gender: Male
 color_coat: Blue Fawn
-age_weeks: 9
-dob: 2026-09-04
-ready_date: 2026-10-30
-estimated_adult_weight_lbs: "22-25"
+age_weeks: 6
+dob: 2026-10-19
+ready_date: 2026-12-14
+estimated_adult_weight_lbs: "25-28"
 price: 0
 status: available
 microchipped: true
 akc_papers: true
 parents: ""
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 ---
 
 
@@ -432,7 +432,7 @@ html, body {
     grid-row: auto;
   }
 }
-/* Faline only: 1 hero + 10 thumbs in two columns of five (desktop). Phone keeps the single column. */
+/* Dodger: 1 hero + 9 thumbs in two columns (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
   .luna-gallery.luna-gallery--split {
     grid-template-columns: 2fr 1fr 1fr;
@@ -441,6 +441,9 @@ html, body {
   }
   .luna-gallery--split .luna-gallery__img {
     object-position: center 30%;
+  }
+  .luna-gallery--split .luna-gallery__item:last-child:nth-child(even) {
+    grid-column: span 2;
   }
 }
 .luna-gallery__img {
@@ -1161,10 +1164,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Faline hero">
+<section class="luna-hero" aria-label="Dodger hero">
   <img
-    src="/uploads/french-bulldog-puppies/faline/faline-1.webp"
-    alt="Faline, a Blue Fawn French Bulldog puppy with blue-grey eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/dodger/dodger-1.webp"
+    alt="Dodger, a Blue Fawn French Bulldog puppy with blue eyes available from Ethical Frenchie"
     class="luna-hero__img"
     fetchpriority="high"
     width="1200"
@@ -1173,29 +1176,29 @@ html, body {
   <div class="luna-hero__gradient" aria-hidden="true"></div>
   <div class="luna-hero__content">
     <div class="luna-hero__text">
-      <span class="luna-status luna-status--available">
+      <span class="luna-status luna-status--available ef-ready">
         <span class="luna-status__dot" aria-hidden="true"></span>
-        Ready to Come Home
+        {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Faline!</h1>
+      <h1 class="luna-hero__name">Hi, I'm Dodger!</h1>
       <p class="luna-hero__breed">Blue Fawn French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">9 Weeks</span>
+        <span class="luna-hero__stat-value">6 Weeks</span>
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">Female</span>
+        <span class="luna-hero__stat-value">Male</span>
         <span class="luna-hero__stat-label">Gender</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">~22-25 lbs</span>
+        <span class="luna-hero__stat-value">~25-28 lbs</span>
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">Ready Now</span>
+        <span class="luna-hero__stat-value">{% include puppy-ready.html mode="stat" %}</span>
         <span class="luna-hero__stat-label">Ready</span>
       </div>
     </div>
@@ -1208,13 +1211,13 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Faline">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Dodger">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9794;&#65039;</span> Male</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Fawn</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 9 Weeks Old</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Grey Eyes</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> Ready to Come Home</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 6 Weeks Old</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue Eyes</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> {% include puppy-ready.html mode="plain" %}</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128272;</span> Microchipped</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128220;</span> AKC Registered</li>
     </ul>
@@ -1272,14 +1275,14 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Faline's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Dodger's photos">
   <div class="luna-container luna-reveal">
     <div class="luna-gallery luna-gallery--split" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/faline/faline-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-1.webp"
-          alt="Faline the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-1.webp"
+          alt="Dodger the French Bulldog - Photo 1"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1290,11 +1293,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-2.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-2.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-2.webp"
-          alt="Faline the French Bulldog - Photo 2"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-2.webp"
+          alt="Dodger the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1305,11 +1308,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-3.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-3.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-3.webp"
-          alt="Faline the French Bulldog - Photo 3"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-3.webp"
+          alt="Dodger the French Bulldog - Photo 3"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1320,11 +1323,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-4.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-4.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-4.webp"
-          alt="Faline the French Bulldog - Photo 4"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-4.webp"
+          alt="Dodger the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1335,11 +1338,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-5.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-5.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-5.webp"
-          alt="Faline the French Bulldog - Photo 5"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-5.webp"
+          alt="Dodger the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1350,11 +1353,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-6.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-6.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-6.webp"
-          alt="Faline the French Bulldog - Photo 6"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-6.webp"
+          alt="Dodger the French Bulldog - Photo 6"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1365,11 +1368,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-7.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-7.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-7.webp"
-          alt="Faline the French Bulldog - Photo 7"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-7.webp"
+          alt="Dodger the French Bulldog - Photo 7"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1380,11 +1383,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-8.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-8.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-8.webp"
-          alt="Faline the French Bulldog - Photo 8"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-8.webp"
+          alt="Dodger the French Bulldog - Photo 8"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1395,11 +1398,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-9.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-9.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-9.webp"
-          alt="Faline the French Bulldog - Photo 9"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-9.webp"
+          alt="Dodger the French Bulldog - Photo 9"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1410,26 +1413,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-10.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/dodger/dodger-10.webp" class="luna-gallery__item" data-caption="Dodger - Blue Fawn French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-10.webp"
-          alt="Faline the French Bulldog - Photo 10"
-          class="luna-gallery__img"
-          data-uk-img
-          loading="lazy"
-        >
-        <div class="luna-gallery__overlay" aria-hidden="true">
-          <div class="luna-gallery__zoom">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-          </div>
-        </div>
-      </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-11.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
-        <img
-          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-11.webp"
-          alt="Faline the French Bulldog - Photo 11"
+          data-src="/uploads/french-bulldog-puppies/dodger/dodger-10.webp"
+          alt="Dodger the French Bulldog - Photo 10"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1448,27 +1436,27 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Faline">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Dodger">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Faline</span>
+        <span class="luna-eyebrow--accent">Meet Dodger</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like the young doe who teased a shy Bambi into play, Faline treats every patch of grass as an open invitation to a game.</p>
+          <p class="luna-personality__quote">Like the streetwise charmer from Oliver &amp; Company, Dodger strolls into every room like he owns the place, and somehow everyone ends up agreeing.</p>
           <div class="luna-personality__body">
-            <p>Named for the bold little doe from Disney's Bambi, Faline is <strong>spirited, cheeky and tender-hearted</strong>. She invents her own games of chase, darts off to make sure you're following, and once she has decided she's won, she circles back to lean against your ankles.</p>
-            <p>She even looks the part. Her <strong>blue fawn coat</strong> is the soft tan of a young deer, washed with smoky blue-grey along her back and shoulders, with a blue-grey muzzle and nose, tan brows and cheeks, and a pale cream chest. Her big upright ears are pink inside and swivel toward every rustle in the grass, and her blue-grey eyes give her a soft, thoughtful look. She's neat and compact, built for quick little sprints.</p>
-            <p>Playful outdoors and gentle indoors, Faline is the puppy who turns an ordinary backyard into a meadow worth exploring. She is <strong>ready to come home now</strong>.</p>
+            <p>Named for the cool, confident charmer from Disney's Oliver &amp; Company, Dodger is <strong>confident, charming and adventurous</strong>. He noses through every toy in the pile, picks a favorite, and carries it off with the swagger of a pup who knows he's adorable.</p>
+            <p>His coat is a <strong>soft blue fawn</strong>: a warm fawn face, chest and legs with a smooth blue-gray coat across his back, a smoky blue mask and tall ears. His <strong>blue eyes</strong> complete a look that's as cool as his namesake.</p>
+            <p>Confident, charming and adventurous, Dodger is a one-of-a-kind boy who's ready to steal your heart. He will be <strong>ready to come home in mid December</strong>.</p>
           </div>
           <div class="luna-traits">
-            <span class="luna-trait">&#129420; Spirited</span>
-            <span class="luna-trait">&#128584; Cheeky</span>
-            <span class="luna-trait">&#127811; Light-footed</span>
-            <span class="luna-trait">&#127807; Outdoorsy</span>
-            <span class="luna-trait">&#128158; Devoted</span>
-            <span class="luna-trait">&#129293; Tender</span>
+            <span class="luna-trait">&#128526; Confident</span>
+            <span class="luna-trait">&#10024; Charming</span>
+            <span class="luna-trait">&#129517; Adventurous</span>
+            <span class="luna-trait">&#129528; Playful</span>
+            <span class="luna-trait">&#128269; Curious</span>
+            <span class="luna-trait">&#128151; Loving</span>
           </div>
         </div>
       </div>
@@ -1477,9 +1465,9 @@ html, body {
       <div class="luna-reveal luna-reveal-delay-2">
         <span class="luna-eyebrow--accent">Investment</span>
         <div class="luna-price">
-          <span class="luna-status luna-status--available" style="margin-bottom:8px;">
+          <span class="luna-status luna-status--available ef-ready" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
-            Ready to Come Home
+            {% include puppy-ready.html %}
           </span>
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>
@@ -1497,7 +1485,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Faline — Apply Now
+            Reserve Dodger — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1525,11 +1513,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Faline's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Dodger's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Faline's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Dodger's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1543,7 +1531,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Faline has been thoroughly examined by a licensed veterinarian and comes with a clean bill of health.</p>
+            <p>Dodger will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1567,10 +1555,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Spirited, cheeky and tender-hearted — a blue fawn girl who starts the game of chase and ends it curled up beside you</li>
-              <li><strong>Ideal Home:</strong> An active family or couple with a yard or a park nearby, who want a playful partner outside and a soft one on the couch</li>
+              <li><strong>Personality:</strong> Confident, charming and adventurous — a blue fawn boy who treats every room like a new neighborhood</li>
+              <li><strong>Ideal Home:</strong> A family who'll enjoy a little swagger, city apartment or suburb, with walks and plenty of toys</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate to lively — loves a good run through the grass, then settles happily at your side</li>
+              <li><strong>Energy Level:</strong> Moderate to lively — a busy explorer who winds down into a snuggly napper</li>
             </ul>
           </div>
         </div>
@@ -1588,12 +1576,12 @@ html, body {
           <div class="luna-accordion__body-inner">
             <ul>
               <li><strong>Breed:</strong> French Bulldog</li>
-              <li><strong>Gender:</strong> Female</li>
+              <li><strong>Gender:</strong> Male</li>
               <li><strong>Color:</strong> Blue Fawn</li>
-              <li><strong>Eye Color:</strong> Blue-Grey</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready now)</li>
-              <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
-              <li><strong>Date of Birth:</strong> September 4, 2026</li>
+              <li><strong>Eye Color:</strong> Blue</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
+              <li><strong>Estimated Adult Weight:</strong> 25-28 lbs</li>
+              <li><strong>Date of Birth:</strong> October 19, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1613,7 +1601,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Faline (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Dodger (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1677,11 +1665,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Faline">
+<section class="luna-final-cta luna-section" aria-label="Apply for Dodger">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Faline Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Faline is ready to come home now — start your application today and take the first step toward bringing Faline home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Dodger Before He's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Dodger will be ready to come home in mid December — start your application today and take the first step toward bringing Dodger home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1710,11 +1698,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Faline">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Dodger">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Faline">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Dodger">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1832,36 +1820,35 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Faline - Blue Fawn French Bulldog Puppy",
-  "description": "Meet Faline, a blue fawn French Bulldog girl with tall ears, a smoky blue muzzle and tan brows — spirited, cheeky and tender-hearted.",
+  "name": "Dodger - Blue Fawn French Bulldog Puppy",
+  "description": "Meet Dodger, a blue fawn French Bulldog boy with blue eyes, a warm fawn face and a soft blue coat — confident, charming and a born adventurer.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-4.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-5.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-6.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-7.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-8.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-9.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-10.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-11.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-6.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-7.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-8.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-9.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/dodger/dodger-10.webp"
   ],
-  "sku": "faline-2026",
+  "sku": "dodger-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Breed", "value": "French Bulldog" },
-    { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
+    { "@type": "PropertyValue", "name": "Gender", "value": "Male" },
     { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue Fawn" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
-    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "22-25 lbs" },
+    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "25-28 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Yes" },
     { "@type": "PropertyValue", "name": "AKC Papers", "value": "Yes" }
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/faline",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/dodger",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",

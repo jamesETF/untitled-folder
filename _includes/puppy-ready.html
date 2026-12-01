@@ -1,0 +1,35 @@
+{%- comment -%}
+Go-home wording for a puppy page, from page.ready_date (= dob + 8 weeks). Decided at BUILD time.
+  mode="pill"  (default) status pill text: "Ready to go home Dec 7" / "Ready to go home now".
+               While the holiday theme is on (html.ef-holiday-home, up to site.holiday.home_by) a pup
+               whose ready_date is on or before home_by shows "Home for Christmas · Ready Dec 7"
+               instead (CSS in _includes/holiday/head.html), so it switches off by itself.
+  mode="plain" quick-info pill: same as pill, without the holiday variant.
+  mode="stat"  hero stat value: "Dec 7" / "Now".
+The pill's wrapper span carries class "ef-ready" so the old holiday ::after "for Christmas" skips it.
+{%- endcomment -%}
+{%- assign _mode = include.mode | default: "pill" -%}
+{%- assign _today = site.time | date: '%Y-%m-%d' -%}
+{%- if page.ready_date -%}
+{%- assign _ready = page.ready_date | date: '%Y-%m-%d' -%}
+{%- assign _short = page.ready_date | date: '%b %-d' -%}
+{%- else -%}
+{%- assign _ready = _today -%}
+{%- endif -%}
+{%- if _ready > _today -%}
+{%- assign _when = _short -%}{%- assign _stat = _short -%}
+{%- else -%}
+{%- assign _when = 'now' -%}{%- assign _stat = 'Now' -%}
+{%- endif -%}
+{%- if _mode == "stat" -%}
+{{ _stat }}
+{%- elsif _mode == "plain" -%}
+Ready to go home {{ _when }}
+{%- else -%}
+{%- assign _home_by = site.holiday.home_by | default: '' -%}
+{%- if site.holiday.enabled and _home_by != '' and _ready <= _home_by -%}
+<span class="ef-ready__plain">Ready to go home {{ _when }}</span><span class="ef-ready__xmas">Home for Christmas &middot; Ready {{ _when }}</span>
+{%- else -%}
+Ready to go home {{ _when }}
+{%- endif -%}
+{%- endif -%}
