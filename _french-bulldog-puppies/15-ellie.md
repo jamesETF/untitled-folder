@@ -1176,9 +1176,9 @@ html, body {
   <div class="luna-hero__gradient" aria-hidden="true"></div>
   <div class="luna-hero__content">
     <div class="luna-hero__text">
-      <span class="luna-status luna-status--available">
+      <span class="luna-status luna-status--available ef-ready">
         <span class="luna-status__dot" aria-hidden="true"></span>
-        Yours in 2 Weeks
+        {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
       <h1 class="luna-hero__name">Hi, I'm Ellie!</h1>
@@ -1198,8 +1198,8 @@ html, body {
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">2 Weeks</span>
-        <span class="luna-hero__stat-label">Ready In</span>
+        <span class="luna-hero__stat-value">{% include puppy-ready.html mode="stat" %}</span>
+        <span class="luna-hero__stat-label">Ready</span>
       </div>
     </div>
   </div>
@@ -1217,7 +1217,7 @@ html, body {
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Fawn Merle</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 6 Weeks Old</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> Yours in 2 Weeks</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> {% include puppy-ready.html mode="plain" %}</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128272;</span> Microchipped</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128220;</span> AKC Registered</li>
     </ul>
@@ -1435,9 +1435,9 @@ html, body {
       <div class="luna-reveal luna-reveal-delay-2">
         <span class="luna-eyebrow--accent">Investment</span>
         <div class="luna-price">
-          <span class="luna-status luna-status--available" style="margin-bottom:8px;">
+          <span class="luna-status luna-status--available ef-ready" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
-            Yours in 2 Weeks
+            {% include puppy-ready.html %}
           </span>
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>

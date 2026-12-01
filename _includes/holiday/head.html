@@ -82,6 +82,10 @@ html.ef-holiday-home .ef-status-badge--available{max-width:calc(100% - 20px);box
 @media(max-width:339px){
   html.ef-holiday-home .ef-status-badge__holiday{display:none}
 }
-html.ef-holiday-home .luna-status--available::after{content:"for Christmas"}
+html.ef-holiday-home .luna-status--available:not(.ef-ready)::after{content:"for Christmas"}
+/* Puppy pages: go-home pill from _includes/puppy-ready.html ("Home for Christmas · Ready Dec 7") */
+.ef-ready__xmas{display:none}
+html.ef-holiday-home .ef-ready__xmas{display:inline}
+html.ef-holiday-home .ef-ready__plain{display:none}
 @media print{.ef-hb,.ef-snow{display:none!important}}
 </style>
