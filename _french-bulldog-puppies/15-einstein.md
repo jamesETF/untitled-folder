@@ -1263,7 +1263,7 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <section class="luna-section" style="background: var(--luna-bg);" aria-label="Einstein's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery" style="grid-template-rows: 1fr 1fr 1fr;" data-uk-lightbox="animation: slide">
+    <div class="luna-gallery" style="grid-template-rows: repeat(5, 1fr);" data-uk-lightbox="animation: slide">
       <a href="/uploads/french-bulldog-puppies/einstein/einstein-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Einstein - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
@@ -1314,6 +1314,36 @@ html, body {
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
           data-src="/uploads/french-bulldog-puppies/einstein/einstein-4.webp"
           alt="Einstein the French Bulldog - Photo 4"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/einstein/einstein-5.webp" class="luna-gallery__item" data-caption="Einstein by the Christmas tree">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/einstein/einstein-5.webp"
+          alt="Einstein by the Christmas tree"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/einstein/einstein-6.webp" class="luna-gallery__item" data-caption="Einstein by the Christmas tree">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/einstein/einstein-6.webp"
+          alt="Einstein by the Christmas tree"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1722,7 +1752,9 @@ block_title="false"
     "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-1.webp",
     "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-2.webp",
     "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-4.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/einstein/einstein-6.webp"
   ],
   "sku": "einstein-2026",
   "productionDate": "{{ page.dob }}",

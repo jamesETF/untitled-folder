@@ -1263,7 +1263,7 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <section class="luna-section" style="background: var(--luna-bg);" aria-label="Marty's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery" data-uk-lightbox="animation: slide">
+    <div class="luna-gallery" style="grid-template-rows: repeat(4, 1fr);" data-uk-lightbox="animation: slide">
       <a href="/uploads/french-bulldog-puppies/marty/marty-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Marty - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
@@ -1299,6 +1299,36 @@ html, body {
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
           data-src="/uploads/french-bulldog-puppies/marty/marty-3.webp"
           alt="Marty the French Bulldog - Photo 3"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/marty/marty-4.webp" class="luna-gallery__item" data-caption="Marty by the Christmas tree">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/marty/marty-4.webp"
+          alt="Marty by the Christmas tree"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/marty/marty-5.webp" class="luna-gallery__item" data-caption="Marty by the Christmas tree">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/marty/marty-5.webp"
+          alt="Marty by the Christmas tree"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1706,7 +1736,9 @@ block_title="false"
   "image": [
     "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-1.webp",
     "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-3.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/marty/marty-5.webp"
   ],
   "sku": "marty-2026",
   "productionDate": "{{ page.dob }}",
