@@ -20,9 +20,9 @@ chat: true
 
 gender: Female
 color_coat: Blue Merle
-age_weeks: 0  # PLACEHOLDER: DOB pending from the breeder (Dec 1, 2026)
-dob:  # PLACEHOLDER: DOB pending, YYYY-MM-DD
-ready_date:  # PLACEHOLDER: DOB + 8 weeks
+age_weeks: 6
+dob: 2026-10-15
+ready_date: 2026-12-10
 estimated_adult_weight_lbs: "22-25"
 price: 0
 status: available
@@ -1164,7 +1164,7 @@ html, body {
     <div class="luna-hero__text">
       <span class="luna-status luna-status--available">
         <span class="luna-status__dot" aria-hidden="true"></span>
-        [READY DATE PENDING]
+        Yours in 2 Weeks
       </span>
       <span class="luna-hero__greeting">Meet</span>
       <h1 class="luna-hero__name">Hi, I'm Lorraine!</h1>
@@ -1172,7 +1172,7 @@ html, body {
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">[DOB PENDING]</span>
+        <span class="luna-hero__stat-value">6 Weeks</span>
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
@@ -1184,8 +1184,8 @@ html, body {
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">[PENDING]</span>
-        <span class="luna-hero__stat-label">Ready</span>
+        <span class="luna-hero__stat-value">2 Weeks</span>
+        <span class="luna-hero__stat-label">Ready In</span>
       </div>
     </div>
   </div>
@@ -1201,9 +1201,9 @@ html, body {
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Merle</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> [AGE PENDING]</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 6 Weeks Old</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> [READY DATE PENDING]</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> Yours in 2 Weeks</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128272;</span> Microchipped</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128220;</span> AKC Registered</li>
     </ul>
@@ -1329,7 +1329,7 @@ html, body {
           <div class="luna-personality__body">
             <p>Named for the charming Lorraine of Back to the Future, she is <strong>sweet, charming and full of heart</strong>. She sits up neatly on her blanket, ears up and head tilted, gazing at you as if she's already decided you're her person.</p>
             <p>Her coat is a <strong>striking blue merle</strong>: steel-blue patches over silver and white, a speckled silver-and-white face, a white chest and speckled legs and paws. Her <strong>blue-gray eyes</strong> and tall, pink-lined ears give her a soft, starry-eyed look.</p>
-            <p>Sweet, charming and starry-eyed, Lorraine is a one-of-a-kind girl who's ready to steal your heart. She will be <strong>ready to come home [READY DATE PENDING]</strong>.</p>
+            <p>Sweet, charming and starry-eyed, Lorraine is a one-of-a-kind girl who's ready to steal your heart. She will be <strong>ready to come home in early December</strong>.</p>
           </div>
           <div class="luna-traits">
             <span class="luna-trait">&#128150; Sweet</span>
@@ -1348,7 +1348,7 @@ html, body {
         <div class="luna-price">
           <span class="luna-status luna-status--available" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
-            [READY DATE PENDING]
+            Yours in 2 Weeks
           </span>
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>
@@ -1460,9 +1460,9 @@ html, body {
               <li><strong>Gender:</strong> Female</li>
               <li><strong>Color:</strong> Blue Merle</li>
               <li><strong>Eye Color:</strong> Blue-Gray</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old [READY DATE PENDING]</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready early December)</li>
               <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
-              <li><strong>Date of Birth:</strong> [DOB PENDING]</li>
+              <li><strong>Date of Birth:</strong> October 15, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1550,7 +1550,7 @@ block_title="false"
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
     <h2 class="luna-final-cta__heading">Reserve Lorraine Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Lorraine will be ready to come home [READY DATE PENDING] — start your application today and take the first step toward bringing Lorraine home.</p>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Lorraine will be ready to come home in early December — start your application today and take the first step toward bringing Lorraine home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
