@@ -23,7 +23,7 @@ color_coat: Fawn Merle
 age_weeks: 6
 dob: 2026-10-19
 ready_date: 2026-12-14
-estimated_adult_weight_lbs: "22-25"
+estimated_adult_weight_lbs: "19-24"
 price: 0
 status: available
 microchipped: true
@@ -1194,7 +1194,7 @@ html, body {
         <span class="luna-hero__stat-label">Gender</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">~22-25 lbs</span>
+        <span class="luna-hero__stat-value">~19-24 lbs</span>
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
@@ -1550,7 +1550,7 @@ html, body {
               <li><strong>Color:</strong> Fawn Merle</li>
               <li><strong>Eye Color:</strong> Blue-Gray</li>
               <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
-              <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
+              <li><strong>Estimated Adult Weight:</strong> 19-24 lbs</li>
               <li><strong>Date of Birth:</strong> October 19, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
@@ -1810,7 +1810,7 @@ block_title="false"
     { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
     { "@type": "PropertyValue", "name": "Color/Coat", "value": "Fawn Merle" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
-    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "22-25 lbs" },
+    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "19-24 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Yes" },
     { "@type": "PropertyValue", "name": "AKC Papers", "value": "Yes" }
   ],
