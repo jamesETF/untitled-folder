@@ -1263,7 +1263,7 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <section class="luna-section" style="background: var(--luna-bg);" aria-label="Lorraine's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery'+(' luna-gallery--split"' if p['photos']>4 else ('" style="grid-template-rows: 1fr 1fr 1fr;"' if p['photos']==4 else '"'))+' data-uk-lightbox="animation: slide">
+    <div class="luna-gallery" data-uk-lightbox="animation: slide">
       <a href="/uploads/french-bulldog-puppies/lorraine/lorraine-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Lorraine - Blue Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
