@@ -1,10 +1,10 @@
 ---
-title: Faline
-description: Meet Faline, a blue fawn French Bulldog girl with tall ears, a smoky blue muzzle and tan brows — spirited, cheeky and tender-hearted.
-subtitle: Blue Fawn Frenchie Faline
+title: Ellie
+description: Meet Ellie, a fawn merle French Bulldog girl with blue-gray eyes and a smoky mask — adventurous, bright-eyed and full of heart.
+subtitle: Fawn Merle Frenchie Ellie
 width: full
-image: /uploads/french-bulldog-puppies/faline/faline-1.webp
-topics: [Our Puppies, "Blue Fawn French Bulldog"]
+image: /uploads/french-bulldog-puppies/ellie/ellie-1.webp
+topics: [Our Puppies, "Fawn Merle French Bulldog"]
 
 navbar:
   sticky: true
@@ -14,22 +14,22 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/faline
+permalink: /french-bulldog-puppies/ellie
 hubspotneeded: true
 chat: true
 
 gender: Female
-color_coat: Blue Fawn
-age_weeks: 9
-dob: 2026-09-04
-ready_date: 2026-10-30
+color_coat: Fawn Merle
+age_weeks: 6
+dob: 2026-10-19
+ready_date: 2026-12-14
 estimated_adult_weight_lbs: "22-25"
 price: 0
 status: available
 microchipped: true
 akc_papers: true
 parents: ""
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 ---
 
 
@@ -432,15 +432,18 @@ html, body {
     grid-row: auto;
   }
 }
-/* Faline only: 1 hero + 10 thumbs in two columns of five (desktop). Phone keeps the single column. */
+/* Ellie: 1 hero + 7 thumbs in two columns (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
   .luna-gallery.luna-gallery--split {
     grid-template-columns: 2fr 1fr 1fr;
-    grid-template-rows: repeat(5, 1fr);
-    aspect-ratio: 8 / 7;
+    grid-template-rows: repeat(4, 1fr);
+    aspect-ratio: 4 / 3;
   }
   .luna-gallery--split .luna-gallery__img {
     object-position: center 30%;
+  }
+  .luna-gallery--split .luna-gallery__item:last-child:nth-child(even) {
+    grid-column: span 2;
   }
 }
 .luna-gallery__img {
@@ -1161,10 +1164,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Faline hero">
+<section class="luna-hero" aria-label="Ellie hero">
   <img
-    src="/uploads/french-bulldog-puppies/faline/faline-1.webp"
-    alt="Faline, a Blue Fawn French Bulldog puppy with blue-grey eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/ellie/ellie-1.webp"
+    alt="Ellie, a Fawn Merle French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
     class="luna-hero__img"
     fetchpriority="high"
     width="1200"
@@ -1175,15 +1178,15 @@ html, body {
     <div class="luna-hero__text">
       <span class="luna-status luna-status--available">
         <span class="luna-status__dot" aria-hidden="true"></span>
-        Ready to Come Home
+        Yours in 2 Weeks
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Faline!</h1>
-      <p class="luna-hero__breed">Blue Fawn French Bulldog</p>
+      <h1 class="luna-hero__name">Hi, I'm Ellie!</h1>
+      <p class="luna-hero__breed">Fawn Merle French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">9 Weeks</span>
+        <span class="luna-hero__stat-value">6 Weeks</span>
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
@@ -1195,8 +1198,8 @@ html, body {
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">Ready Now</span>
-        <span class="luna-hero__stat-label">Ready</span>
+        <span class="luna-hero__stat-value">2 Weeks</span>
+        <span class="luna-hero__stat-label">Ready In</span>
       </div>
     </div>
   </div>
@@ -1208,13 +1211,13 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Faline">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Ellie">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Fawn</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 9 Weeks Old</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Grey Eyes</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> Ready to Come Home</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Fawn Merle</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 6 Weeks Old</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> Yours in 2 Weeks</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128272;</span> Microchipped</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128220;</span> AKC Registered</li>
     </ul>
@@ -1272,14 +1275,14 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Faline's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Ellie's photos">
   <div class="luna-container luna-reveal">
     <div class="luna-gallery luna-gallery--split" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/faline/faline-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-1.webp"
-          alt="Faline the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-1.webp"
+          alt="Ellie the French Bulldog - Photo 1"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1290,11 +1293,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-2.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-2.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-2.webp"
-          alt="Faline the French Bulldog - Photo 2"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-2.webp"
+          alt="Ellie the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1305,11 +1308,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-3.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-3.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-3.webp"
-          alt="Faline the French Bulldog - Photo 3"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-3.webp"
+          alt="Ellie the French Bulldog - Photo 3"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1320,11 +1323,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-4.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-4.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-4.webp"
-          alt="Faline the French Bulldog - Photo 4"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-4.webp"
+          alt="Ellie the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1335,11 +1338,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-5.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-5.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-5.webp"
-          alt="Faline the French Bulldog - Photo 5"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-5.webp"
+          alt="Ellie the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1350,11 +1353,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-6.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-6.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-6.webp"
-          alt="Faline the French Bulldog - Photo 6"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-6.webp"
+          alt="Ellie the French Bulldog - Photo 6"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1365,11 +1368,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-7.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-7.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-7.webp"
-          alt="Faline the French Bulldog - Photo 7"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-7.webp"
+          alt="Ellie the French Bulldog - Photo 7"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1380,56 +1383,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-8.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/ellie/ellie-8.webp" class="luna-gallery__item" data-caption="Ellie - Fawn Merle French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-8.webp"
-          alt="Faline the French Bulldog - Photo 8"
-          class="luna-gallery__img"
-          data-uk-img
-          loading="lazy"
-        >
-        <div class="luna-gallery__overlay" aria-hidden="true">
-          <div class="luna-gallery__zoom">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-          </div>
-        </div>
-      </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-9.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
-        <img
-          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-9.webp"
-          alt="Faline the French Bulldog - Photo 9"
-          class="luna-gallery__img"
-          data-uk-img
-          loading="lazy"
-        >
-        <div class="luna-gallery__overlay" aria-hidden="true">
-          <div class="luna-gallery__zoom">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-          </div>
-        </div>
-      </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-10.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
-        <img
-          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-10.webp"
-          alt="Faline the French Bulldog - Photo 10"
-          class="luna-gallery__img"
-          data-uk-img
-          loading="lazy"
-        >
-        <div class="luna-gallery__overlay" aria-hidden="true">
-          <div class="luna-gallery__zoom">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-          </div>
-        </div>
-      </a>
-      <a href="/uploads/french-bulldog-puppies/faline/faline-11.webp" class="luna-gallery__item" data-caption="Faline - Blue Fawn French Bulldog">
-        <img
-          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/faline/faline-11.webp"
-          alt="Faline the French Bulldog - Photo 11"
+          data-src="/uploads/french-bulldog-puppies/ellie/ellie-8.webp"
+          alt="Ellie the French Bulldog - Photo 8"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1448,27 +1406,27 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Faline">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Ellie">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Faline</span>
+        <span class="luna-eyebrow--accent">Meet Ellie</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like the young doe who teased a shy Bambi into play, Faline treats every patch of grass as an open invitation to a game.</p>
+          <p class="luna-personality__quote">Like the adventurous dreamer from Up, Ellie is always looking toward the next big adventure, and she's saving a seat for you.</p>
           <div class="luna-personality__body">
-            <p>Named for the bold little doe from Disney's Bambi, Faline is <strong>spirited, cheeky and tender-hearted</strong>. She invents her own games of chase, darts off to make sure you're following, and once she has decided she's won, she circles back to lean against your ankles.</p>
-            <p>She even looks the part. Her <strong>blue fawn coat</strong> is the soft tan of a young deer, washed with smoky blue-grey along her back and shoulders, with a blue-grey muzzle and nose, tan brows and cheeks, and a pale cream chest. Her big upright ears are pink inside and swivel toward every rustle in the grass, and her blue-grey eyes give her a soft, thoughtful look. She's neat and compact, built for quick little sprints.</p>
-            <p>Playful outdoors and gentle indoors, Faline is the puppy who turns an ordinary backyard into a meadow worth exploring. She is <strong>ready to come home now</strong>.</p>
+            <p>Named for the spirited adventurer from Disney Pixar's Up, Ellie is <strong>adventurous, bright-eyed and full of heart</strong>. She sits up tall to take in the room, then trots off to inspect the toy pile, looking back every few steps to make sure you're coming along.</p>
+            <p>Her coat is a <strong>warm fawn merle</strong>: a soft fawn face, chest and legs with blue-gray merle patches across her back and a smoky gray muzzle. Her <strong>blue-gray eyes</strong> and tall ears give her a sweet, wondering expression.</p>
+            <p>Adventurous, bright-eyed and big-hearted, Ellie is a one-of-a-kind girl who's ready to steal your heart. She will be <strong>ready to come home in mid December</strong>.</p>
           </div>
           <div class="luna-traits">
-            <span class="luna-trait">&#129420; Spirited</span>
-            <span class="luna-trait">&#128584; Cheeky</span>
-            <span class="luna-trait">&#127811; Light-footed</span>
-            <span class="luna-trait">&#127807; Outdoorsy</span>
-            <span class="luna-trait">&#128158; Devoted</span>
-            <span class="luna-trait">&#129293; Tender</span>
+            <span class="luna-trait">&#127880; Adventurous</span>
+            <span class="luna-trait">&#10024; Bright-Eyed</span>
+            <span class="luna-trait">&#128150; Big-Hearted</span>
+            <span class="luna-trait">&#128269; Curious</span>
+            <span class="luna-trait">&#128062; Friendly</span>
+            <span class="luna-trait">&#128151; Loving</span>
           </div>
         </div>
       </div>
@@ -1479,7 +1437,7 @@ html, body {
         <div class="luna-price">
           <span class="luna-status luna-status--available" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
-            Ready to Come Home
+            Yours in 2 Weeks
           </span>
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>
@@ -1497,7 +1455,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Faline — Apply Now
+            Reserve Ellie — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1525,11 +1483,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Faline's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Ellie's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Faline's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Ellie's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1543,7 +1501,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Faline has been thoroughly examined by a licensed veterinarian and comes with a clean bill of health.</p>
+            <p>Ellie will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1567,10 +1525,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Spirited, cheeky and tender-hearted — a blue fawn girl who starts the game of chase and ends it curled up beside you</li>
-              <li><strong>Ideal Home:</strong> An active family or couple with a yard or a park nearby, who want a playful partner outside and a soft one on the couch</li>
+              <li><strong>Personality:</strong> Adventurous, bright-eyed and big-hearted — a fawn merle girl who loves to explore with her people</li>
+              <li><strong>Ideal Home:</strong> A family ready for little adventures, city apartment or suburb, with daily strolls and lap time</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate to lively — loves a good run through the grass, then settles happily at your side</li>
+              <li><strong>Energy Level:</strong> Moderate — a curious explorer who loves to cuddle up once the adventure is over</li>
             </ul>
           </div>
         </div>
@@ -1589,11 +1547,11 @@ html, body {
             <ul>
               <li><strong>Breed:</strong> French Bulldog</li>
               <li><strong>Gender:</strong> Female</li>
-              <li><strong>Color:</strong> Blue Fawn</li>
-              <li><strong>Eye Color:</strong> Blue-Grey</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready now)</li>
+              <li><strong>Color:</strong> Fawn Merle</li>
+              <li><strong>Eye Color:</strong> Blue-Gray</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
               <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
-              <li><strong>Date of Birth:</strong> September 4, 2026</li>
+              <li><strong>Date of Birth:</strong> October 19, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1613,7 +1571,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Faline (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Ellie (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1677,11 +1635,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Faline">
+<section class="luna-final-cta luna-section" aria-label="Apply for Ellie">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Faline Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Faline is ready to come home now — start your application today and take the first step toward bringing Faline home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Ellie Before She's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Ellie will be ready to come home in mid December — start your application today and take the first step toward bringing Ellie home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1710,11 +1668,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Faline">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Ellie">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Faline">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Ellie">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1832,28 +1790,25 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Faline - Blue Fawn French Bulldog Puppy",
-  "description": "Meet Faline, a blue fawn French Bulldog girl with tall ears, a smoky blue muzzle and tan brows — spirited, cheeky and tender-hearted.",
+  "name": "Ellie - Fawn Merle French Bulldog Puppy",
+  "description": "Meet Ellie, a fawn merle French Bulldog girl with blue-gray eyes and a smoky mask — adventurous, bright-eyed and full of heart.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-4.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-5.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-6.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-7.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-8.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-9.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-10.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/faline/faline-11.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-6.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-7.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/ellie/ellie-8.webp"
   ],
-  "sku": "faline-2026",
+  "sku": "ellie-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Breed", "value": "French Bulldog" },
     { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
-    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue Fawn" },
+    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Fawn Merle" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
     { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "22-25 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Yes" },
@@ -1861,7 +1816,7 @@ block_title="false"
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/faline",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/ellie",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",
