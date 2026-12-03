@@ -1,0 +1,12 @@
+{%- comment -%}
+Held status (front matter `held: true` on an available listing). CSS rules only, no <style> tag:
+included inside the grid's <style> in _includes/puppies.html and, for puppy pages, inside a <style>
+from _includes/hook-head.html. Amber, so it reads as neither the green "Ready" pill nor the dark
+"Found a Furever Home" sold overlay. #8a4500 on #fff3e0 is 6.5:1 (WCAG AA). The dot holds still
+(no pulse): the pup is spoken for. Same shape, type and size as the green pills it replaces.
+{%- endcomment -%}
+.ef-status-badge--held{background:rgba(255,243,224,0.94);color:#8a4500}
+.ef-status-badge--held .ef-status-badge__dot{background:currentColor;animation:none}
+.luna-status--held{background:#fff3e0;color:#8a4500}
+.luna-status--held .luna-status__dot{background:currentColor;animation:none}
+.luna-held-note{margin:2px 0 10px;font-size:0.85rem;line-height:1.45;color:#5f4a3a}
