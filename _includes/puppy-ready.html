@@ -7,6 +7,8 @@ Go-home wording for a puppy page, from page.ready_date (= dob + 8 weeks). Decide
   mode="plain" quick-info pill: same as pill, without the holiday variant.
   mode="stat"  hero stat value: "Dec 7" / "Now".
 The pill's wrapper span carries class "ef-ready" so the old holiday ::after "for Christmas" skips it.
+Held: with `held: true` in front matter, mode="pill" prints "Held" (no holiday variant); "plain" and
+"stat" keep the go-home date. The wrapper's class comes from _includes/puppy-held.html.
 {%- endcomment -%}
 {%- assign _mode = include.mode | default: "pill" -%}
 {%- assign _today = site.time | date: '%Y-%m-%d' -%}
@@ -25,6 +27,8 @@ The pill's wrapper span carries class "ef-ready" so the old holiday ::after "for
 {{ _stat }}
 {%- elsif _mode == "plain" -%}
 Ready to go home {{ _when }}
+{%- elsif page.held -%}
+Held
 {%- else -%}
 {%- assign _home_by = site.holiday.home_by | default: '' -%}
 {%- if site.holiday.enabled and _home_by != '' and _ready <= _home_by -%}

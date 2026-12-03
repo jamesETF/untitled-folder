@@ -1,0 +1,13 @@
+{%- comment -%}
+Held switch for a puppy page. A listing with `held: true` (status stays `available`) shows the amber
+"Held" pill instead of the green go-home pill; without it, or with `held: false`, nothing changes.
+  mode="class" the status pill's modifier class: luna-status--held / luna-status--available.
+  mode="note"  the line under the price-card pill; empty unless held.
+The pill's text comes from _includes/puppy-ready.html (it prints "Held" when page.held).
+CSS: _includes/puppy-held-style.html.
+{%- endcomment -%}
+{%- if include.mode == "note" -%}
+{%- if page.held -%}<p class="luna-held-note">A family has a hold on me. Message us and we'll introduce you to the pups still looking for their families.</p>{%- endif -%}
+{%- else -%}
+{%- if page.held -%}luna-status--held{%- else -%}luna-status--available{%- endif -%}
+{%- endif -%}

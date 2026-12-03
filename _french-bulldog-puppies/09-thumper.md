@@ -1162,7 +1162,7 @@ html, body {
   <div class="luna-hero__gradient" aria-hidden="true"></div>
   <div class="luna-hero__content">
     <div class="luna-hero__text">
-      <span class="luna-status luna-status--available ef-ready">
+      <span class="luna-status {% include puppy-held.html mode="class" %} ef-ready">
         <span class="luna-status__dot" aria-hidden="true"></span>
         {% include puppy-ready.html %}
       </span>
@@ -1391,10 +1391,11 @@ html, body {
       <div class="luna-reveal luna-reveal-delay-2">
         <span class="luna-eyebrow--accent">Investment</span>
         <div class="luna-price">
-          <span class="luna-status luna-status--available ef-ready" style="margin-bottom:8px;">
+          <span class="luna-status {% include puppy-held.html mode="class" %} ef-ready" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
             {% include puppy-ready.html %}
           </span>
+          {% include puppy-held.html mode="note" %}
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>
           <p class="luna-price__note">Individually priced based on coat, markings &amp; overall quality</p>
