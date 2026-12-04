@@ -1,7 +1,7 @@
 ---
-title: Merle French Bulldog Puppies for Sale
+title: Merle French Bulldog & Frenchie Puppies
 subtitle: Merle French Bulldog Puppies — Health Tested, Responsibly Bred
-description: Merle French Bulldog puppies for sale from a trusted NYC breeder. DNA tested, no double merle breeding, 1-year health guarantee. $5,000-$6,500.
+description: "Blue, lilac and chocolate merle Frenchies, DNA tested and never bred double merle. $5,000-$6,500. Meet the merle puppies looking for homes right now."
 permalink: puppies/upcoming-colors/merle-french-bulldog
 width: full
 navbar:
