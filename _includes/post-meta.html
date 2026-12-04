@@ -22,6 +22,9 @@
             {% assign date_format = site.date_format | default: "%b %-d, %Y" %}
             {{ page.date | date: date_format }}
         </time>
+        {% if page.last_modified_at %}{% assign ef_mod = page.last_modified_at | date: "%Y%m%d" %}{% assign ef_pub = page.date | date: "%Y%m%d" %}{% if ef_mod > ef_pub %}
+        <span style="color: #666;">&middot; Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: date_format }}</time></span>
+        {% endif %}{% endif %}
       </div>
 
       <div class="uk-margin-small-top uk-flex uk-flex-center">
