@@ -1,5 +1,5 @@
 # French Bulldog Puppy Supply List. This file is the single source for BOTH outputs:
-#   - the web page  French-Bulldog-Puppy-Supply-List.md  -> /french-bulldog-preparation-list/
+#   - the blog post  -> /blog/puppy-supply-list-2027/ (post _posts/2026-12-04-puppy-supply-list-2027.md)
 #   - the PDF       ruby scripts/supply-list/build-pdf.rb -> uploads/Puppy_Supply_List.pdf
 # To update: edit here, rebuild the PDF, then commit both.
 # Images live in /uploads/supply-list/ (products/<slug>.webp for each item).
@@ -7,7 +7,7 @@
 # Voice rule: say pup / puppy / furbaby in copy, never "dog".
 
 title: French Bulldog Puppy Supply List
-updated: September 2026
+updated: December 2026
 pdf: /uploads/Puppy_Supply_List.pdf
 
 hero:

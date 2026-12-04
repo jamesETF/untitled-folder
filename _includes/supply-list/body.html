@@ -1,0 +1,213 @@
+{%- comment -%}
+  Supply list body. Needs `sl` (= site.data.supply_list), `img`, `total` and `musts` assigned by the
+  including post. All content comes from _data/supply_list.yml (also builds the PDF).
+{%- endcomment -%}
+<!-- JUMP PILLS -->
+<nav class="luna-section--compact" aria-label="Supply list sections">
+  <div class="luna-container luna-container--wide luna-reveal">
+    <ul class="luna-pills luna-pills--scroll">
+      {%- for s in sl.sections -%}
+      {%- assign n = 0 -%}{%- if s.feature -%}{%- assign n = 1 -%}{%- endif -%}
+      {%- for g in s.groups -%}{%- assign n = n | plus: g.items.size -%}{%- endfor %}
+      <li><a class="luna-pill" href="#{{ s.id }}"><span class="luna-pill__icon" aria-hidden="true">{{ s.emoji }}</span> {{ s.label }} <span class="luna-pill__count">{{ n }}</span></a></li>
+      {%- endfor %}
+      <li><a class="luna-pill" href="{{ sl.pdf }}" target="_blank" rel="noopener"><span class="luna-pill__icon" aria-hidden="true">&#128196;</span> Printable PDF</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<!-- TRUST STRIP -->
+<section class="luna-trust" aria-label="About this list">
+  <div class="luna-trust__grid">
+    {%- for t in sl.trust %}
+    <div class="luna-trust__item">
+      <div class="luna-trust__icon" aria-hidden="true">
+        {%- case t.icon -%}
+        {%- when 'check' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        {%- when 'heart' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        {%- when 'download' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        {%- else -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        {%- endcase -%}
+      </div>
+      <div>
+        <span class="luna-trust__text">{{ t.title }}</span>
+        <span class="luna-trust__sub">{{ t.sub }}</span>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+
+<!-- WELCOME -->
+<section class="luna-section" aria-label="Welcome">
+  <div class="luna-container luna-reveal">
+    <div class="luna-personality">
+      <div class="luna-two-col">
+        <div>
+          <span class="luna-eyebrow">Before you shop</span>
+          <p class="luna-personality__quote">{{ sl.welcome.quote }}</p>
+          <div class="luna-personality__body">
+            {%- for p in sl.welcome.body %}
+            <p>{{ p }}</p>
+            {%- endfor %}
+          </div>
+        </div>
+        <img class="sl-welcome-img" src="{{ img }}{{ sl.welcome.image }}" alt="{{ sl.welcome.image_alt }}" loading="lazy" width="1400" height="1023">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTIONS -->
+{%- for s in sl.sections %}
+<section id="{{ s.id }}" class="luna-section sl-anchor{% cycle ' sl-section--warm', '' %}" aria-labelledby="{{ s.id }}-title">
+  <div class="luna-container luna-container--wide">
+
+    <div class="sl-head luna-reveal">
+      <div>
+        {%- if s.cartoon %}
+        <img class="sl-head__cartoon" src="{{ img }}{{ s.cartoon }}" alt="" aria-hidden="true" loading="lazy">
+        {%- endif %}
+        <span class="luna-eyebrow--accent">{{ s.label }}</span>
+        <h2 id="{{ s.id }}-title" class="luna-heading luna-heading--lg">{{ s.title }}</h2>
+        <hr class="luna-divider">
+        <p class="luna-lead">{{ s.intro }}</p>
+      </div>
+      <div class="sl-head__media">
+        <img src="{{ img }}{{ s.image }}" alt="{{ s.image_alt }}" loading="lazy">
+      </div>
+    </div>
+
+    {%- if s.diet %}
+    <div class="sl-diet luna-reveal">
+      {%- for d in s.diet %}
+      <div class="sl-diet__card">
+        <img class="sl-diet__img" src="{{ img }}{{ d.image }}" alt="{{ d.title }}" loading="lazy">
+        <div class="sl-diet__body">
+          <h3 class="sl-diet__title">{{ d.title }}</h3>
+          <p class="sl-diet__text">{{ d.text }}</p>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+
+    {%- if s.feature %}
+    {%- assign f = s.feature %}
+    <div class="sl-feature luna-reveal">
+      <div class="sl-feature__media">
+        <img src="{{ img }}products/{{ f.slug }}.webp" alt="{{ f.name }}" loading="lazy">
+      </div>
+      <div class="sl-feature__body">
+        <span class="luna-eyebrow">{{ f.eyebrow }}</span>
+        <h3 class="sl-feature__title">{{ f.name }}</h3>
+        <ul class="sl-checks">
+          {%- for b in f.bullets %}
+          <li>{{ b }}</li>
+          {%- endfor %}
+        </ul>
+        {%- for p in f.text %}
+        <p>{{ p }}</p>
+        {%- endfor %}
+        <a class="sl-btn-primary" href="{{ f.url }}" target="_blank" rel="sponsored noopener">{{ f.cta }} &rarr;</a>
+      </div>
+    </div>
+    {%- endif %}
+
+    {%- if s.avoid %}
+    <div class="sl-avoid luna-reveal">
+      <p class="sl-avoid__title">{{ s.avoid.title }}</p>
+      <ul>
+        {%- for a in s.avoid.items %}
+        <li>{{ a }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+
+    {%- for g in s.groups %}
+    <div class="sl-group">
+      <div class="sl-group__head">
+        <h3 class="sl-group__title">{{ g.title }}</h3>
+        {%- if g.tip %}<span class="sl-tip">{{ g.tip }}</span>{% endif %}
+      </div>
+      {%- if g.note %}
+      <p class="sl-note">{{ g.note }}</p>
+      {%- endif %}
+      {%- if g.bullets %}
+      <ul class="sl-checks">
+        {%- for b in g.bullets %}
+        <li>{{ b }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      <ul class="sl-grid">
+        {%- for i in g.items %}
+        <li class="sl-card">
+          <div class="sl-card__media">
+            <img src="{{ img }}products/{{ i.slug }}.webp" alt="{{ i.name }}" loading="lazy" decoding="async">
+          </div>
+          <div class="sl-card__body">
+            {%- if i.must %}
+            <span class="sl-must">&#9733; Must-have</span>
+            {%- endif %}
+            <h4 class="sl-card__name">{% if i.url %}<a href="{{ i.url }}" target="_blank" rel="sponsored noopener">{{ i.name }}</a>{% else %}{{ i.name }}{% endif %}</h4>
+            {%- if i.desc %}
+            <p class="sl-card__desc">{{ i.desc }}</p>
+            {%- endif %}
+            {%- if i.url %}
+            <span class="sl-card__shop" aria-hidden="true">Shop now &rarr;</span>
+            {%- elsif i.where %}
+            <span class="sl-card__where">{{ i.where }}</span>
+            {%- endif %}
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+
+  </div>
+</section>
+{%- if s.id == 'home' %}
+<section class="sl-cta-band luna-section--compact" aria-label="Meet our puppies">
+  <div class="luna-container luna-container--narrow luna-reveal">
+    <h2 class="luna-heading luna-heading--lg">Halfway there? Meet the pups.</h2>
+    <p>Shopping is more fun when you know who it is for. See who is ready to come home.</p>
+    <div class="sl-cta sl-cta--center">{% include button.html text="View Our Puppies" url="/french-bulldog-puppies/" style="#901941" rounded="true" size="large" %}</div>
+  </div>
+</section>
+{%- endif %}
+{%- endfor %}
+
+<!-- CLOSING -->
+<section class="sl-closing luna-section" aria-label="Download the supply list">
+  <div class="luna-container luna-container--narrow luna-reveal">
+    <span class="luna-eyebrow">{{ sl.closing.eyebrow }}</span>
+    <h2 class="luna-heading luna-heading--lg">{{ sl.closing.title }}</h2>
+    <p class="luna-lead">{{ sl.closing.text }}</p>
+    <div class="sl-cta sl-cta--center">
+      <a href="{{ sl.pdf }}" class="sl-btn-primary" target="_blank" rel="noopener">Download the PDF</a>
+      {% include button.html text="View Our Puppies" url="/french-bulldog-puppies/" style="#901941" rounded="true" size="large" %}
+    </div>
+  </div>
+</section>
+<p class="sl-disclosure">{{ sl.closing.disclosure }} Updated {{ sl.updated }}.</p>
+
+<script>
+(function() {
+  'use strict';
+  var reveals = document.querySelectorAll('.luna-reveal');
+  if ('IntersectionObserver' in window && reveals.length) {
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function(el) { io.observe(el); });
+  } else {
+    reveals.forEach(function(el) { el.classList.add('is-visible'); });
+  }
+})();
+</script>
