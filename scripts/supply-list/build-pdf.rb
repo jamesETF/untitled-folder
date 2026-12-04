@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
 # Builds uploads/Puppy_Supply_List.pdf from _data/supply_list.yml, the same data the
-# /french-bulldog-preparation-list/ page renders, so the PDF and the page never drift.
+# /blog/puppy-supply-list-2027/ post renders, so the PDF and the page never drift.
 #
 #   ruby scripts/supply-list/build-pdf.rb
 #

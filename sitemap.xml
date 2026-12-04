@@ -253,7 +253,7 @@
   </url>
 
   <!-- ═══════════════════════════════════════════════════════════════════════
-       SERVICE PAGES (4)
+       SERVICE PAGES (3)
        ═══════════════════════════════════════════════════════════════════════ -->
 
   <url>
@@ -264,11 +264,6 @@
   <url>
     <loc>https://ethicalfrenchie.com/french-bulldog-payment-plans/</loc>
     <lastmod>2026-10-14</lastmod>
-  </url>
-
-  <url>
-    <loc>https://ethicalfrenchie.com/french-bulldog-preparation-list/</loc>
-    <lastmod>2026-09-26</lastmod>
   </url>
 
   <url>
@@ -308,9 +303,15 @@
   </url>
 
   <!-- ═══════════════════════════════════════════════════════════════════════
-       BLOG POSTS (26)
+       BLOG POSTS (27)
        Dates from front matter, or the last content change. Canonical URLs verified against production.
        ═══════════════════════════════════════════════════════════════════════ -->
+
+  <!-- 2026 — Recent Content -->
+  <url>
+    <loc>https://ethicalfrenchie.com/blog/puppy-supply-list-2027/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
 
   <!-- 2025 — Recent Content -->
   <url>

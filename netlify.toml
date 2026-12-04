@@ -100,6 +100,20 @@ RUBY_VERSION = "3.2.2"
   status = 301
   force = true
 
+# Supply list page became the blog post "Puppy Supply List 2027" (Dec 4, 2026).
+# Different target path, so force = true cannot loop (unlike trailing-slash-only rules).
+[[redirects]]
+  from = "/french-bulldog-preparation-list/"
+  to = "/blog/puppy-supply-list-2027/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/french-bulldog-preparation-list"
+  to = "/blog/puppy-supply-list-2027/"
+  status = 301
+  force = true
+
 # Renamed puppy: Brunson relisted as Matilda (female, lilac & tan) — Jun 25, 2026
 [[redirects]]
   from = "/french-bulldog-puppies/brunson"
