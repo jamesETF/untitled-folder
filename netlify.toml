@@ -114,6 +114,19 @@ RUBY_VERSION = "3.2.2"
   status = 301
   force = true
 
+# Renamed puppy: Rita relisted as Oliver (male; source listing had the wrong sex), Dec 4, 2026
+[[redirects]]
+  from = "/french-bulldog-puppies/rita"
+  to = "/french-bulldog-puppies/oliver"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/french-bulldog-puppies/rita/"
+  to = "/french-bulldog-puppies/oliver"
+  status = 301
+  force = true
+
 # Renamed puppy: Brunson relisted as Matilda (female, lilac & tan) — Jun 25, 2026
 [[redirects]]
   from = "/french-bulldog-puppies/brunson"

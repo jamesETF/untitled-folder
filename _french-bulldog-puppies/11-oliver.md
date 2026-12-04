@@ -1,9 +1,9 @@
 ---
-title: Rita
-description: Meet Rita, a blue merle and tan French Bulldog girl with a marbled silver-blue coat and tan points — clever, confident and full of sass.
-subtitle: Blue Merle and Tan Frenchie Rita
+title: Oliver
+description: Meet Oliver, a blue merle and tan French Bulldog boy with a marbled silver-blue coat and tan points — clever, confident and full of charm.
+subtitle: Blue Merle and Tan Frenchie Oliver
 width: full
-image: /uploads/french-bulldog-puppies/rita/rita-1.webp
+image: /uploads/french-bulldog-puppies/oliver/oliver-1.webp
 topics: [Our Puppies, "Blue Merle and Tan French Bulldog"]
 
 navbar:
@@ -14,11 +14,11 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/rita
+permalink: /french-bulldog-puppies/oliver
 hubspotneeded: true
 chat: true
 
-gender: Female
+gender: Male
 color_coat: Blue Merle and Tan
 age_weeks: 6
 dob: 2026-10-19
@@ -432,7 +432,7 @@ html, body {
     grid-row: auto;
   }
 }
-/* Rita: 1 hero + 8 thumbs in two columns (desktop). Phone keeps the single column. */
+/* Oliver: 1 hero + 8 thumbs in two columns (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
   .luna-gallery.luna-gallery--split {
     grid-template-columns: 2fr 1fr 1fr;
@@ -1164,10 +1164,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Rita hero">
+<section class="luna-hero" aria-label="Oliver hero">
   <img
-    src="/uploads/french-bulldog-puppies/rita/rita-1.webp"
-    alt="Rita, a Blue Merle and Tan French Bulldog puppy with dark eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/oliver/oliver-1.webp"
+    alt="Oliver, a Blue Merle and Tan French Bulldog puppy with dark eyes available from Ethical Frenchie"
     class="luna-hero__img"
     fetchpriority="high"
     width="1200"
@@ -1181,7 +1181,7 @@ html, body {
         {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Rita!</h1>
+      <h1 class="luna-hero__name">Hi, I'm Oliver!</h1>
       <p class="luna-hero__breed">Blue Merle and Tan French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
@@ -1190,7 +1190,7 @@ html, body {
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">Female</span>
+        <span class="luna-hero__stat-value">Male</span>
         <span class="luna-hero__stat-label">Gender</span>
       </div>
       <div class="luna-hero__stat">
@@ -1211,9 +1211,9 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Rita">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Oliver">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9794;&#65039;</span> Male</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Merle and Tan</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> 6 Weeks Old</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Dark Eyes</li>
@@ -1275,14 +1275,14 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Rita's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Oliver's photos">
   <div class="luna-container luna-reveal">
     <div class="luna-gallery luna-gallery--split" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/rita/rita-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-1.webp"
-          alt="Rita the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-1.webp"
+          alt="Oliver the French Bulldog - Photo 1"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1293,11 +1293,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-2.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-2.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-2.webp"
-          alt="Rita the French Bulldog - Photo 2"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-2.webp"
+          alt="Oliver the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1308,11 +1308,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-3.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-3.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-3.webp"
-          alt="Rita the French Bulldog - Photo 3"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-3.webp"
+          alt="Oliver the French Bulldog - Photo 3"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1323,11 +1323,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-4.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-4.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-4.webp"
-          alt="Rita the French Bulldog - Photo 4"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-4.webp"
+          alt="Oliver the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1338,11 +1338,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-5.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-5.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-5.webp"
-          alt="Rita the French Bulldog - Photo 5"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-5.webp"
+          alt="Oliver the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1353,11 +1353,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-6.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-6.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-6.webp"
-          alt="Rita the French Bulldog - Photo 6"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-6.webp"
+          alt="Oliver the French Bulldog - Photo 6"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1368,11 +1368,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-7.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-7.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-7.webp"
-          alt="Rita the French Bulldog - Photo 7"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-7.webp"
+          alt="Oliver the French Bulldog - Photo 7"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1383,11 +1383,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-8.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-8.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-8.webp"
-          alt="Rita the French Bulldog - Photo 8"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-8.webp"
+          alt="Oliver the French Bulldog - Photo 8"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1398,11 +1398,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/rita/rita-9.webp" class="luna-gallery__item" data-caption="Rita - Blue Merle and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/oliver/oliver-9.webp" class="luna-gallery__item" data-caption="Oliver - Blue Merle and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/rita/rita-9.webp"
-          alt="Rita the French Bulldog - Photo 9"
+          data-src="/uploads/french-bulldog-puppies/oliver/oliver-9.webp"
+          alt="Oliver the French Bulldog - Photo 9"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1421,24 +1421,24 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Rita">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Oliver">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Rita</span>
+        <span class="luna-eyebrow--accent">Meet Oliver</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like the street-smart Saluki from Oliver &amp; Company, Rita is quick, clever and confident, and she always knows exactly where the best spot is.</p>
+          <p class="luna-personality__quote">Like the curious little kitten from Oliver &amp; Company, Oliver is sweet, bright-eyed and brave, and he always finds the coziest spot in the room.</p>
           <div class="luna-personality__body">
-            <p>Named for the sharp, street-smart Saluki from Disney's Oliver &amp; Company, Rita is <strong>clever, confident and full of sass</strong>. She climbs straight up onto the cushion to see what's going on, paws planted, and sizes up every visitor with a knowing look.</p>
-            <p>Her coat is a <strong>blue merle and tan</strong>: steel-blue patches marbled with silver and cream, warm tan points on her legs and cheeks, and a marbled face with tall merle ears. Every angle shows off a different swirl of color, so no two photos of her look quite the same.</p>
-            <p>Clever, confident and sassy, Rita is a one-of-a-kind girl who's ready to steal your heart. She will be <strong>ready to come home in mid December</strong>.</p>
+            <p>Named for the curious little kitten from Disney's Oliver &amp; Company, Oliver is <strong>clever, confident and full of charm</strong>. He climbs straight up onto the cushion to see what's going on, paws planted, and sizes up every visitor with a knowing look.</p>
+            <p>His coat is a <strong>blue merle and tan</strong>: steel-blue patches marbled with silver and cream, warm tan points on his legs and cheeks, and a marbled face with tall merle ears. Every angle shows off a different swirl of color, so no two photos of him look quite the same.</p>
+            <p>Clever, confident and charming, Oliver is a one-of-a-kind boy who's ready to steal your heart. He will be <strong>ready to come home in mid December</strong>.</p>
           </div>
           <div class="luna-traits">
             <span class="luna-trait">&#129504; Clever</span>
             <span class="luna-trait">&#128526; Confident</span>
-            <span class="luna-trait">&#128131; Sassy</span>
+            <span class="luna-trait">&#127913; Charming</span>
             <span class="luna-trait">&#128269; Curious</span>
             <span class="luna-trait">&#129409; Brave</span>
             <span class="luna-trait">&#128151; Loyal</span>
@@ -1471,7 +1471,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Rita — Apply Now
+            Reserve Oliver — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1499,11 +1499,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Rita's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Oliver's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Rita's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Oliver's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1517,7 +1517,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Rita will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
+            <p>Oliver will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1541,10 +1541,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Clever, confident and sassy — a blue merle and tan girl who's always first to investigate</li>
-              <li><strong>Ideal Home:</strong> An engaged family who'll enjoy her smarts, city apartment or suburb, with short games and walks</li>
+              <li><strong>Personality:</strong> Clever, confident and charming — a blue merle and tan boy who's always first to investigate</li>
+              <li><strong>Ideal Home:</strong> An engaged family who'll enjoy his smarts, city apartment or suburb, with short games and walks</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate to lively — a quick, busy explorer who settles in for snuggles once she's seen everything</li>
+              <li><strong>Energy Level:</strong> Moderate to lively — a quick, busy explorer who settles in for snuggles once he's seen everything</li>
             </ul>
           </div>
         </div>
@@ -1562,7 +1562,7 @@ html, body {
           <div class="luna-accordion__body-inner">
             <ul>
               <li><strong>Breed:</strong> French Bulldog</li>
-              <li><strong>Gender:</strong> Female</li>
+              <li><strong>Gender:</strong> Male</li>
               <li><strong>Color:</strong> Blue Merle and Tan</li>
               <li><strong>Eye Color:</strong> Dark</li>
               <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
@@ -1587,7 +1587,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Rita (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Oliver (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1651,11 +1651,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Rita">
+<section class="luna-final-cta luna-section" aria-label="Apply for Oliver">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Rita Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Rita will be ready to come home in mid December — start your application today and take the first step toward bringing Rita home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Oliver Before He's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Oliver will be ready to come home in mid December — start your application today and take the first step toward bringing Oliver home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1684,11 +1684,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Rita">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Oliver">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Rita">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Oliver">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1806,25 +1806,25 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Rita - Blue Merle and Tan French Bulldog Puppy",
-  "description": "Meet Rita, a blue merle and tan French Bulldog girl with a marbled silver-blue coat and tan points — clever, confident and full of sass.",
+  "name": "Oliver - Blue Merle and Tan French Bulldog Puppy",
+  "description": "Meet Oliver, a blue merle and tan French Bulldog boy with a marbled silver-blue coat and tan points — clever, confident and full of charm.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-4.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-5.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-6.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-7.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-8.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rita/rita-9.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-6.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-7.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-8.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/oliver/oliver-9.webp"
   ],
-  "sku": "rita-2026",
+  "sku": "oliver-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Breed", "value": "French Bulldog" },
-    { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
+    { "@type": "PropertyValue", "name": "Gender", "value": "Male" },
     { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue Merle and Tan" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
     { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "17-21 lbs" },
@@ -1833,7 +1833,7 @@ block_title="false"
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/rita",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/oliver",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",
