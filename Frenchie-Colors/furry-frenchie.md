@@ -24,6 +24,7 @@ podium: false
 hubspotneeded: false
 faqschema: "fluffyfaq"
 ---
+<style>/* Balance the hero heading over two lines instead of leaving "Sale" alone (Dec 4, 2026) */ h1.uk-heading-medium{text-wrap:balance}</style>
 
 {% assign google_reviews = "https://www.google.com/maps/place/Ethical+Frenchie/@40.7028885,-74.0138771,17z/data=!4m8!3m7!1s0x89c25b610f061fb1:0x24ac563bf3edce66!8m2!3d40.7028885!4d-74.0138771!9m1!1b1!16s%2Fg%2F11mnghzshz" %}
 
