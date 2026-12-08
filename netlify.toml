@@ -896,3 +896,21 @@ RUBY_VERSION = "3.2.2"
   to = "/french-bulldog-puppies/"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/french-bulldog-puppies/marty"
+  to = "/french-bulldog-puppies/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/french-bulldog-puppies/einstein"
+  to = "/french-bulldog-puppies/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/french-bulldog-puppies/lorraine"
+  to = "/french-bulldog-puppies/"
+  status = 301
+  force = true
