@@ -4,7 +4,7 @@ description: Meet Thumper, a solid blue French Bulldog with a velvety coat, a wh
 subtitle: Blue Frenchie Thumper
 width: full
 image: /uploads/french-bulldog-puppies/thumper/thumper-1.webp
-hero_focus: "20% 81%"
+hero_focus: "22% 81%"
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:

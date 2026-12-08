@@ -5,7 +5,7 @@ subtitle: Chocolate Merle Frenchie Penny
 width: full
 image: /uploads/french-bulldog-puppies/penny/penny-1.webp
 hero_focus: "100% 98%"
-hero_zoom: 1.26
+hero_zoom: 1.1
 topics: [Our Puppies, "Chocolate Merle French Bulldog"]
 
 navbar:

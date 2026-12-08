@@ -5,7 +5,7 @@ subtitle: Blue Frenchie Rex
 width: full
 image: /uploads/french-bulldog-puppies/rex/rex-1.webp
 hero_focus: "0% 100%"
-hero_zoom: 1.35
+hero_zoom: 1.2
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:

@@ -4,8 +4,8 @@ description: Meet Lilo, a black and tan French Bulldog girl with tan brows, a ta
 subtitle: Black and Tan Frenchie Lilo
 width: full
 image: /uploads/french-bulldog-puppies/lilo/lilo-1.webp
-hero_focus: "30% 100%"
-hero_zoom: 1.35
+hero_focus: "31% 100%"
+hero_zoom: 1.17
 topics: [Our Puppies, "Black and Tan French Bulldog"]
 
 navbar:

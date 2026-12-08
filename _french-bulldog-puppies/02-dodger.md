@@ -4,8 +4,7 @@ description: Meet Dodger, a blue fawn French Bulldog boy with blue eyes, a warm 
 subtitle: Blue Fawn Frenchie Dodger
 width: full
 image: /uploads/french-bulldog-puppies/dodger/dodger-1.webp
-hero_focus: "100% 92%"
-hero_zoom: 1.21
+hero_focus: "99% 92%"
 topics: [Our Puppies, "Blue Fawn French Bulldog"]
 
 navbar:

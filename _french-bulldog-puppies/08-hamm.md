@@ -4,8 +4,8 @@ description: Meet Hamm, a chocolate merle and tan French Bulldog boy with blue e
 subtitle: Chocolate Merle and Tan Frenchie Hamm
 width: full
 image: /uploads/french-bulldog-puppies/hamm/hamm-1.webp
-hero_focus: "32% 100%"
-hero_zoom: 1.45
+hero_focus: "33% 100%"
+hero_zoom: 1.25
 topics: [Our Puppies, "Chocolate Merle and Tan French Bulldog"]
 
 navbar:

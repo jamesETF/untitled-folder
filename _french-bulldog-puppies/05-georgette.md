@@ -5,7 +5,7 @@ subtitle: Lilac Merle Frenchie Georgette
 width: full
 image: /uploads/french-bulldog-puppies/georgette/georgette-1.webp
 hero_focus: "50% 100%"
-hero_zoom: 1.32
+hero_zoom: 1.2
 topics: [Our Puppies, "Lilac Merle French Bulldog"]
 
 navbar:

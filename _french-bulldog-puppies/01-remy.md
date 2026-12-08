@@ -4,7 +4,7 @@ description: Meet Remy, a chocolate and tan French Bulldog boy with tan brows, a
 subtitle: Chocolate and Tan Frenchie Remy
 width: full
 image: /uploads/french-bulldog-puppies/remy/remy-1.webp
-hero_focus: "3% 48%"
+hero_focus: "6% 48%"
 topics: [Our Puppies, "Chocolate and Tan French Bulldog"]
 
 navbar:
