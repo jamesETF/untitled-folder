@@ -4,6 +4,8 @@ description: Meet Georgette, a lilac merle French Bulldog girl with blue eyes an
 subtitle: Lilac Merle Frenchie Georgette
 width: full
 image: /uploads/french-bulldog-puppies/georgette/georgette-1.webp
+hero_focus: "50% 100%"
+hero_zoom: 1.32
 topics: [Our Puppies, "Lilac Merle French Bulldog"]
 
 navbar:
@@ -1168,7 +1170,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/georgette/georgette-1.webp"
     alt="Georgette, a Lilac Merle French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

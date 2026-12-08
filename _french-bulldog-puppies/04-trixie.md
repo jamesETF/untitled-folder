@@ -4,6 +4,7 @@ description: Meet Trixie, a chocolate merle French Bulldog girl with bright blue
 subtitle: Chocolate Merle Frenchie Trixie
 width: full
 image: /uploads/french-bulldog-puppies/trixie/trixie-1.webp
+hero_focus: "3% 68%"
 topics: [Our Puppies, "Chocolate Merle French Bulldog"]
 
 navbar:
@@ -1168,7 +1169,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/trixie/trixie-1.webp"
     alt="Trixie, a Chocolate Merle French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

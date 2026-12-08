@@ -4,6 +4,8 @@ description: Meet Penny, a chocolate merle French Bulldog girl with a freckled c
 subtitle: Chocolate Merle Frenchie Penny
 width: full
 image: /uploads/french-bulldog-puppies/penny/penny-1.webp
+hero_focus: "100% 98%"
+hero_zoom: 1.26
 topics: [Our Puppies, "Chocolate Merle French Bulldog"]
 
 navbar:
@@ -1154,7 +1156,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/penny/penny-1.webp"
     alt="Penny, a Chocolate Merle French Bulldog puppy with blue-grey eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"
