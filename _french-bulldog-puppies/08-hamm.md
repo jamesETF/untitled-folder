@@ -4,6 +4,8 @@ description: Meet Hamm, a chocolate merle and tan French Bulldog boy with blue e
 subtitle: Chocolate Merle and Tan Frenchie Hamm
 width: full
 image: /uploads/french-bulldog-puppies/hamm/hamm-1.webp
+hero_focus: "33% 100%"
+hero_zoom: 1.25
 topics: [Our Puppies, "Chocolate Merle and Tan French Bulldog"]
 
 navbar:
@@ -1168,7 +1170,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/hamm/hamm-1.webp"
     alt="Hamm, a Chocolate Merle and Tan French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

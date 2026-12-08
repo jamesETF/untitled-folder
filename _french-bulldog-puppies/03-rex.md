@@ -4,6 +4,8 @@ description: Meet Rex, a blue French Bulldog boy with a smooth blue-gray coat, c
 subtitle: Blue Frenchie Rex
 width: full
 image: /uploads/french-bulldog-puppies/rex/rex-1.webp
+hero_focus: "0% 100%"
+hero_zoom: 1.2
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:
@@ -1169,7 +1171,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/rex/rex-1.webp"
     alt="Rex, a Blue French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

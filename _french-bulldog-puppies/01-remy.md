@@ -4,6 +4,7 @@ description: Meet Remy, a chocolate and tan French Bulldog boy with tan brows, a
 subtitle: Chocolate and Tan Frenchie Remy
 width: full
 image: /uploads/french-bulldog-puppies/remy/remy-1.webp
+hero_focus: "6% 48%"
 topics: [Our Puppies, "Chocolate and Tan French Bulldog"]
 
 navbar:
@@ -1169,7 +1170,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/remy/remy-1.webp"
     alt="Remy, a Chocolate and Tan French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

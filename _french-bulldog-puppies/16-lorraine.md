@@ -4,6 +4,7 @@ description: Meet Lorraine, a blue merle French Bulldog girl with a speckled sil
 subtitle: Blue Merle Frenchie Lorraine
 width: full
 image: /uploads/french-bulldog-puppies/lorraine/lorraine-1.webp
+hero_focus: "50% 14%"
 topics: [Our Puppies, "Blue Merle French Bulldog"]
 
 navbar:
@@ -1154,7 +1155,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/lorraine/lorraine-1.webp"
     alt="Lorraine, a Blue Merle French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

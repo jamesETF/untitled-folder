@@ -4,6 +4,8 @@ description: Meet Dodger, a blue fawn French Bulldog boy with blue eyes, a warm 
 subtitle: Blue Fawn Frenchie Dodger
 width: full
 image: /uploads/french-bulldog-puppies/dodger/dodger-1.webp
+hero_focus: "99% 92%"
+hero_zoom: 1.1
 topics: [Our Puppies, "Blue Fawn French Bulldog"]
 
 navbar:
@@ -1169,7 +1171,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/dodger/dodger-1.webp"
     alt="Dodger, a Blue Fawn French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

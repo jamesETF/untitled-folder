@@ -4,6 +4,7 @@ description: Meet Ellie, a fawn merle French Bulldog girl with blue-gray eyes an
 subtitle: Fawn Merle Frenchie Ellie
 width: full
 image: /uploads/french-bulldog-puppies/ellie/ellie-1.webp
+hero_focus: "92% 0%"
 topics: [Our Puppies, "Fawn Merle French Bulldog"]
 
 navbar:
@@ -1168,7 +1169,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/ellie/ellie-1.webp"
     alt="Ellie, a Fawn Merle French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

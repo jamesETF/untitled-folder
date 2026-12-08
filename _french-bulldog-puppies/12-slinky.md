@@ -4,6 +4,7 @@ description: Meet Slinky, a chocolate merle and tan French Bulldog boy with blue
 subtitle: Chocolate Merle and Tan Frenchie Slinky
 width: full
 image: /uploads/french-bulldog-puppies/slinky/slinky-1.webp
+hero_focus: "83% 89%"
 topics: [Our Puppies, "Chocolate Merle and Tan French Bulldog"]
 
 navbar:
@@ -1168,7 +1169,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/slinky/slinky-1.webp"
     alt="Slinky, a Chocolate Merle and Tan French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

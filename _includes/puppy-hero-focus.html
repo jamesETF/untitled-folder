@@ -1,0 +1,11 @@
+{%- comment -%}
+Hero photo focus for a puppy page (James, Dec 7, 2026). Front matter:
+  hero_focus: "X% Y%"   where the face is: the hero <img> gets object-position X% Y% (default center 30%).
+                         X steers phones (the wide photo is cut at the sides), Y steers desktops (cut top/bottom).
+  hero_zoom: 1.2        optional, phones only: enlarges the photo from its bottom edge (anchored on the focus X, so a
+                         face at a photo edge stays in frame) so a low face rises above the status pill and name.
+                         Keep it gentle (1.1-1.25): eyes just above the pill, ears still in frame.
+                         CSS: _includes/puppy-hero-focus-style.html.
+Used inside the hero <img> tag: class="luna-hero__img"{% include puppy-hero-focus.html %}
+{%- endcomment -%}
+{%- if page.hero_focus or page.hero_zoom %} style="{% if page.hero_focus %}object-position: {{ page.hero_focus }};{% endif %}{% if page.hero_zoom %} --hero-zoom: {{ page.hero_zoom }}; --hero-zoom-x: {{ page.hero_focus | default: "50%" | split: " " | first }};{% endif %}"{% endif -%}

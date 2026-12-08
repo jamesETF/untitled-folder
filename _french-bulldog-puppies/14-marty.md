@@ -4,6 +4,7 @@ description: Meet Marty, a solid blue French Bulldog boy with blue eyes and tall
 subtitle: Blue Frenchie Marty
 width: full
 image: /uploads/french-bulldog-puppies/marty/marty-1.webp
+hero_focus: "50% 43%"
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:
@@ -1154,7 +1155,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/marty/marty-1.webp"
     alt="Marty, a Blue French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

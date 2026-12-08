@@ -4,6 +4,8 @@ description: Meet Dug, a blue and tan French Bulldog boy with a deep slate coat,
 subtitle: Blue and Tan Frenchie Dug
 width: full
 image: /uploads/french-bulldog-puppies/dug/dug-1.webp
+hero_focus: "61% 100%"
+hero_zoom: 1.2
 topics: [Our Puppies, "Blue and Tan French Bulldog"]
 
 navbar:
@@ -1154,7 +1156,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/dug/dug-1.webp"
     alt="Dug, a Blue and Tan French Bulldog puppy with blue-grey eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"

@@ -4,6 +4,7 @@ description: Meet Einstein, a blue French Bulldog boy with blue eyes and a littl
 subtitle: Blue Frenchie Einstein
 width: full
 image: /uploads/french-bulldog-puppies/einstein/einstein-1.webp
+hero_focus: "50% 26%"
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:
@@ -1154,7 +1155,7 @@ html, body {
   <img
     src="/uploads/french-bulldog-puppies/einstein/einstein-1.webp"
     alt="Einstein, a Blue French Bulldog puppy with blue eyes available from Ethical Frenchie"
-    class="luna-hero__img"
+    class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
     height="800"
