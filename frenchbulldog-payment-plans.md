@@ -334,6 +334,30 @@ html, body { overflow-x: hidden; }
   </div>
 </section>
 
+<!-- ═══════════════ 5. TIPS + HONEST NOTE ═══════════════ -->
+<section class="luna-section" style="background: var(--luna-bg);" aria-labelledby="fin-tips-title">
+  <div class="luna-container luna-reveal">
+    <div class="fin-two">
+      <div>
+        <span class="luna-eyebrow">Before you apply</span>
+        <h2 class="luna-heading luna-heading--md" id="fin-tips-title">What helps you get approved</h2>
+        <ul class="fin-tips">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Decent credit.</strong> It doesn't have to be perfect, Terrace looks at all credit profiles.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Steady work.</strong> Consistent employment seems to go a long way.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>A co-signer.</strong> If your credit is still building, a co-signer can help.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>18 or older.</strong> That's required to apply.</span></li>
+        </ul>
+      </div>
+      <div class="fin-note">
+        <span class="luna-eyebrow" style="color:#7a5b12;">A quick, honest note</span>
+        <p class="fin-note__text">We're not going to push anyone into financing a pup. A Frenchie is a big commitment, and food, vet visits and everything else keep coming after the last payment.</p>
+        <p class="fin-note__text">That said, we get it. When the right pup comes along, the wait can be the hardest part. If financing is what makes it work for your family, we're happy to help you look at your options.</p>
+        <p class="fin-note__sign">The Ethical Frenchie family</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════════ 6. FAQ ═══════════════ -->
 <section class="luna-section" style="background: var(--luna-bg-warm);" aria-labelledby="fin-faq-title">
   <div class="luna-container luna-container--narrow luna-reveal">
