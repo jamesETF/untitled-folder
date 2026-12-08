@@ -106,6 +106,7 @@ html, body { overflow-x: hidden; }
   .fin-hero__grid { grid-template-columns: 1fr; }
   .fin-hero__photo { aspect-ratio: 16 / 11; }
   .fin-hero__buttons .luna-btn { flex: 1 1 100%; }
+  .fin-hero__photo img { object-position: 82% 64%; }
 }
 
 /* --- 2. Trust strip --- */
@@ -201,7 +202,8 @@ html, body { overflow-x: hidden; }
 .luna-cta-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-top: 1px solid var(--luna-border); padding: 12px 16px; padding-right: 72px; display: flex; gap: 10px; justify-content: center; transform: translateY(100%); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 -4px 24px rgba(0,0,0,0.08); }
 .luna-cta-bar.is-visible { transform: translateY(0); }
 .luna-cta-bar__btn { flex: 1; max-width: 240px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 18px; border-radius: var(--luna-radius-pill); font-family: var(--luna-font); font-size: 0.85rem; font-weight: 700; text-decoration: none; text-align: center; cursor: pointer; border: none; line-height: 1; }
-.luna-cta-bar__btn--primary { background: var(--luna-primary); color: #fff; }
+.luna-cta-bar__btn--primary { background: var(--luna-primary); color: #fff; flex: 1.5; }
+@media (max-width: 400px) { .luna-cta-bar__btn { font-size: 0.8rem; padding: 14px 12px; white-space: nowrap; } }
 .luna-cta-bar__btn--primary:hover { background: var(--luna-primary-light); color: #fff; }
 .luna-cta-bar__btn--secondary { background: transparent; color: var(--luna-primary); border: 2px solid var(--luna-primary); }
 .luna-cta-bar__btn svg { width: 18px; height: 18px; flex-shrink: 0; }
@@ -441,10 +443,7 @@ html, body { overflow-x: hidden; }
 <!-- Mobile sticky CTA bar -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
   <a href="https://cutt.ly/Ethical-Frenchie" target="_blank" rel="noopener" class="luna-cta-bar__btn luna-cta-bar__btn--primary" data-fin-apply="sticky">Check my options</a>
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--secondary fin-chat">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-    Message us
-  </button>
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--secondary fin-chat">Message us</button>
 </div>
 
 <script>
