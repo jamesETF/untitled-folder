@@ -1,6 +1,7 @@
 ---
-title: French Bulldog Financing & Payment Plans
-description: "Finance your French Bulldog puppy with Terrace Pets: one quick application, a soft credit check that won't affect your score, and no application fee."
+title: French Bulldog Puppy Financing & Payment Plans
+description: "Puppy financing for your French Bulldog through Terrace Pets. One short application, no application fee, and a soft credit check that won't hurt your score."
+hubspot_eager: true
 image: /uploads/french-bulldog-puppies/perdita/perdita-1.webp
 width: full
 navbar:
@@ -99,9 +100,6 @@ html, body { overflow-x: hidden; }
 .fin-hero__fine svg { width: 15px; height: 15px; color: var(--luna-gold-light); flex-shrink: 0; }
 .fin-hero__photo { position: relative; border-radius: var(--luna-radius-lg); overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.35); aspect-ratio: 4 / 5; background: #2a0a16; }
 .fin-hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block; }
-.fin-hero__badge { position: absolute; left: 16px; bottom: 16px; background: rgba(255,255,255,0.95); color: var(--luna-heading); border-radius: var(--luna-radius); padding: 12px 16px; font-family: var(--luna-font); box-shadow: var(--luna-shadow-md); }
-.fin-hero__badge strong { display: block; font-size: 1.35rem; font-weight: 800; color: var(--luna-primary); line-height: 1.1; }
-.fin-hero__badge span { font-size: 0.72rem; font-weight: 600; color: var(--luna-text-light); }
 @media (max-width: 768px) {
   .fin-hero__grid { grid-template-columns: 1fr; }
   .fin-hero__photo { aspect-ratio: 16 / 11; }
@@ -155,12 +153,7 @@ html, body { overflow-x: hidden; }
 .fin-card__list svg { width: 18px; height: 18px; color: var(--luna-primary); flex-shrink: 0; margin-top: 2px; }
 @media (max-width: 768px) { .fin-ways { grid-template-columns: 1fr; } .fin-card .luna-btn { width: 100%; } }
 
-.fin-example { margin-top: 20px; background: var(--luna-bg-warm); border: 1px dashed var(--luna-border); border-radius: var(--luna-radius-lg); padding: clamp(22px, 3vw, 30px); display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; }
-.fin-example__amount { font-family: var(--luna-font-accent); font-style: italic; font-weight: 700; font-size: clamp(2.2rem, 5vw, 3rem); color: var(--luna-primary); line-height: 1; white-space: nowrap; }
-.fin-example__amount small { font-family: var(--luna-font); font-style: normal; font-size: 0.95rem; font-weight: 700; color: var(--luna-text-light); }
-.fin-example__text { font-family: var(--luna-font); font-size: 0.92rem; line-height: 1.65; color: var(--luna-text); margin: 0; }
-@media (max-width: 560px) { .fin-example { grid-template-columns: 1fr; gap: 10px; } }
-
+@media (max-width: 560px) { 
 /* --- 5. Tips + honest note --- */
 .fin-two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); align-items: start; }
 .fin-tips { list-style: none; padding: 0; margin: 0; font-family: var(--luna-font); }
@@ -216,9 +209,9 @@ html, body { overflow-x: hidden; }
   <div class="luna-container">
     <div class="fin-hero__grid">
       <div>
-        <span class="fin-hero__kicker">French Bulldog financing &amp; payment plans</span>
+        <span class="fin-hero__kicker">French Bulldog puppy financing &amp; payment plans</span>
         <h1 class="fin-hero__title">Finance your Frenchie</h1>
-        <p class="fin-hero__lead">Bring your pup home now and pay over time. One short application with our partner, Terrace Pets, matches you with lenders, and checking your options won't touch your credit score.</p>
+        <p class="fin-hero__lead">Bring your pup home now and pay over time. Our pet financing partner, Terrace Pets, sends one short application out to their lenders, and seeing your options won't touch your credit score.</p>
         <div class="fin-hero__buttons">
           <a href="https://cutt.ly/Ethical-Frenchie" target="_blank" rel="noopener" class="luna-btn luna-btn--white luna-btn--lg" data-fin-apply="hero">
             Check my options
@@ -237,7 +230,6 @@ html, body { overflow-x: hidden; }
       </div>
       <div class="fin-hero__photo">
         <img src="/uploads/french-bulldog-puppies/perdita/perdita-1.webp" alt="Lilac merle French Bulldog puppy with blue eyes from Ethical Frenchie" width="1320" height="1334" fetchpriority="high">
-        <div class="fin-hero__badge"><strong>~$100/mo</strong><span>what our families have usually paid</span></div>
       </div>
     </div>
   </div>
@@ -271,8 +263,8 @@ html, body { overflow-x: hidden; }
 <section class="luna-section" style="background: var(--luna-bg);" aria-labelledby="fin-steps-title">
   <div class="luna-container luna-reveal">
     <div class="luna-center">
-      <span class="luna-eyebrow--accent">Four simple steps</span>
-      <h2 class="luna-heading luna-heading--lg" id="fin-steps-title">How to apply</h2>
+      <span class="luna-eyebrow--accent">Here's how it works</span>
+      <h2 class="luna-heading luna-heading--lg" id="fin-steps-title">How to apply for puppy financing</h2>
       <hr class="luna-divider">
     </div>
     <ol class="fin-steps">
@@ -311,15 +303,15 @@ html, body { overflow-x: hidden; }
 <section class="luna-section" style="background: var(--luna-bg-muted);" aria-labelledby="fin-ways-title">
   <div class="luna-container luna-reveal">
     <div class="luna-center">
-      <span class="luna-eyebrow--accent">Your choice</span>
-      <h2 class="luna-heading luna-heading--lg" id="fin-ways-title">Two ways to pay over time</h2>
+      <span class="luna-eyebrow--accent">Pick what works for you</span>
+      <h2 class="luna-heading luna-heading--lg" id="fin-ways-title">Puppy payment plans: two ways to pay over time</h2>
       <hr class="luna-divider">
     </div>
     <div class="fin-ways">
       <div class="fin-card fin-card--featured">
         <span class="fin-card__tag">Bring your pup home now</span>
         <h3 class="fin-card__title">Financing through Terrace Pets</h3>
-        <p class="fin-card__text">Apply online, get matched with a lender and bring your pup home once your terms are set. Best if you want your Frenchie now and smaller monthly payments.</p>
+        <p class="fin-card__text">Apply online, get matched with a lender and bring your pup home once your terms are set. Best if you want your Frenchie now and would rather pay it off month to month.</p>
         <ul class="fin-card__list">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Your pup goes home with you</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Pay the lender monthly</li>
@@ -339,34 +331,6 @@ html, body { overflow-x: hidden; }
         <button type="button" class="luna-btn luna-btn--outline fin-chat">Ask about a payment plan</button>
       </div>
     </div>
-    <div class="fin-example">
-      <div class="fin-example__amount">~$100<small>/mo</small></div>
-      <p class="fin-example__text"><strong>What payments usually look like.</strong> From what our families have told us, financed payments have landed around $100 a month, depending on how long they stretched it out. Your actual rate comes from the lender, not from us, so we honestly can't tell you your APR ahead of time.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ 5. TIPS + HONEST NOTE ═══════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-labelledby="fin-tips-title">
-  <div class="luna-container luna-reveal">
-    <div class="fin-two">
-      <div>
-        <span class="luna-eyebrow">Before you apply</span>
-        <h2 class="luna-heading luna-heading--md" id="fin-tips-title">What helps you get approved</h2>
-        <ul class="fin-tips">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Decent credit.</strong> It doesn't have to be perfect, Terrace looks at all credit profiles.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Steady work.</strong> Consistent employment seems to go a long way.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>A co-signer.</strong> If your credit is still building, a co-signer can help.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>18 or older.</strong> That's required to apply.</span></li>
-        </ul>
-      </div>
-      <div class="fin-note">
-        <span class="luna-eyebrow" style="color:#7a5b12;">A quick, honest note</span>
-        <p class="fin-note__text">We're not going to push anyone into financing a pup. A Frenchie is a big commitment, and food, vet visits and everything else keep coming after the last payment.</p>
-        <p class="fin-note__text">That said, we get it. When the right pup comes along, the wait can be the hardest part. If financing is what makes it work for your family, we're happy to help you look at your options.</p>
-        <p class="fin-note__sign">The Ethical Frenchie family</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -374,8 +338,8 @@ html, body { overflow-x: hidden; }
 <section class="luna-section" style="background: var(--luna-bg-warm);" aria-labelledby="fin-faq-title">
   <div class="luna-container luna-container--narrow luna-reveal">
     <div class="luna-center">
-      <span class="luna-eyebrow--accent">Good questions</span>
-      <h2 class="luna-heading luna-heading--lg" id="fin-faq-title">Financing FAQ</h2>
+      <span class="luna-eyebrow--accent">Questions we get a lot</span>
+      <h2 class="luna-heading luna-heading--lg" id="fin-faq-title">Puppy financing FAQ</h2>
       <hr class="luna-divider">
     </div>
     <div class="luna-accordion" id="luna-accordion">
@@ -385,11 +349,19 @@ html, body { overflow-x: hidden; }
       </div>
       <div class="luna-accordion__item">
         <h3 style="margin:0"><button type="button" class="luna-accordion__trigger" aria-expanded="false">What interest rate will I get?<span class="luna-accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button></h3>
-        <div class="luna-accordion__body"><p>We don't set it and we don't see it ahead of time. The lender decides based on your application. From our experience, payments have been around $100 a month depending on the term people picked.</p></div>
+        <div class="luna-accordion__body"><p>We don't set it and we don't see it ahead of time. The lender decides based on your application, and you'll see the rate and terms before you agree to anything.</p></div>
       </div>
       <div class="luna-accordion__item">
         <h3 style="margin:0"><button type="button" class="luna-accordion__trigger" aria-expanded="false">How much can I finance?<span class="luna-accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button></h3>
         <div class="luna-accordion__body"><p>Terrace Pets works with amounts up to $15,000. Programs and amounts vary by state, so you'll see exactly what's available to you once you apply.</p></div>
+      </div>
+      <div class="luna-accordion__item">
+        <h3 style="margin:0"><button type="button" class="luna-accordion__trigger" aria-expanded="false">Is there a no credit check option?<span class="luna-accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button></h3>
+        <div class="luna-accordion__body"><p>Terrace starts with a soft credit check, which doesn't affect your score. If a lender picks up your application they may run a full check. If you'd rather not go through a lender at all, ask us about our in-house payment plan.</p></div>
+      </div>
+      <div class="luna-accordion__item">
+        <h3 style="margin:0"><button type="button" class="luna-accordion__trigger" aria-expanded="false">Can I apply from anywhere?<span class="luna-accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button></h3>
+        <div class="luna-accordion__body"><p>Yes. The application is online, so it doesn't matter where you live, though programs vary by state. We do pickups in New York and Chicago and hand-deliver pups across the country.</p></div>
       </div>
       <div class="luna-accordion__item">
         <h3 style="margin:0"><button type="button" class="luna-accordion__trigger" aria-expanded="false">What if I don't get approved?<span class="luna-accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button></h3>
@@ -410,7 +382,7 @@ html, body { overflow-x: hidden; }
 <!-- ═══════════════ 7. FINAL CTA ═══════════════ -->
 <section class="luna-final-cta luna-section" aria-label="Apply for financing">
   <div class="luna-container luna-container--narrow luna-reveal">
-    <span class="luna-eyebrow" style="color: rgba(255,255,255,0.65);">Ready when you are</span>
+    <span class="luna-eyebrow" style="color: rgba(255,255,255,0.65);">Found your pup?</span>
     <h2 class="luna-final-cta__heading">See what you qualify for</h2>
     <p class="luna-final-cta__sub">It's free to apply and checking your options won't affect your credit score.</p>
     <div class="luna-final-cta__buttons">
@@ -496,8 +468,10 @@ html, body { overflow-x: hidden; }
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "Will checking my options hurt my credit?", "acceptedAnswer": {"@type": "Answer", "text": "No. Terrace uses a soft credit check to see which lenders might make you an offer, and that doesn't affect your score. If you go ahead with a lender, they may do their own credit check as part of approving you."}},
-    {"@type": "Question", "name": "What interest rate will I get?", "acceptedAnswer": {"@type": "Answer", "text": "We don't set it and we don't see it ahead of time. The lender decides based on your application. From our experience, payments have been around $100 a month depending on the term people picked."}},
+    {"@type": "Question", "name": "What interest rate will I get?", "acceptedAnswer": {"@type": "Answer", "text": "We don't set it and we don't see it ahead of time. The lender decides based on your application, and you'll see the rate and terms before you agree to anything."}},
     {"@type": "Question", "name": "How much can I finance?", "acceptedAnswer": {"@type": "Answer", "text": "Terrace Pets works with amounts up to $15,000. Programs and amounts vary by state, so you'll see exactly what's available to you once you apply."}},
+    {"@type": "Question", "name": "Is there a no credit check option?", "acceptedAnswer": {"@type": "Answer", "text": "Terrace starts with a soft credit check, which doesn't affect your score. If a lender picks up your application they may run a full check. If you'd rather not go through a lender at all, ask us about our in-house payment plan."}},
+    {"@type": "Question", "name": "Can I apply from anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The application is online, so it doesn't matter where you live, though programs vary by state. We do pickups in New York and Chicago and hand-deliver pups across the country."}},
     {"@type": "Question", "name": "What if I don't get approved?", "acceptedAnswer": {"@type": "Answer", "text": "Message us and we'll talk it through. A co-signer can help, and our in-house payment plan is another way to spread out the cost."}},
     {"@type": "Question", "name": "Can I just put down a deposit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A deposit (usually $500 to $1,000 depending on the pup) reserves your pup and goes toward the total price. Deposits are non-refundable but transferable, so if your plans change we'll apply it to a future litter."}},
     {"@type": "Question", "name": "Who do I ask about my application?", "acceptedAnswer": {"@type": "Answer", "text": "For questions about the application itself, Terrace's team is at 888-509-1370. For anything about your pup, message us anytime."}}
