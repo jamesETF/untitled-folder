@@ -5,6 +5,7 @@ subtitle: Blue Merle and Tan Frenchie Oliver
 width: full
 image: /uploads/french-bulldog-puppies/oliver/oliver-1.webp
 hero_focus: "0% 56%"
+hero_zoom: 1.12
 topics: [Our Puppies, "Blue Merle and Tan French Bulldog"]
 
 navbar:

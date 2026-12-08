@@ -1,5 +1,5 @@
 /* Puppy hero zoom, phones only (see _includes/puppy-hero-focus.html). Scaling from the bottom edge
    keeps the bottom of the photo in place and lifts a low face above the status pill and name. */
 @media (max-width: 768px) {
-  .luna-hero__img[style*="--hero-zoom"] { transform: scale(var(--hero-zoom)); transform-origin: 50% 100%; }
+  .luna-hero__img[style*="--hero-zoom"] { transform: scale(var(--hero-zoom)); transform-origin: var(--hero-zoom-x, 50%) 100%; }
 }

@@ -5,6 +5,7 @@ subtitle: Blue Fawn Frenchie Dodger
 width: full
 image: /uploads/french-bulldog-puppies/dodger/dodger-1.webp
 hero_focus: "99% 92%"
+hero_zoom: 1.1
 topics: [Our Puppies, "Blue Fawn French Bulldog"]
 
 navbar:
