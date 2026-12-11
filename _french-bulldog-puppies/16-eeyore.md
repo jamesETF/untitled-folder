@@ -433,13 +433,16 @@ html, body {
     grid-row: auto;
   }
 }
-/* 2 photos side by side (desktop). Phone keeps the single column. */
+/* 1 photo: one portrait cell, centered (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
-  .luna-gallery.luna-gallery--pair {
-    grid-template-columns: 1fr 1fr;
+  .luna-gallery.luna-gallery--single {
+    grid-template-columns: 1fr;
     grid-template-rows: 1fr;
+    aspect-ratio: 4 / 5;
+    max-width: 520px;
+    margin: 0 auto;
   }
-  .luna-gallery--pair .luna-gallery__img {
+  .luna-gallery--single .luna-gallery__img {
     object-position: center 30%;
   }
 }
@@ -1272,27 +1275,12 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <section class="luna-section" style="background: var(--luna-bg);" aria-label="Eeyore's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery luna-gallery--pair" data-uk-lightbox="animation: slide">
+    <div class="luna-gallery luna-gallery--single" data-uk-lightbox="animation: slide">
       <a href="/uploads/french-bulldog-puppies/eeyore/eeyore-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Eeyore - Blue Fluffy French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
           data-src="/uploads/french-bulldog-puppies/eeyore/eeyore-1.webp"
           alt="Eeyore the French Bulldog - Photo 1"
-          class="luna-gallery__img"
-          data-uk-img
-          loading="lazy"
-        >
-        <div class="luna-gallery__overlay" aria-hidden="true">
-          <div class="luna-gallery__zoom">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-          </div>
-        </div>
-      </a>
-      <a href="/uploads/french-bulldog-puppies/eeyore/eeyore-2.webp" class="luna-gallery__item" data-caption="Eeyore - Blue Fluffy French Bulldog">
-        <img
-          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/eeyore/eeyore-2.webp"
-          alt="Eeyore the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1697,8 +1685,7 @@ block_title="false"
   "name": "Eeyore - Blue Fluffy French Bulldog Puppy",
   "description": "Meet Eeyore, a blue fluffy French Bulldog boy with fringed ears and gentle blue-gray eyes — thoughtful, loyal and soft-hearted.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/eeyore/eeyore-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/eeyore/eeyore-2.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/eeyore/eeyore-1.webp"
   ],
   "sku": "eeyore-2026",
   "productionDate": "{{ page.dob }}",
