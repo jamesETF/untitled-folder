@@ -1,11 +1,11 @@
 ---
-title: Cleo
-description: Meet Cleo, a blue merle and tan fluffy French Bulldog girl with a dark patch over one eye — playful, sweet and a born charmer.
-subtitle: Blue Merle and Tan Fluffy Frenchie Cleo
+title: Tramp
+description: Meet Tramp, a blue and tan fluffy French Bulldog boy with blue-gray eyes and tan socks — scruffy, charming and street-smart.
+subtitle: Blue and Tan Fluffy Frenchie Tramp
 width: full
-image: /uploads/french-bulldog-puppies/cleo/cleo-1.webp
-hero_focus: "50% 39%"
-topics: [Our Puppies, "Blue Merle and Tan Fluffy French Bulldog"]
+image: /uploads/french-bulldog-puppies/tramp/tramp-1.webp
+hero_focus: "0% 37%"
+topics: [Our Puppies, "Blue and Tan Fluffy French Bulldog"]
 
 navbar:
   sticky: true
@@ -15,22 +15,22 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/cleo
+permalink: /french-bulldog-puppies/tramp
 hubspotneeded: true
 chat: true
 
-gender: Female
-color_coat: Blue Merle and Tan Fluffy
-age_weeks: 6
-dob: 2026-10-29
-ready_date: 2026-12-24
-estimated_adult_weight_lbs: "22-25"
+gender: Male
+color_coat: Blue and Tan Fluffy
+age_weeks: 7
+dob: 2026-10-21
+ready_date: 2026-12-16
+estimated_adult_weight_lbs: "25-28"
 price: 0
 status: available
 microchipped: false
 akc_papers: true
 parents: ""
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 
@@ -433,16 +433,12 @@ html, body {
     grid-row: auto;
   }
 }
-/* 1 photo: one portrait cell, centered (desktop). Phone keeps the single column. */
+/* 1 hero + 3 thumbs stacked in one column (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
-  .luna-gallery.luna-gallery--single {
-    grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
-    aspect-ratio: 4 / 5;
-    max-width: 520px;
-    margin: 0 auto;
+  .luna-gallery.luna-gallery--trio {
+    grid-template-rows: repeat(3, 1fr);
   }
-  .luna-gallery--single .luna-gallery__img {
+  .luna-gallery--trio .luna-gallery__img {
     object-position: center 30%;
   }
 }
@@ -1164,10 +1160,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Cleo hero">
+<section class="luna-hero" aria-label="Tramp hero">
   <img
-    src="/uploads/french-bulldog-puppies/cleo/cleo-1.webp"
-    alt="Cleo, a Blue Merle and Tan Fluffy French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/tramp/tramp-1.webp"
+    alt="Tramp, a Blue and Tan Fluffy French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
     class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
@@ -1181,8 +1177,8 @@ html, body {
         {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Cleo!</h1>
-      <p class="luna-hero__breed">Blue Merle and Tan Fluffy French Bulldog</p>
+      <h1 class="luna-hero__name">Hi, I'm Tramp!</h1>
+      <p class="luna-hero__breed">Blue and Tan Fluffy French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
@@ -1190,11 +1186,11 @@ html, body {
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">Female</span>
+        <span class="luna-hero__stat-value">Male</span>
         <span class="luna-hero__stat-label">Gender</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">~22-25 lbs</span>
+        <span class="luna-hero__stat-value">~25-28 lbs</span>
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
@@ -1211,10 +1207,10 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Cleo">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Tramp">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Merle and Tan Fluffy</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9794;&#65039;</span> Male</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue and Tan Fluffy</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> {% include puppy-age-weeks.html %} Weeks Old</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> {% include puppy-ready.html mode="plain" %}</li>
@@ -1274,14 +1270,59 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Cleo's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Tramp's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery luna-gallery--single" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/cleo/cleo-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Cleo - Blue Merle and Tan Fluffy French Bulldog">
+    <div class="luna-gallery luna-gallery--trio" data-uk-lightbox="animation: slide">
+      <a href="/uploads/french-bulldog-puppies/tramp/tramp-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Tramp - Blue and Tan Fluffy French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/cleo/cleo-1.webp"
-          alt="Cleo the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/tramp/tramp-1.webp"
+          alt="Tramp the French Bulldog - Photo 1"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/tramp/tramp-2.webp" class="luna-gallery__item" data-caption="Tramp - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/tramp/tramp-2.webp"
+          alt="Tramp the French Bulldog - Photo 2"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/tramp/tramp-3.webp" class="luna-gallery__item" data-caption="Tramp - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/tramp/tramp-3.webp"
+          alt="Tramp the French Bulldog - Photo 3"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/tramp/tramp-4.webp" class="luna-gallery__item" data-caption="Tramp - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/tramp/tramp-4.webp"
+          alt="Tramp the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1300,27 +1341,27 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Cleo">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Tramp">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Cleo</span>
+        <span class="luna-eyebrow--accent">Meet Tramp</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like Pinocchio's little goldfish, Cleo is playful and a little bit flirty, and she knows exactly how cute she is.</p>
+          <p class="luna-personality__quote">Like the scruffy charmer from Lady and the Tramp, Tramp can talk his way into any heart, and probably onto the couch too.</p>
           <div class="luna-personality__body">
-            <p>Named for the charming goldfish from Disney's Pinocchio, Cleo is <strong>playful, sweet and a born charmer</strong>. She plants her big paws, tilts her head and gives you a look that says she already knows she's won you over.</p>
-            <p>Her coat is a <strong>blue merle and tan fluffy</strong>: silvery merle with a <strong>dark patch over one eye</strong>, a soft white chest and light tan legs. Her blue-gray eyes finish off a face nobody forgets. She's <a href="/french-bulldog-puppies/belle">Belle</a>'s sister.</p>
-            <p>Playful, sweet and full of charm, Cleo will be <strong>ready to come home in late December</strong>, and her spot is open to reserve right now.</p>
+            <p>Named for the lovable rogue from Disney's Lady and the Tramp, Tramp is <strong>scruffy, charming and street-smart</strong>. He sits up tall on his quilt, ears perked, and cocks his head to size up everything going on around him.</p>
+            <p>His coat is a <strong>blue and tan fluffy</strong>: soft smoky blue with tan on his cheeks, chest and legs, and fuzzy tan paws. His <strong>blue-gray eyes</strong> give him a curious, mischievous look. He's <a href="/french-bulldog-puppies/lady">Lady</a>'s brother.</p>
+            <p>Charming, clever and full of personality, Tramp will be <strong>ready to come home in mid December</strong>, and his spot is open to reserve right now.</p>
           </div>
           <div class="luna-traits">
-            <span class="luna-trait">&#127872; Charming</span>
+            <span class="luna-trait">&#128526; Charming</span>
+            <span class="luna-trait">&#129504; Street-Smart</span>
             <span class="luna-trait">&#128062; Playful</span>
-            <span class="luna-trait">&#129505; Sweet</span>
-            <span class="luna-trait">&#128516; Cheeky</span>
-            <span class="luna-trait">&#9889; Spirited</span>
-            <span class="luna-trait">&#128150; Affectionate</span>
+            <span class="luna-trait">&#128269; Curious</span>
+            <span class="luna-trait">&#11088; Confident</span>
+            <span class="luna-trait">&#129309; Loyal</span>
           </div>
         </div>
       </div>
@@ -1349,7 +1390,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Cleo — Apply Now
+            Reserve Tramp — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1377,11 +1418,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Cleo's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Tramp's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Cleo's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Tramp's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1395,7 +1436,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Cleo will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
+            <p>Tramp will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1419,10 +1460,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Playful, sweet and a born charmer — a blue merle and tan fluffy girl with a one-of-a-kind face</li>
-              <li><strong>Ideal Home:</strong> A fun-loving family who'll enjoy her personality, apartment or house</li>
+              <li><strong>Personality:</strong> Scruffy, charming and street-smart — a blue and tan fluffy boy with a big personality</li>
+              <li><strong>Ideal Home:</strong> A fun-loving family that's up for a little adventure, city or suburb</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate — playful bursts, then a cozy nap in your lap</li>
+              <li><strong>Energy Level:</strong> Moderate — a playful explorer who loves a good cuddle after</li>
             </ul>
           </div>
         </div>
@@ -1440,12 +1481,12 @@ html, body {
           <div class="luna-accordion__body-inner">
             <ul>
               <li><strong>Breed:</strong> French Bulldog</li>
-              <li><strong>Gender:</strong> Female</li>
-              <li><strong>Color:</strong> Blue Merle and Tan Fluffy</li>
+              <li><strong>Gender:</strong> Male</li>
+              <li><strong>Color:</strong> Blue and Tan Fluffy</li>
               <li><strong>Eye Color:</strong> Blue-Gray</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready late December)</li>
-              <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
-              <li><strong>Date of Birth:</strong> October 29, 2026</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
+              <li><strong>Estimated Adult Weight:</strong> 25-28 lbs</li>
+              <li><strong>Date of Birth:</strong> October 21, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1465,7 +1506,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Cleo (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Tramp (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1529,11 +1570,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Cleo">
+<section class="luna-final-cta luna-section" aria-label="Apply for Tramp">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Cleo Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Cleo will be ready to come home in late December — start your application today and take the first step toward bringing Cleo home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Tramp Before He's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Tramp will be ready to come home in mid December — start your application today and take the first step toward bringing Tramp home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1562,11 +1603,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Cleo">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Tramp">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Cleo">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Tramp">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1684,26 +1725,29 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Cleo - Blue Merle and Tan Fluffy French Bulldog Puppy",
-  "description": "Meet Cleo, a blue merle and tan fluffy French Bulldog girl with a dark patch over one eye — playful, sweet and a born charmer.",
+  "name": "Tramp - Blue and Tan Fluffy French Bulldog Puppy",
+  "description": "Meet Tramp, a blue and tan fluffy French Bulldog boy with blue-gray eyes and tan socks — scruffy, charming and street-smart.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/cleo/cleo-1.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tramp/tramp-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tramp/tramp-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tramp/tramp-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tramp/tramp-4.webp"
   ],
-  "sku": "cleo-2026",
+  "sku": "tramp-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Breed", "value": "French Bulldog" },
-    { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
-    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue Merle and Tan Fluffy" },
+    { "@type": "PropertyValue", "name": "Gender", "value": "Male" },
+    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue and Tan Fluffy" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
-    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "22-25 lbs" },
+    { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "25-28 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Will be chipped at appropriate age" },
     { "@type": "PropertyValue", "name": "AKC Papers", "value": "Yes" }
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/cleo",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/tramp",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",

@@ -1,11 +1,11 @@
 ---
-title: Belle
-description: Meet Belle, a blue merle and tan fluffy French Bulldog girl with a dappled coat and soulful blue-gray eyes — curious, kind and quietly brave.
-subtitle: Blue Merle and Tan Fluffy Frenchie Belle
+title: Lady
+description: Meet Lady, a blue and tan fluffy French Bulldog girl with soft blue-gray eyes and tan paws — sweet, gentle and a little refined.
+subtitle: Blue and Tan Fluffy Frenchie Lady
 width: full
-image: /uploads/french-bulldog-puppies/belle/belle-1.webp
-hero_focus: "50% 27%"
-topics: [Our Puppies, "Blue Merle and Tan Fluffy French Bulldog"]
+image: /uploads/french-bulldog-puppies/lady/lady-1.webp
+hero_focus: "100% 37%"
+topics: [Our Puppies, "Blue and Tan Fluffy French Bulldog"]
 
 navbar:
   sticky: true
@@ -15,22 +15,22 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/belle
+permalink: /french-bulldog-puppies/lady
 hubspotneeded: true
 chat: true
 
 gender: Female
-color_coat: Blue Merle and Tan Fluffy
-age_weeks: 6
-dob: 2026-10-29
-ready_date: 2026-12-24
+color_coat: Blue and Tan Fluffy
+age_weeks: 7
+dob: 2026-10-21
+ready_date: 2026-12-16
 estimated_adult_weight_lbs: "22-25"
 price: 0
 status: available
 microchipped: false
 akc_papers: true
 parents: ""
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 
@@ -433,16 +433,12 @@ html, body {
     grid-row: auto;
   }
 }
-/* 1 photo: one portrait cell, centered (desktop). Phone keeps the single column. */
+/* 1 hero + 4 thumbs in a 2x2 block (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
-  .luna-gallery.luna-gallery--single {
-    grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
-    aspect-ratio: 4 / 5;
-    max-width: 520px;
-    margin: 0 auto;
+  .luna-gallery.luna-gallery--quad {
+    grid-template-columns: 2fr 1fr 1fr;
   }
-  .luna-gallery--single .luna-gallery__img {
+  .luna-gallery--quad .luna-gallery__img {
     object-position: center 30%;
   }
 }
@@ -1164,10 +1160,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Belle hero">
+<section class="luna-hero" aria-label="Lady hero">
   <img
-    src="/uploads/french-bulldog-puppies/belle/belle-1.webp"
-    alt="Belle, a Blue Merle and Tan Fluffy French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/lady/lady-1.webp"
+    alt="Lady, a Blue and Tan Fluffy French Bulldog puppy with blue-gray eyes available from Ethical Frenchie"
     class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
@@ -1181,8 +1177,8 @@ html, body {
         {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Belle!</h1>
-      <p class="luna-hero__breed">Blue Merle and Tan Fluffy French Bulldog</p>
+      <h1 class="luna-hero__name">Hi, I'm Lady!</h1>
+      <p class="luna-hero__breed">Blue and Tan Fluffy French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
@@ -1211,10 +1207,10 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Belle">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Lady">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9792;&#65039;</span> Female</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue Merle and Tan Fluffy</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue and Tan Fluffy</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> {% include puppy-age-weeks.html %} Weeks Old</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> {% include puppy-ready.html mode="plain" %}</li>
@@ -1274,14 +1270,74 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Belle's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Lady's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery luna-gallery--single" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/belle/belle-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Belle - Blue Merle and Tan Fluffy French Bulldog">
+    <div class="luna-gallery luna-gallery--quad" data-uk-lightbox="animation: slide">
+      <a href="/uploads/french-bulldog-puppies/lady/lady-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Lady - Blue and Tan Fluffy French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/belle/belle-1.webp"
-          alt="Belle the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/lady/lady-1.webp"
+          alt="Lady the French Bulldog - Photo 1"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/lady/lady-2.webp" class="luna-gallery__item" data-caption="Lady - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/lady/lady-2.webp"
+          alt="Lady the French Bulldog - Photo 2"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/lady/lady-3.webp" class="luna-gallery__item" data-caption="Lady - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/lady/lady-3.webp"
+          alt="Lady the French Bulldog - Photo 3"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/lady/lady-4.webp" class="luna-gallery__item" data-caption="Lady - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/lady/lady-4.webp"
+          alt="Lady the French Bulldog - Photo 4"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/lady/lady-5.webp" class="luna-gallery__item" data-caption="Lady - Blue and Tan Fluffy French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/lady/lady-5.webp"
+          alt="Lady the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1300,27 +1356,27 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Belle">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Lady">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Belle</span>
+        <span class="luna-eyebrow--accent">Meet Lady</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like her namesake from Beauty and the Beast, Belle is curious about the whole wide world, and she sees the good in everyone she meets.</p>
+          <p class="luna-personality__quote">Like her namesake from Lady and the Tramp, Lady is sweet and gentle with lovely manners, and she'll win your heart at first glance.</p>
           <div class="luna-personality__body">
-            <p>Named for the bright, big-hearted heroine of Beauty and the Beast, Belle is <strong>curious, kind and quietly brave</strong>. She studies everything around her with a thoughtful little look, as if she's reading the room like a favorite book.</p>
-            <p>Her coat is a <strong>blue merle and tan fluffy</strong>: silver dappled with dark spots, tan on her legs and paws, and a creamy patch on her chest. Her <strong>deep blue-gray eyes</strong> are the soulful kind you can't look away from. She's <a href="/french-bulldog-puppies/cleo">Cleo</a>'s sister.</p>
-            <p>Curious, kind and sweet, Belle will be <strong>ready to come home in late December</strong>, and her spot is open to reserve right now.</p>
+            <p>Named for the graceful heroine of Disney's Lady and the Tramp, Lady is <strong>sweet, gentle and a little refined</strong>. She sits politely on her quilt, showing off her bright yellow collar, and gives you a calm, thoughtful look, as if she's been waiting just for you.</p>
+            <p>Her coat is a <strong>blue and tan fluffy</strong>: soft smoky blue with tan on her cheeks, chest and legs, and a fluffy little tail. Her <strong>blue-gray eyes</strong> give her a soft, sweet expression. She's <a href="/french-bulldog-puppies/tramp">Tramp</a>'s sister.</p>
+            <p>Sweet, gentle and every inch a lady, Lady will be <strong>ready to come home in mid December</strong>, and her spot is open to reserve right now.</p>
           </div>
           <div class="luna-traits">
-            <span class="luna-trait">&#128269; Curious</span>
-            <span class="luna-trait">&#128218; Bright</span>
-            <span class="luna-trait">&#128155; Kind</span>
-            <span class="luna-trait">&#129409; Brave</span>
-            <span class="luna-trait">&#127801; Sweet</span>
-            <span class="luna-trait">&#128150; Affectionate</span>
+            <span class="luna-trait">&#128150; Sweet</span>
+            <span class="luna-trait">&#128155; Gentle</span>
+            <span class="luna-trait">&#127800; Graceful</span>
+            <span class="luna-trait">&#129505; Affectionate</span>
+            <span class="luna-trait">&#128171; Poised</span>
+            <span class="luna-trait">&#128578; Calm</span>
           </div>
         </div>
       </div>
@@ -1349,7 +1405,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Belle — Apply Now
+            Reserve Lady — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1377,11 +1433,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Belle's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Lady's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Belle's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Lady's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1395,7 +1451,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Belle will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
+            <p>Lady will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1419,10 +1475,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Curious, kind and quietly brave — a blue merle and tan fluffy girl with a soulful look</li>
-              <li><strong>Ideal Home:</strong> A warm family that will share her curiosity, apartment or house</li>
+              <li><strong>Personality:</strong> Sweet, gentle and a little refined — a blue and tan fluffy girl with lovely manners</li>
+              <li><strong>Ideal Home:</strong> A calm, loving home, perfect for first-time owners or families</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate — curious and playful, then happy to snuggle</li>
+              <li><strong>Energy Level:</strong> Low to moderate — happy to play, happier on your lap</li>
             </ul>
           </div>
         </div>
@@ -1441,11 +1497,11 @@ html, body {
             <ul>
               <li><strong>Breed:</strong> French Bulldog</li>
               <li><strong>Gender:</strong> Female</li>
-              <li><strong>Color:</strong> Blue Merle and Tan Fluffy</li>
+              <li><strong>Color:</strong> Blue and Tan Fluffy</li>
               <li><strong>Eye Color:</strong> Blue-Gray</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready late December)</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready mid December)</li>
               <li><strong>Estimated Adult Weight:</strong> 22-25 lbs</li>
-              <li><strong>Date of Birth:</strong> October 29, 2026</li>
+              <li><strong>Date of Birth:</strong> October 21, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1465,7 +1521,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Belle (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Lady (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1529,11 +1585,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Belle">
+<section class="luna-final-cta luna-section" aria-label="Apply for Lady">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Belle Before She's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Belle will be ready to come home in late December — start your application today and take the first step toward bringing Belle home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Lady Before She's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Lady will be ready to come home in mid December — start your application today and take the first step toward bringing Lady home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1562,11 +1618,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Belle">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Lady">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Belle">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Lady">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1684,18 +1740,22 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Belle - Blue Merle and Tan Fluffy French Bulldog Puppy",
-  "description": "Meet Belle, a blue merle and tan fluffy French Bulldog girl with a dappled coat and soulful blue-gray eyes — curious, kind and quietly brave.",
+  "name": "Lady - Blue and Tan Fluffy French Bulldog Puppy",
+  "description": "Meet Lady, a blue and tan fluffy French Bulldog girl with soft blue-gray eyes and tan paws — sweet, gentle and a little refined.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/belle/belle-1.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/lady/lady-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/lady/lady-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/lady/lady-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/lady/lady-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/lady/lady-5.webp"
   ],
-  "sku": "belle-2026",
+  "sku": "lady-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Breed", "value": "French Bulldog" },
     { "@type": "PropertyValue", "name": "Gender", "value": "Female" },
-    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue Merle and Tan Fluffy" },
+    { "@type": "PropertyValue", "name": "Color/Coat", "value": "Blue and Tan Fluffy" },
     { "@type": "PropertyValue", "name": "Age", "value": "{% include puppy-age-weeks.html %} weeks" },
     { "@type": "PropertyValue", "name": "Estimated Adult Weight", "value": "22-25 lbs" },
     { "@type": "PropertyValue", "name": "Microchipped", "value": "Will be chipped at appropriate age" },
@@ -1703,7 +1763,7 @@ block_title="false"
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/belle",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/lady",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",
