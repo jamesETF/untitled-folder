@@ -4,6 +4,10 @@ width: full
 section: large
 description: Learn about French Bulldog colors, including personality and prices, from blue and merle to lilac and fluffy. Join the waitlist for your dream puppy.
 permalink: /puppies/upcoming-colors
+date: 2020-10-04
+last_modified_at: 2026-10-14
+seo:
+  type: Article
 header:
   layout: center # Options: left, center, 1-1, 1-2, 1-3 or 2-3
   background_image: header-6.jpg

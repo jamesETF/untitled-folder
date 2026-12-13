@@ -7,4 +7,5 @@ gender: Male
 color_coat: Blue
 status: sold
 sitemap: false
+listed: 2026-10-12
 ---

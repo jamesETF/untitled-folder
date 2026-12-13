@@ -32,6 +32,7 @@ hubspotneeded: true
 redirect_from:
 - /ethicalfrenchie
 - /uploads/
+last_modified_at: 2026-12-04
 ---
 
 {% if site.template == 'base' %}

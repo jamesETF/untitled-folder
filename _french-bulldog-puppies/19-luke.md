@@ -7,4 +7,5 @@ gender: Male
 color_coat: Blue Pied
 status: sold
 sitemap: false
+listed: 2026-06-20
 ---
