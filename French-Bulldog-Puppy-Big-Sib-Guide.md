@@ -698,23 +698,22 @@ html { scroll-behavior: smooth; }
         { "@type": "Thing", "name": "Introducing a new puppy to a resident dog" }
       ],
       "citation": [
-        { "@type": "Organization", "name": "American Kennel Club" },
-        { "@type": "Organization", "name": "VCA Animal Hospitals" },
-        { "@type": "Organization", "name": "Dogs Trust" },
-        { "@type": "Organization", "name": "Purina" },
-        { "@type": "Organization", "name": "Karen Pryor Clicker Training" },
-        { "@type": "Organization", "name": "Dogs Playing for Life" },
-        { "@type": "Organization", "name": "Animal Humane Society" },
-        { "@type": "Organization", "name": "San Diego Humane Society" },
-        { "@type": "Organization", "name": "Peninsula Humane Society & SPCA" },
-        { "@type": "Organization", "name": "Show Dog Prep School" },
-        { "@type": "Organization", "name": "So Much Pet-ential" },
-        { "@type": "Organization", "name": "Astro Loyalty" },
-        { "@type": "Organization", "name": "CVETS" },
-        { "@type": "Organization", "name": "Where's the Frenchie" }
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "American Kennel Club" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "VCA Animal Hospitals" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Dogs Trust" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Purina" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Karen Pryor Clicker Training" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Dogs Playing for Life" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Animal Humane Society" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "San Diego Humane Society" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Peninsula Humane Society & SPCA" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Show Dog Prep School" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "So Much Pet-ential" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Astro Loyalty" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "CVETS" } },
+        { "@type": "CreativeWork", "publisher": { "@type": "Organization", "name": "Where's the Frenchie" } }
       ],
-      "associatedMedia": { "@id": "{{ pdf_url }}" },
-      "hasPart": { "@id": "{{ page_abs }}#guide" }
+      "hasPart": [ { "@id": "{{ page_abs }}#guide" }, { "@id": "{{ pdf_url }}" } ]
     },
     {
       "@type": "DigitalDocument",

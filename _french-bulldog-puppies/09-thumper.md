@@ -30,7 +30,8 @@ status: available
 microchipped: true
 akc_papers: true
 parents: ""
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-08
+listed: 2026-11-26
 ---
 
 

@@ -12,7 +12,7 @@ navbar:
   transparent_color: light
 header:
   layout: center # Options: center 1-2 or 2-3
-  background_image: /merle-french-bulldog-diamond/diamond.jpg
+  background_image: merle-french-bulldog-diamond/diamond.jpg
   background_overlay: "rgba(0, 0, 0, 0.5)"
   color: light
   header_size: small
