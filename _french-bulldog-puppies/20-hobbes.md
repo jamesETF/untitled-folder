@@ -7,5 +7,4 @@ gender: Male
 color_coat: Lilac and Tan Fluffy
 status: sold
 sitemap: false
-listed: 2026-08-06
 ---

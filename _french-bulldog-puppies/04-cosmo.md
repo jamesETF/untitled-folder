@@ -7,5 +7,4 @@ gender: Male
 color_coat: Lilac and Tan
 status: sold
 sitemap: false
-listed: 2026-03-03
 ---
