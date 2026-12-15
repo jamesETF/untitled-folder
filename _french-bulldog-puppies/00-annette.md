@@ -4,7 +4,7 @@ description: Meet Annette, a blue and tan fluffy French Bulldog girl with a litt
 subtitle: Blue and Tan Fluffy Frenchie Annette
 width: full
 image: /uploads/french-bulldog-puppies/annette/annette-1.webp
-hero_focus: "0% 45%"
+hero_focus: "50% 38%"
 topics: [Our Puppies, "Blue and Tan Fluffy French Bulldog"]
 
 navbar:
