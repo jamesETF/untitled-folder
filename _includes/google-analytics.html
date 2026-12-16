@@ -1,1 +1,31 @@
-<!-- Analytics: using Netlify Analytics (server-side, zero JS) — GA4 and Bing UET removed Feb 26, 2026 -->
+{%- comment -%}
+GA4 (property tag G-G0MT6LKC99). Re-added Dec 16, 2026 (James: study per-puppy traffic and how long
+people linger on each pup, then order the grid by it). It was removed Feb 26, 2026 (63d4344) and
+first added in 2791613 ("Analytics 4 update"). Included on every page from
+_includes/hook-pre-closing-body.html, which _layouts/default.html renders and every other layout
+extends. GA4 measures views and engagement time per page path on its own; the extra bits below:
+- puppy pages set content_group "Puppy" plus puppy_slug/puppy_name/puppy_status, and send a
+  view_puppy event, so pups can be compared even after a rename of the page title;
+- grid clicks send select_puppy with the card's slug and position (does a pup get clicked because
+  it is popular or because it sits first?).
+scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
+{%- endcomment -%}
+{%- assign _ga_puppy = false -%}
+{%- if page.collection == "french-bulldog-puppies" -%}{%- assign _ga_puppy = true -%}{%- assign _ga_slug = page.url | split: "/" | last -%}{%- endif -%}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G0MT6LKC99"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+{%- if _ga_puppy %}
+  gtag('config', 'G-G0MT6LKC99', {content_group: 'Puppy'});
+  gtag('event', 'view_puppy', {puppy_slug: {{ _ga_slug | jsonify }}, puppy_name: {{ page.title | jsonify }}, puppy_status: {{ page.status | default: "" | jsonify }}, puppy_held: {% if page.held %}'yes'{% else %}'no'{% endif %}});
+{%- else %}
+  gtag('config', 'G-G0MT6LKC99');
+{%- endif %}
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[data-ga-puppy]');
+    if (!a) return;
+    gtag('event', 'select_puppy', {puppy_slug: a.getAttribute('data-ga-puppy'), grid_position: +a.getAttribute('data-ga-pos') || 0, transport_type: 'beacon'});
+  }, true);
+</script>

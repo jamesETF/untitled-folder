@@ -1,0 +1,24 @@
+# Grid order for available pups, most popular first. Written by scripts/puppy-rank/update_rank.py
+# from GA4, or by hand from HubSpot page analytics (views + average time per puppy page); read by
+# _includes/puppies.html.
+# Slugs are the last part of each pup's permalink (e.g. "chunk"). Pups not listed here (new
+# listings without enough data yet) show first, in their usual file order, then the ranked ones.
+# An empty list leaves the grid in its usual file order.
+updated: 2026-12-16  # HubSpot page analytics Dec 15-16 (since Chunk went back up), score = views x (1 + avg sec / 60)
+order:
+  - thumper  # Thumper: 20 views, 104s avg, score 54.8
+  - chunk  # Chunk: 26 views, 44s avg, score 45.0
+  - penny  # Penny: 18 views, 35s avg, score 28.5
+  - oliver  # Oliver: 11 views, 69s avg, score 23.6
+  - trixie  # Trixie: 15 views, 26s avg, score 21.6
+  - remy  # Remy: 11 views, 33s avg, score 17.1
+  - slinky  # Slinky: 4 views, 80s avg, score 9.3
+  - hamm  # Hamm: 8 views, 8s avg, score 9.0
+  - dug  # Dug: 5 views, 26s avg, score 7.1
+  - tramp  # Tramp: 6 views, 6s avg, score 6.6
+  - lady  # Lady: 5 views, 18s avg, score 6.5
+  - georgette  # Georgette: 4 views, 34s avg, score 6.3
+  - lilo  # Lilo: 4 views, 7s avg, score 4.5
+  - ellie  # Ellie: 4 views, 6s avg, score 4.4
+  - annette  # Annette: 1 views, 15s avg, score 1.2
+  - angel  # Angel: 1 views, 0s avg, score 1.0
