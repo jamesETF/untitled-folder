@@ -1,0 +1,43 @@
+{% comment %}Email-link visit logger (sibling campaign, Dec 2026). Does nothing unless the URL has ?r=<8 chars> or the first-party cookie ef_r exists. No IP, no user-agent. Posts to /api/sib (netlify/functions/sib.mts). Remove with the function by Feb 20, 2027.{% endcomment %}
+<script>
+(function(){
+try{
+var RX=/^[a-z2-9]{8}$/,d=document,w=window,loc=w.location,tok='',m,i,p,kv,s=loc.search;
+m=/(?:^|; )ef_r=([^;]*)/.exec(d.cookie);
+var ck=m?m[1]:'';
+var rv='',has=false,keep=[];
+if(s&&s.length>1){p=s.slice(1).split('&');for(i=0;i<p.length;i++){kv=p[i].split('=');if(kv[0]==='r'){has=true;if(!rv)rv=kv[1]||'';}else{keep.push(p[i]);}}}
+if(!has&&!RX.test(ck))return;
+if(has&&RX.test(rv)){
+tok=rv;
+d.cookie='ef_r='+tok+'; max-age=2592000; path=/; SameSite=Lax'+(loc.protocol==='https:'?'; Secure':'');
+}else if(RX.test(ck)){tok=ck;}
+if(has&&w.history&&history.replaceState){history.replaceState(history.state,'',loc.pathname+(keep.length?'?'+keep.join('&'):'')+loc.hash);}
+if(!tok)return;
+var uc='';
+m=/(?:^|[?&])utm_content=([a-z0-9_-]{1,60})(?:&|$)/i.exec(has?s:loc.search);
+if(m)uc=m[1];
+function rid(){var a='abcdefghijklmnopqrstuvwxyz0123456789',o='',j,b;try{b=new Uint8Array(12);(w.crypto||w.msCrypto).getRandomValues(b);for(j=0;j<12;j++)o+=a.charAt(b[j]%36);}catch(e){for(j=0;j<12;j++)o+=a.charAt(Math.floor(Math.random()*36));}return o;}
+function store(st,k,mk){try{var v=st.getItem(k);if(!v){v=mk?mk():rid();st.setItem(k,v);}return v;}catch(e){return '';}}
+var bid=store(w.localStorage,'ef_bid')||rid(),tid=store(w.sessionStorage,'ef_tid')||rid();
+if(uc){try{w.sessionStorage.setItem('ef_uc',uc);}catch(e){}}else{try{uc=w.sessionStorage.getItem('ef_uc')||'';}catch(e){}}
+var acc=0,t0=d.visibilityState==='hidden'?0:Date.now(),ix=0;
+function stop(){if(t0){acc+=Date.now()-t0;t0=0;}}
+function flush(){
+stop();
+if(acc<1)return;
+var hm=/(?:^|; )hubspotutk=([a-f0-9]{32})/.exec(d.cookie);
+var body=JSON.stringify({r:tok,b:bid,t:tid,p:loc.pathname,ms:Math.min(acc,86400000),ix:ix,u:hm?hm[1]:'',c:uc,ts:new Date().toISOString(),hl:navigator.webdriver?1:0});
+acc=0;
+try{if(navigator.sendBeacon){navigator.sendBeacon('/api/sib',body);return;}}catch(e){}
+try{if(w.fetch)fetch('/api/sib',{method:'POST',body:body,keepalive:true,credentials:'omit'});}catch(e){}
+}
+function act(){ix=1;var ev=['pointerdown','pointermove','mousemove','touchstart','scroll','wheel','keydown'];for(var j=0;j<ev.length;j++)w.removeEventListener(ev[j],act,true);}
+var evs=['pointerdown','pointermove','mousemove','touchstart','scroll','wheel','keydown'];
+for(i=0;i<evs.length;i++)w.addEventListener(evs[i],act,{capture:true,passive:true});
+d.addEventListener('visibilitychange',function(){if(d.visibilityState==='hidden')flush();else if(!t0)t0=Date.now();});
+w.addEventListener('pagehide',flush);
+w.addEventListener('pageshow',function(e){if(e.persisted&&!t0&&d.visibilityState!=='hidden')t0=Date.now();});
+}catch(e){}
+})();
+</script>
