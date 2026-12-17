@@ -12,8 +12,11 @@ Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
 - the four utm_* values are kept in sessionStorage key ef_utm (values must match ^[A-Za-z0-9_.-]{1,80}$)
   so they survive page-to-page, and sit in window.efUtm. campaign_link = utm_content ("" when none).
   Nothing is passed to Typeform or HubSpot forms: HubSpot's own tracking ties the campaign to the contact.
-- text_click (a[href^="sms:"]) and call_click (a[href^="tel:"]) send link_number (digits of the href),
-  puppy_slug ("" off puppy pages) and campaign_link;
+- text_click comes from two places: sms: links here (text_from 'link', channel 'sms') and the chat code in
+  _includes/hook-pre-closing-body.html (text_from 'button' | 'bubble' | 'widget', channel 'imessage' |
+  'heymarket'; once per visitor action, never for the automatic puppy-page widget load; window._efSlug and
+  window._efCamp are read from the vars below). call_click is for a[href^="tel:"]. The sms:/tel: events
+  send link_number (digits of the href), puppy_slug ("" off puppy pages) and campaign_link;
 - view_payment_plans (/french-bulldog-payment-plans/) and application_start (/application/) page events;
 - application_submit (form: 'hubspot' | 'typeform') comes from one passive window "message" listener below:
   the HubSpot form in _includes/hubspotform.html (formId a580c391-..., on /application/ and /contact/)
@@ -66,7 +69,9 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
     var t = e.target.closest && e.target.closest('a[href^="sms:"], a[href^="tel:"]');
     if (t) {
       var h = t.getAttribute('href') || '';
-      gtag('event', h.indexOf('sms:') === 0 ? 'text_click' : 'call_click', {link_number: h.replace(/\D/g, ''), puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'});
+      var sms = h.indexOf('sms:') === 0, pr = {link_number: h.replace(/\D/g, ''), puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'};
+      if (sms) { pr.text_from = 'link'; pr.channel = 'sms'; }
+      gtag('event', sms ? 'text_click' : 'call_click', pr);
       return;
     }
     var a = e.target.closest && e.target.closest('a[data-ga-puppy]');

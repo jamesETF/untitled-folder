@@ -35,20 +35,25 @@ Page buttons open the chat with window.efOpenChat(), defined below.{% endcomment
   var imsgURL='https://bcrw.apple.com/urn:biz:aea0f1e1-d35e-4943-a9f1-141bc4d2db78';
   var isFacade={% if _hm_facade %}true{% else %}false{% endif %};
   var HM_ID='Zxty2CFLmAUkKi02CGybhrBdXT8gcUIKH_SA0tH3';
+  /* GA4 text_click, once per chat-open action by the visitor (never for the automatic puppy-page load).
+     text_from: button (window.efOpenChat) | bubble (#heymk-facade) | widget (Heymarket launcher);
+     channel: imessage | heymarket. Must never break the chat, hence the try/catch. */
+  var prog=false;
+  function track(from,ch){try{gtag('event','text_click',{text_from:from,channel:ch,puppy_slug:window._efSlug||'',campaign_link:window._efCamp||'',transport_type:'beacon'});}catch(e){}}
 
   /* --- Apple devices: show bubble, tap opens iMessage for Business --- */
   if(isApple){
     btn.style.display='flex';
-    function openIM(){window.location.href=imsgURL;}
-    btn.addEventListener('click',openIM);
-    btn.addEventListener('keydown',function(e){if(e.key==='Enter')openIM();});
-    window.efOpenChat=openIM;
+    function openIM(from){track(from,'imessage');window.location.href=imsgURL;}
+    btn.addEventListener('click',function(){openIM('bubble');});
+    btn.addEventListener('keydown',function(e){if(e.key==='Enter')openIM('bubble');});
+    window.efOpenChat=function(){openIM('button');};
     return;
   }
 
   /* --- Non-Apple: Heymarket SMS widget --- */
   var loaded=false,ready=false,openOnReady=false;
-  function clickWidget(){var w=document.getElementById('heymarket-widget');if(!w)return false;var b=w.querySelector('button');if(!b)return false;b.click();return true;}
+  function clickWidget(){var w=document.getElementById('heymarket-widget');if(!w)return false;var b=w.querySelector('button');if(!b)return false;prog=true;try{b.click();}finally{prog=false;}return true;}
   function pollOpen(){var tries=0;(function o(){if(clickWidget())return;if(++tries<20)setTimeout(o,150);})();}
   function loadHeymarket(autoOpen){
     if(autoOpen)openOnReady=true;
@@ -69,15 +74,18 @@ Page buttons open the chat with window.efOpenChat(), defined below.{% endcomment
     document.head.appendChild(s);
   }
 
+  /* Visitor clicks on the Heymarket launcher itself (puppy pages and chat_autoload pages), if it sits in the page DOM */
+  document.addEventListener('click',function(e){try{if(!prog&&e.target&&e.target.closest&&e.target.closest('#heymarket-widget'))track('widget','heymarket');}catch(x){}},true);
+
   /* Any "message us" button on the site calls window.efOpenChat(): iMessage on iPhone/iPad/Mac,
      otherwise loads the Heymarket widget if needed and opens it. */
-  window.efOpenChat=function(){if(ready){pollOpen();}else{loadHeymarket(true);}};
+  window.efOpenChat=function(){track('button','heymarket');if(ready){pollOpen();}else{loadHeymarket(true);}};
 
   if(isFacade){
     /* Every page except individual puppy pages: click-to-load facade (saves ~240KB until interaction) */
     btn.style.display='flex';
-    btn.addEventListener('click',function(){loadHeymarket(true);});
-    btn.addEventListener('keydown',function(e){if(e.key==='Enter')loadHeymarket(true);});
+    btn.addEventListener('click',function(){track('bubble','heymarket');loadHeymarket(true);});
+    btn.addEventListener('keydown',function(e){if(e.key==='Enter'){track('bubble','heymarket');loadHeymarket(true);}});
   }else{
     /* Individual puppy pages: auto-load Heymarket on page load */
     if(document.readyState==='complete'){loadHeymarket(false);}
