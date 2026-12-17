@@ -8,6 +8,23 @@ extends. GA4 measures views and engagement time per page path on its own; the ex
   view_puppy event, so pups can be compared even after a rename of the page title;
 - grid clicks send select_puppy with the card's slug and position (does a pup get clicked because
   it is popular or because it sits first?).
+Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
+- the four utm_* values are kept in sessionStorage key ef_utm (values must match ^[A-Za-z0-9_.-]{1,80}$)
+  so they survive page-to-page, and sit in window.efUtm. campaign_link = utm_content ("" when none).
+  Nothing is passed to Typeform or HubSpot forms: HubSpot's own tracking ties the campaign to the contact.
+- text_click comes from two places: sms: links here (text_from 'link', channel 'sms') and the chat code in
+  _includes/hook-pre-closing-body.html (text_from 'button' | 'bubble' | 'widget', channel 'imessage' |
+  'heymarket'; once per visitor action, never for the automatic puppy-page widget load; window._efSlug and
+  window._efCamp are read from the vars below). call_click is for a[href^="tel:"]. The sms:/tel: events
+  send link_number (digits of the href), puppy_slug ("" off puppy pages) and campaign_link;
+- view_payment_plans (/french-bulldog-payment-plans/) and application_start (/application/) page events;
+- application_submit (form: 'hubspot' | 'typeform') comes from one passive window "message" listener below:
+  the HubSpot form in _includes/hubspotform.html (formId a580c391-..., on /application/ and /contact/)
+  posts hsFormCallback/onFormSubmitted (the legacy hbspt.forms embed; the new-editor window event
+  hs-form-event:on-submission:success is handled too); any other HubSpot form sends other_form_submit with
+  form_id; the Typeform on /pricing/ (_includes/application.html) posts form-submit from typeform.com.
+Key events to mark in GA4 Admin: text_click, call_click, application_submit. Event dimension: form. GA4 stays on at least
+through Jan 2, 2027.
 scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
 {%- endcomment -%}
 {%- assign _ga_puppy = false -%}
@@ -17,15 +34,71 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  window.efUtm = (function(){
+    var keys = ['utm_source','utm_medium','utm_campaign','utm_content'], ok = /^[A-Za-z0-9_.-]{1,80}$/, o = {}, found = false, i, v;
+    function pick(get){ var r = {}, f = false, j, x; for (j = 0; j < keys.length; j++){ x = get(keys[j]); if (typeof x === 'string' && ok.test(x)){ r[keys[j]] = x; f = true; } } return f ? r : null; }
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      v = pick(function(k){ return qs.get(k); });
+      if (v) { o = v; found = true; }
+    } catch (e) {}
+    try {
+      if (found) { window.sessionStorage.setItem('ef_utm', JSON.stringify(o)); }
+      else {
+        var saved = JSON.parse(window.sessionStorage.getItem('ef_utm') || 'null');
+        if (saved && typeof saved === 'object') { v = pick(function(k){ return saved[k]; }); if (v) o = v; }
+      }
+    } catch (e) {}
+    return o;
+  })();
+  var _efCamp = window.efUtm.utm_content || '';
 {%- if _ga_puppy %}
+  var _efSlug = {{ _ga_slug | jsonify }};
   gtag('config', 'G-G0MT6LKC99', {content_group: 'Puppy'});
   gtag('event', 'view_puppy', {puppy_slug: {{ _ga_slug | jsonify }}, puppy_name: {{ page.title | jsonify }}, puppy_status: {{ page.status | default: "" | jsonify }}, puppy_held: {% if page.held %}'yes'{% else %}'no'{% endif %}});
 {%- else %}
+  var _efSlug = '';
   gtag('config', 'G-G0MT6LKC99');
 {%- endif %}
+{%- if page.url == "/french-bulldog-payment-plans/" %}
+  gtag('event', 'view_payment_plans', {campaign_link: _efCamp});
+{%- elsif page.url == "/application/" %}
+  gtag('event', 'application_start', {campaign_link: _efCamp});
+{%- endif %}
   document.addEventListener('click', function(e){
+    var t = e.target.closest && e.target.closest('a[href^="sms:"], a[href^="tel:"]');
+    if (t) {
+      var h = t.getAttribute('href') || '';
+      var sms = h.indexOf('sms:') === 0, pr = {link_number: h.replace(/\D/g, ''), puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'};
+      if (sms) { pr.text_from = 'link'; pr.channel = 'sms'; }
+      gtag('event', sms ? 'text_click' : 'call_click', pr);
+      return;
+    }
     var a = e.target.closest && e.target.closest('a[data-ga-puppy]');
     if (!a) return;
     gtag('event', 'select_puppy', {puppy_slug: a.getAttribute('data-ga-puppy'), grid_position: +a.getAttribute('data-ga-pos') || 0, transport_type: 'beacon'});
   }, true);
+  (function(){
+    var APP_FORM = 'a580c391-cd46-4e84-81d3-d1bbb28d7f0c', last = '', lastT = 0;
+    function sent(key){ var n = Date.now(); if (key === last && n - lastT < 3000) return false; last = key; lastT = n; return true; }
+    function hsDone(id){
+      if (typeof id !== 'string' || !sent('hs' + id)) return;
+      if (id === APP_FORM) gtag('event', 'application_submit', {form: 'hubspot', puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'});
+      else gtag('event', 'other_form_submit', {form_id: id.slice(0, 60), transport_type: 'beacon'});
+    }
+    window.addEventListener('message', function(e){
+      try {
+        var d = e.data;
+        if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
+        if (!d || typeof d !== 'object') return;
+        if (d.type === 'hsFormCallback' && d.eventName === 'onFormSubmitted') { hsDone(d.id); return; }
+        if (d.type === 'form-submit' && /^https:\/\/([a-z0-9-]+\.)*typeform\.com$/.test(e.origin) && sent('tf')) {
+          gtag('event', 'application_submit', {form: 'typeform', puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'});
+        }
+      } catch (err) {}
+    }, false);
+    window.addEventListener('hs-form-event:on-submission:success', function(e){
+      try { hsDone(e && e.detail && e.detail.formId); } catch (err) {}
+    });
+  })();
 </script>
