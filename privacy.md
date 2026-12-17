@@ -46,6 +46,8 @@ Any use of Cookies – or of other tracking tools — by this Application or by 
 
 Users are responsible for any third-party Personal Data obtained, published or shared through this Application.
 
+Emails from us use links that tell us which pages a past customer visited on our site afterward.
+
 ## Mode and place of processing the Data
 
 ### Methods of processing

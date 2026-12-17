@@ -2,6 +2,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include sib-ref.html %}
     {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
     {% comment %}og:image — sitewide fallback only. When a page sets its own image front matter,
     jekyll-seo-tag (the seo tag further down) emits the page-specific og:image. Emitting both put
