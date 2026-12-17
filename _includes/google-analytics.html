@@ -10,13 +10,17 @@ extends. GA4 measures views and engagement time per page path on its own; the ex
   it is popular or because it sits first?).
 Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
 - the four utm_* values are kept in sessionStorage key ef_utm (values must match ^[A-Za-z0-9_.-]{1,80}$)
-  so they survive page-to-page; window.efUtm holds them for _includes/application.html, which hands
-  them to the Typeform embed as hidden fields. campaign_link = utm_content ("" when none).
+  so they survive page-to-page, and sit in window.efUtm. campaign_link = utm_content ("" when none).
+  Nothing is passed to Typeform or HubSpot forms: HubSpot's own tracking ties the campaign to the contact.
 - text_click (a[href^="sms:"]) and call_click (a[href^="tel:"]) send link_number (digits of the href),
   puppy_slug ("" off puppy pages) and campaign_link;
 - view_payment_plans (/french-bulldog-payment-plans/) and application_start (/application/) page events;
-- application_submit comes from _includes/application.html (Typeform onSubmit).
-Key events to mark in GA4 Admin: text_click, call_click, application_submit. GA4 stays on at least
+- application_submit (form: 'hubspot' | 'typeform') comes from one passive window "message" listener below:
+  the HubSpot form in _includes/hubspotform.html (formId a580c391-..., on /application/ and /contact/)
+  posts hsFormCallback/onFormSubmitted (the legacy hbspt.forms embed; the new-editor window event
+  hs-form-event:on-submission:success is handled too); any other HubSpot form sends other_form_submit with
+  form_id; the Typeform on /pricing/ (_includes/application.html) posts form-submit from typeform.com.
+Key events to mark in GA4 Admin: text_click, call_click, application_submit. Event dimension: form. GA4 stays on at least
 through Jan 2, 2027.
 scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
 {%- endcomment -%}
@@ -69,4 +73,27 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
     if (!a) return;
     gtag('event', 'select_puppy', {puppy_slug: a.getAttribute('data-ga-puppy'), grid_position: +a.getAttribute('data-ga-pos') || 0, transport_type: 'beacon'});
   }, true);
+  (function(){
+    var APP_FORM = 'a580c391-cd46-4e84-81d3-d1bbb28d7f0c', last = '', lastT = 0;
+    function sent(key){ var n = Date.now(); if (key === last && n - lastT < 3000) return false; last = key; lastT = n; return true; }
+    function hsDone(id){
+      if (typeof id !== 'string' || !sent('hs' + id)) return;
+      if (id === APP_FORM) gtag('event', 'application_submit', {form: 'hubspot', puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'});
+      else gtag('event', 'other_form_submit', {form_id: id.slice(0, 60), transport_type: 'beacon'});
+    }
+    window.addEventListener('message', function(e){
+      try {
+        var d = e.data;
+        if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
+        if (!d || typeof d !== 'object') return;
+        if (d.type === 'hsFormCallback' && d.eventName === 'onFormSubmitted') { hsDone(d.id); return; }
+        if (d.type === 'form-submit' && /^https:\/\/([a-z0-9-]+\.)*typeform\.com$/.test(e.origin) && sent('tf')) {
+          gtag('event', 'application_submit', {form: 'typeform', puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'});
+        }
+      } catch (err) {}
+    }, false);
+    window.addEventListener('hs-form-event:on-submission:success', function(e){
+      try { hsDone(e && e.detail && e.detail.formId); } catch (err) {}
+    });
+  })();
 </script>
