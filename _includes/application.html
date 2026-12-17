@@ -1,1 +1,21 @@
-<div class="typeform-widget" data-url="https://jamesharrison658457.typeform.com/to/O1hkcl" style="width: 100%; height: 600px;"></div> <script> (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm", b="https://embed.typeform.com/"; if(!gi.call(d,id)) { js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() </script> <div style="font-family: Sans-Serif;font-size: 12px;color: #999;opacity: 0.5; padding-top: 5px;"> powered by <a href="https://admin.typeform.com/signup?utm_campaign=O1hkcl&utm_source=typeform.com-14268648-Basic&utm_medium=typeform&utm_content=typeform-embedded-poweredbytypeform&utm_term=EN" style="color: #999" target="_blank">Typeform</a> </div>
+<div id="ef-typeform" style="width: 100%; height: 600px;"></div>
+<script src="https://embed.typeform.com/next/embed.js"></script>
+<script>
+  /* Typeform embed SDK (tf.createWidget). Runs on DOMContentLoaded because window.efUtm is set by
+     _includes/google-analytics.html, which renders at the end of <body>. Hidden fields: utm_source,
+     utm_medium, utm_campaign, utm_content (values already limited to [A-Za-z0-9_.-]). */
+  document.addEventListener('DOMContentLoaded', function(){
+    var el = document.getElementById('ef-typeform');
+    if (!el || !window.tf || !window.tf.createWidget) return;
+    var u = window.efUtm || {}, hidden = {}, ks = ['utm_source','utm_medium','utm_campaign','utm_content'];
+    for (var i = 0; i < ks.length; i++) { if (u[ks[i]]) hidden[ks[i]] = u[ks[i]]; }
+    window.tf.createWidget('O1hkcl', {
+      container: el,
+      hidden: hidden,
+      onSubmit: function(){
+        try { gtag('event', 'application_submit', {campaign_link: u.utm_content || '', transport_type: 'beacon'}); } catch (e) {}
+      }
+    });
+  });
+</script>
+<div style="font-family: Sans-Serif;font-size: 12px;color: #999;opacity: 0.5; padding-top: 5px;"> powered by <a href="https://admin.typeform.com/signup?utm_campaign=O1hkcl&utm_source=typeform.com-14268648-Basic&utm_medium=typeform&utm_content=typeform-embedded-poweredbytypeform&utm_term=EN" style="color: #999" target="_blank">Typeform</a> </div>
