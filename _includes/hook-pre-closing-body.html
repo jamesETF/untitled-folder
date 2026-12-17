@@ -38,8 +38,8 @@ Page buttons open the chat with window.efOpenChat(), defined below.{% endcomment
   /* GA4 text_click, once per chat-open action by the visitor (never for the automatic puppy-page load).
      text_from: button (window.efOpenChat) | bubble (#heymk-facade) | widget (Heymarket launcher);
      channel: imessage | heymarket. Must never break the chat, hence the try/catch. */
-  var prog=false;
-  function track(from,ch){try{gtag('event','text_click',{text_from:from,channel:ch,puppy_slug:window._efSlug||'',campaign_link:window._efCamp||'',transport_type:'beacon'});}catch(e){}}
+  var prog=false,counted=false;
+  function track(from,ch){counted=true;try{gtag('event','text_click',{text_from:from,channel:ch,puppy_slug:window._efSlug||'',campaign_link:window._efCamp||'',transport_type:'beacon'});}catch(e){}}
 
   /* --- Apple devices: show bubble, tap opens iMessage for Business --- */
   if(isApple){
@@ -74,8 +74,8 @@ Page buttons open the chat with window.efOpenChat(), defined below.{% endcomment
     document.head.appendChild(s);
   }
 
-  /* Visitor clicks on the Heymarket launcher itself (puppy pages and chat_autoload pages), if it sits in the page DOM */
-  document.addEventListener('click',function(e){try{if(!prog&&e.target&&e.target.closest&&e.target.closest('#heymarket-widget'))track('widget','heymarket');}catch(x){}},true);
+  /* First visitor click inside the Heymarket widget on a page where no other text_click was sent (puppy and chat_autoload pages); at most one per page load, so typing and sending inside the open panel are not counted */
+  document.addEventListener('click',function(e){try{if(!prog&&!counted&&e.target&&e.target.closest&&e.target.closest('#heymarket-widget'))track('widget','heymarket');}catch(x){}},true);
 
   /* Any "message us" button on the site calls window.efOpenChat(): iMessage on iPhone/iPad/Mac,
      otherwise loads the Heymarket widget if needed and opens it. */
