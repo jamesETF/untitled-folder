@@ -4,21 +4,13 @@
 # Slugs are the last part of each pup's permalink (e.g. "chunk"). Pups not listed here (new
 # listings without enough data yet) show first, in their usual file order, then the ranked ones.
 # An empty list leaves the grid in its usual file order.
-updated: 2026-12-16  # Chunk pinned first (James). Rest: HubSpot page analytics Dec 10-16, score = views x (1 + avg sec / 60)
+updated: 2026-12-18  # Non-email traffic only (GA4, session medium other than email), Dec 16-17. Rex pinned near the top (James).
 order:
-  - chunk  # pinned first by James, Dec 16 (88 views, 86s avg this week)
-  - thumper  # Thumper: 116 views, 97s avg, score 303.7
-  - trixie  # Trixie: 106 views, 55s avg, score 203.9
-  - penny  # Penny: 83 views, 38s avg, score 135.7
-  - remy  # Remy: 88 views, 27s avg, score 128.0
-  - hamm  # Hamm: 71 views, 46s avg, score 125.3
-  - slinky  # Slinky: 47 views, 83s avg, score 112.0
-  - oliver  # Oliver: 54 views, 58s avg, score 106.7
-  - lady  # Lady: 28 views, 140s avg, score 93.6
-  - dug  # Dug: 34 views, 103s avg, score 92.5
-  - lilo  # Lilo: 44 views, 34s avg, score 69.2
-  - tramp  # Tramp: 31 views, 30s avg, score 46.3
-  - ellie  # Ellie: 32 views, 17s avg, score 41.1
-  - georgette  # Georgette: 28 views, 24s avg, score 39.4
-  - annette  # Annette: 0 views, 0s avg, score 0.0
-  - angel  # Angel: 0 views, 0s avg, score 0.0
+  - oliver  # Oliver: 60 non-email views, 22s avg
+  - rex  # pinned near the top by James, Dec 18 (relisted today, no data yet)
+  - thumper  # Thumper: 56 non-email views, 38s avg
+  - dug  # Dug: 39 non-email views, 31s avg
+  - annette  # Annette: 28 non-email views, 26s avg
+  - georgette  # Georgette: 21 non-email views, 17s avg
+  - ember  # Ember: 12 non-email views, 26s avg
+  - peaches  # Peaches: 4 non-email views, 17s avg
