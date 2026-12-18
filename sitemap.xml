@@ -15,7 +15,7 @@
   <!-- Available Puppies Listing -->
   <url>
     <loc>https://ethicalfrenchie.com/french-bulldog-puppies</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
 
   <!-- Happy Tails — Social Proof / Alumni Page -->
@@ -62,6 +62,11 @@
        (Cosmo/Diesel/Luke/Hobbes/Kronk) are excluded (sitemap: false + 301);
        removed listings (Zapier, Mowgli, Eddie, Buzz, Patch, Olaf, Kuzco, Flower, Wonka, Dory, Anna, Elsa, Woody, Marie, Koda, Kida, Faline, Marie, Sully, Marty, Einstein, Lorraine) are excluded (page deleted + 301).
        ═══════════════════════════════════════════════════════════════════════ -->
+
+  <url>
+    <loc>https://ethicalfrenchie.com/french-bulldog-puppies/rex</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 
   <url>
     <loc>https://ethicalfrenchie.com/french-bulldog-puppies/ember</loc>
