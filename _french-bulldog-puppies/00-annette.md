@@ -27,10 +27,11 @@ ready_date: 2026-12-16
 estimated_adult_weight_lbs: "22-25"
 price: 0
 status: available
+held: true
 microchipped: false
 akc_papers: true
 parents: ""
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 listed: 2026-12-15
 ---
 
