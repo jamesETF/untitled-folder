@@ -46,7 +46,7 @@ redirect_from:
 - /puppies/polly
 - /blog/blue-merle-
 - /puppies/merle-french-bulldog-paketa/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 {% include trust-bar.html %}
