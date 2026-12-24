@@ -25,7 +25,8 @@ Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
   form_id; the Typeform on /pricing/ (_includes/application.html) posts form-submit from typeform.com.
 Dec 24, 2026 (James: which bio and which parts of every page get read, for the site-wide refresh): every page sends
   section-reading events. A section is each <section aria-label> and, elsewhere, the block around each h1/h2 (its
-  closest section / .uk-section / luna-section ancestor). Events: sec_seen (first on screen), sec_5 / sec_15 / sec_30 /
+  closest section / .uk-section / luna-section ancestor), then any remaining top-level block, keyed by its first
+  heading (h1-h4) or first words. At most 30 per page. Events: sec_seen (first on screen), sec_5 / sec_15 / sec_30 /
   sec_60 (seconds on screen with the tab visible; each once per section per page view). The section key rides in
   link_number, an event dimension already registered in GA4 (it otherwise holds the phone digits of text/call taps),
   so no GA4 Admin step is needed; always filter by event name. Keys are slugs of the label or heading with the pup's
@@ -82,7 +83,7 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
       if (!('IntersectionObserver' in window)) return;
       var items = [], used = [], keys = {}, i, el, k;
       function add(node, label){
-        if (!node || used.indexOf(node) !== -1 || items.length >= 24) return;
+        if (!node || used.indexOf(node) !== -1 || items.length >= 30) return;
         k = slug(label); if (!k) return;
         if (keys[k]) { keys[k] += 1; k = (k + '-' + keys[k]).slice(0, 52); } else keys[k] = 1;
         used.push(node); items.push({node: node, key: k, on: false, seen: false, secs: 0, sent: {}});
@@ -94,6 +95,14 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
         el = heads[i];
         if (el.closest('header, nav, footer, .uk-offcanvas, .uk-modal, .uk-lightbox')) continue;
         add(el.closest('section, .uk-section, [class*="luna-section"]') || el.parentElement, el.textContent);
+      }
+      var blocks = document.querySelectorAll('section, .uk-section, [class*="luna-section"]');
+      for (i = 0; i < blocks.length; i++) {
+        el = blocks[i];
+        if (el.closest('header, nav, footer, .uk-offcanvas, .uk-modal, .uk-lightbox')) continue;
+        if (el.parentElement && el.parentElement.closest('section, .uk-section, [class*="luna-section"]')) continue;
+        var hd = el.querySelector('h1, h2, h3, h4');
+        add(el, hd ? hd.textContent : (el.textContent || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 6).join(' '));
       }
       if (!items.length) return;
       var io = new IntersectionObserver(function(en){
