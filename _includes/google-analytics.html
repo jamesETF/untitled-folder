@@ -32,6 +32,8 @@ Dec 24, 2026 (James: which bio and which parts of every page get read, for the s
   so no GA4 Admin step is needed; always filter by event name. Keys are slugs of the label or heading with the pup's
   name removed (a pup's bio is "about", its gallery "photos"). Puppy pages also send photo_open (a gallery photo is
   opened) and photo_swipe (each next/previous photo in the open viewer, at most 30 per page view).
+  Every page also sends scroll_25 / scroll_50 / scroll_75 / scroll_100: the deepest point reached, as a share of the
+  page's full height, each once per page view (James, Dec 24: how far down people scroll, for the redesign).
   Loaded into ef.sqlite table site_section_engagement by Ethical Frenchie Logistics/tools/load_site_engagement.py.
 Key events to mark in GA4 Admin: text_click, call_click, application_submit. Event dimension: form. GA4 stays on at least
 through Jan 2, 2027.
@@ -104,6 +106,17 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
         var hd = el.querySelector('h1, h2, h3, h4');
         add(el, hd ? hd.textContent : (el.innerText || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 6).join(' '));
       }
+      (function(){
+        var depth = [25, 50, 75, 100], done = {}, tick = false;
+        function check(){
+          tick = false;
+          var d = document.documentElement, full = Math.max(d.scrollHeight, document.body ? document.body.scrollHeight : 0), vh = window.innerHeight || d.clientHeight || 1;
+          var pct = full <= vh ? 100 : Math.round(100 * ((window.pageYOffset || d.scrollTop || 0) + vh) / full);
+          for (var q = 0; q < depth.length; q++) if (pct >= depth[q] && !done[depth[q]]) { done[depth[q]] = 1; ev('scroll_' + depth[q]); }
+        }
+        window.addEventListener('scroll', function(){ if (!tick) { tick = true; setTimeout(check, 250); } }, {passive: true});
+        setTimeout(check, 1500);
+      })();
       if (!items.length) return;
       var io = new IntersectionObserver(function(en){
         for (var j = 0; j < en.length; j++) {
