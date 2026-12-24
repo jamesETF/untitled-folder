@@ -4,7 +4,7 @@ description: Meet Toffee, a fawn French Bulldog boy with a black mask, a little 
 subtitle: Fawn Frenchie Toffee
 width: full
 image: /uploads/french-bulldog-puppies/toffee/toffee-1.webp
-hero_focus: "50% 35%"
+hero_focus: "50% 28%"
 topics: [Our Puppies, "Fawn French Bulldog"]
 
 navbar:
@@ -30,7 +30,7 @@ status: available
 microchipped: false
 akc_papers: true
 parents: ""
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 listed: 2026-12-17
 ---
 
