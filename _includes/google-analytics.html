@@ -23,6 +23,16 @@ Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
   posts hsFormCallback/onFormSubmitted (the legacy hbspt.forms embed; the new-editor window event
   hs-form-event:on-submission:success is handled too); any other HubSpot form sends other_form_submit with
   form_id; the Typeform on /pricing/ (_includes/application.html) posts form-submit from typeform.com.
+Dec 24, 2026 (James: which bio and which parts of every page get read, for the site-wide refresh): every page sends
+  section-reading events. A section is each <section aria-label> and, elsewhere, the block around each h1/h2 (its
+  closest section / .uk-section / luna-section ancestor), then any remaining top-level block, keyed by its first
+  heading (h1-h4) or first words. At most 30 per page. Events: sec_seen (first on screen), sec_5 / sec_15 / sec_30 /
+  sec_60 (seconds on screen with the tab visible; each once per section per page view). The section key rides in
+  link_number, an event dimension already registered in GA4 (it otherwise holds the phone digits of text/call taps),
+  so no GA4 Admin step is needed; always filter by event name. Keys are slugs of the label or heading with the pup's
+  name removed (a pup's bio is "about", its gallery "photos"). Puppy pages also send photo_open (a gallery photo is
+  opened) and photo_swipe (each next/previous photo in the open viewer, at most 30 per page view).
+  Loaded into ef.sqlite table site_section_engagement by Ethical Frenchie Logistics/tools/load_site_engagement.py.
 Key events to mark in GA4 Admin: text_click, call_click, application_submit. Event dimension: form. GA4 stays on at least
 through Jan 2, 2027.
 scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
@@ -60,6 +70,77 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
   var _efSlug = '';
   gtag('config', 'G-G0MT6LKC99');
 {%- endif %}
+  (function(){
+    var NAME = {% if _ga_puppy %}{{ page.title | downcase | jsonify }}{% else %}''{% endif %};
+    function ev(n, key){ try { var p = {puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'}; if (key) p.link_number = key; gtag('event', n, p); } catch (e) {} }
+    function slug(t){
+      t = (t || '').toLowerCase();
+      if (NAME) t = t.split(NAME + "'s").join(' ').split(NAME + "’s").join(' ').split(NAME).join(' ');
+      return t.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48);
+    }
+    function ready(fn){ if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+    ready(function(){
+      if (!('IntersectionObserver' in window)) return;
+      var items = [], used = [], keys = {}, i, el, k;
+      function add(node, label){
+        if (!node || used.indexOf(node) !== -1 || items.length >= 30) return;
+        k = slug(label); if (!k) return;
+        if (keys[k]) { keys[k] += 1; k = (k + '-' + keys[k]).slice(0, 52); } else keys[k] = 1;
+        used.push(node); items.push({node: node, key: k, on: false, seen: false, secs: 0, sent: {}});
+      }
+      var secs = document.querySelectorAll('main section[aria-label], body > section[aria-label], section[aria-label]');
+      for (i = 0; i < secs.length; i++) add(secs[i], secs[i].getAttribute('aria-label'));
+      var heads = document.querySelectorAll('h1, h2');
+      for (i = 0; i < heads.length; i++) {
+        el = heads[i];
+        if (el.closest('header, nav, footer, .uk-offcanvas, .uk-modal, .uk-lightbox')) continue;
+        add(el.closest('section, .uk-section, [class*="luna-section"]') || el.parentElement, el.textContent);
+      }
+      var blocks = document.querySelectorAll('section, .uk-section, [class*="luna-section"]');
+      for (i = 0; i < blocks.length; i++) {
+        el = blocks[i];
+        if (el.closest('header, nav, footer, .uk-offcanvas, .uk-modal, .uk-lightbox')) continue;
+        if (el.parentElement && el.parentElement.closest('section, .uk-section, [class*="luna-section"]')) continue;
+        var hd = el.querySelector('h1, h2, h3, h4');
+        add(el, hd ? hd.textContent : (el.innerText || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 6).join(' '));
+      }
+      if (!items.length) return;
+      var io = new IntersectionObserver(function(en){
+        for (var j = 0; j < en.length; j++) {
+          var it = null, n;
+          for (n = 0; n < items.length; n++) if (items[n].node === en[j].target) { it = items[n]; break; }
+          if (!it) continue;
+          var vh = window.innerHeight || 1, h = en[j].boundingClientRect.height || 1;
+          it.on = en[j].isIntersecting && en[j].intersectionRect.height >= 0.4 * Math.min(h, vh);
+          if (it.on && !it.seen) { it.seen = true; ev('sec_seen', it.key); }
+        }
+      }, {threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]});
+      for (i = 0; i < items.length; i++) io.observe(items[i].node);
+      var marks = [5, 15, 30, 60];
+      setInterval(function(){
+        if (document.hidden) return;
+        for (var n = 0; n < items.length; n++) {
+          var it = items[n]; if (!it.on) continue;
+          it.secs += 1;
+          for (var m = 0; m < marks.length; m++) if (it.secs >= marks[m] && !it.sent[marks[m]]) { it.sent[marks[m]] = 1; ev('sec_' + marks[m], it.key); }
+        }
+      }, 1000);
+{%- if _ga_puppy %}
+      var pics = document.querySelector('.luna-gallery');
+      if (pics) {
+        var swipes = 0, opened = 0;
+        pics.addEventListener('click', function(e){
+          if (e.target.closest && e.target.closest('.luna-gallery__item')) { opened = Date.now(); ev('photo_open'); }
+        }, true);
+        document.addEventListener('itemshow', function(e){
+          if (!e.target.closest || !e.target.closest('.uk-lightbox')) return;
+          if (Date.now() - opened < 800) return;
+          if (swipes++ < 30) ev('photo_swipe');
+        }, true);
+      }
+{%- endif %}
+    });
+  })();
 {%- if page.url == "/french-bulldog-payment-plans/" %}
   gtag('event', 'view_payment_plans', {campaign_link: _efCamp});
 {%- elsif page.url == "/application/" %}
