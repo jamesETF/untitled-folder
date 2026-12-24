@@ -23,6 +23,12 @@ Dec 17, 2026 (email campaigns, links carry utm_source/medium/campaign/content):
   posts hsFormCallback/onFormSubmitted (the legacy hbspt.forms embed; the new-editor window event
   hs-form-event:on-submission:success is handled too); any other HubSpot form sends other_form_submit with
   form_id; the Typeform on /pricing/ (_includes/application.html) posts form-submit from typeform.com.
+Dec 24, 2026 (James: which bio gets read, or do people only flip photos and hit contact): puppy pages also send
+  bio_seen (the "About <pup>" section first comes on screen), bio_read_5 / bio_read_15 / bio_read_30 / bio_read_60
+  (seconds that section has been on screen with the tab visible, each once per page view), photos_seen (the photo
+  section comes on screen), photo_open (a gallery photo is opened) and photo_swipe (each next/previous photo in the
+  open viewer, at most 30 per page view). All carry puppy_slug; the page path identifies the pup without any GA4 Admin
+  setup. Loaded into ef.sqlite table site_puppy_engagement by Ethical Frenchie Logistics/tools/load_site_engagement.py.
 Key events to mark in GA4 Admin: text_click, call_click, application_submit. Event dimension: form. GA4 stays on at least
 through Jan 2, 2027.
 scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
@@ -59,6 +65,43 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
 {%- else %}
   var _efSlug = '';
   gtag('config', 'G-G0MT6LKC99');
+{%- endif %}
+{%- if _ga_puppy %}
+  (function(){
+    function ev(n){ try { gtag('event', n, {puppy_slug: _efSlug, campaign_link: _efCamp, transport_type: 'beacon'}); } catch (e) {} }
+    function ready(fn){ if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+    ready(function(){
+      if (!('IntersectionObserver' in window)) return;
+      var bio = document.querySelector('section[aria-label^="About "]');
+      var pics = document.querySelector('.luna-gallery');
+      if (bio) {
+        var marks = [5, 15, 30, 60], sent = {}, secs = 0, on = false, seen = false;
+        new IntersectionObserver(function(en){
+          on = en[0].isIntersecting;
+          if (on && !seen) { seen = true; ev('bio_seen'); }
+        }, {threshold: 0.2}).observe(bio);
+        setInterval(function(){
+          if (!on || document.hidden) return;
+          secs += 1;
+          for (var i = 0; i < marks.length; i++) { if (secs >= marks[i] && !sent[marks[i]]) { sent[marks[i]] = 1; ev('bio_read_' + marks[i]); } }
+        }, 1000);
+      }
+      if (pics) {
+        var pseen = false, swipes = 0, opened = 0;
+        new IntersectionObserver(function(en){
+          if (en[0].isIntersecting && !pseen) { pseen = true; ev('photos_seen'); }
+        }, {threshold: 0.2}).observe(pics);
+        pics.addEventListener('click', function(e){
+          if (e.target.closest && e.target.closest('.luna-gallery__item')) { opened = Date.now(); ev('photo_open'); }
+        }, true);
+        document.addEventListener('itemshow', function(e){
+          if (!e.target.closest || !e.target.closest('.uk-lightbox')) return;
+          if (Date.now() - opened < 800) return;
+          if (swipes++ < 30) ev('photo_swipe');
+        }, true);
+      }
+    });
+  })();
 {%- endif %}
 {%- if page.url == "/french-bulldog-payment-plans/" %}
   gtag('event', 'view_payment_plans', {campaign_link: _efCamp});
