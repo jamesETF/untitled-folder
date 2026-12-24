@@ -102,7 +102,7 @@ scripts/puppy-rank/update_rank.py reads these back through the GA4 Data API.
         if (el.closest('header, nav, footer, .uk-offcanvas, .uk-modal, .uk-lightbox')) continue;
         if (el.parentElement && el.parentElement.closest('section, .uk-section, [class*="luna-section"]')) continue;
         var hd = el.querySelector('h1, h2, h3, h4');
-        add(el, hd ? hd.textContent : (el.textContent || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 6).join(' '));
+        add(el, hd ? hd.textContent : (el.innerText || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 6).join(' '));
       }
       if (!items.length) return;
       var io = new IntersectionObserver(function(en){
