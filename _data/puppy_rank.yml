@@ -5,9 +5,9 @@
 # listings without enough data yet) show first, in their usual file order, then the ranked ones.
 # An empty list leaves the grid in its usual file order.
 updated: 2026-12-18  # Non-email traffic only (GA4, session medium other than email), Dec 16-17. Rex pinned near the top (James).
+# Rex is left out on purpose so he shows first: James, Dec 24 ("make Rex #1 in the grid"); his file is 00-rex.md.
 order:
   - oliver  # Oliver: 60 non-email views, 22s avg
-  - rex  # pinned near the top by James, Dec 18 (relisted today, no data yet)
   - thumper  # Thumper: 56 non-email views, 38s avg
   - dug  # Dug: 39 non-email views, 31s avg
   - annette  # Annette: 28 non-email views, 26s avg
