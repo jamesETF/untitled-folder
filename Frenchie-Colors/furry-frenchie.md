@@ -74,6 +74,9 @@ What surprises most buyers is that despite the longer coat, they are not a high-
 </div>
 </div>
 
+<!-- ═══════════ AVAILABLE PUPS GALLERY (boxes link to the grid; James, Dec 28, 2026) ═══════════ -->
+{% include puppy-cta-gallery.html only="eeyore,piglet,tigger" title="Meet Our Newest Litter" text="Tap any pup to see everyone who's available." %}
+
 <!-- ═══════════ PUREBRED? ═══════════ -->
 <div class="uk-section uk-section-muted">
 <div class="uk-container uk-container-small" markdown="1">
@@ -176,6 +179,9 @@ The fluffy merles and fluffy lilacs tend to get the most attention from buyers, 
 
 </div>
 </div>
+
+<!-- ═══════════ SECOND PUPS GALLERY, further down the page (James, Dec 28, 2026: "I wanted another gallery further down the page") ═══════════ -->
+{% include puppy-cta-gallery.html only="eeyore,piglet,tigger" title="Ready for a Home in January" text="Eeyore, Piglet and Tigger go home from Jan 4. Tap any pup to see them all." bg="muted" %}
 
 <!-- ═══════════ WHY CHOOSE US + TESTIMONIAL ═══════════ -->
 <div class="uk-section uk-section-muted">
