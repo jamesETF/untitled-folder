@@ -15,6 +15,8 @@ Params (all optional):
   text     one line under it
   button   button label (default "See All Puppies")
   bg       "muted" for the grey section background (default white)
+  only     comma-separated pup slugs: show just these, in this order, and only while each is available and not
+           held (James, Dec 28, 2026: the fluffy page shows only Tigger, Eeyore and Piglet)
 Usage: {% include puppy-cta-gallery.html %}
 {%- endcomment -%}
 {%- assign _g_all = site.french-bulldog-puppies | where: "status", "available" -%}
@@ -31,6 +33,12 @@ Usage: {% include puppy-cta-gallery.html %}
   {%- endfor -%}
   {%- for slug in _g_rank -%}{%- for p in _g_list -%}{%- assign _ps = p.url | split: "/" | last -%}{%- if _ps == slug -%}{%- assign _g_ranked = _g_ranked | push: p -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
   {%- assign _g_list = _g_unranked | concat: _g_ranked -%}
+{%- endif -%}
+{%- if include.only -%}
+  {%- assign _g_only = include.only | split: "," -%}
+  {%- assign _g_pick = "" | split: "" -%}
+  {%- for o in _g_only -%}{%- assign _o = o | strip -%}{%- for p in _g_list -%}{%- assign _ps = p.url | split: "/" | last -%}{%- if _ps == _o -%}{%- assign _g_pick = _g_pick | push: p -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+  {%- assign _g_list = _g_pick -%}
 {%- endif -%}
 {%- if _g_list.size > 0 -%}
 <style>
