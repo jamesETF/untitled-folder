@@ -54,6 +54,15 @@
     {% endfor %}
     {% assign puppies_available = _unranked | concat: _ranked %}
   {% endif %}
+  {%- comment -%} Held pups go below every pup that is not held (James, Dec 29, 2026: a Held
+     badge cuts a pup's grid clicks by about 46%). Order inside each group is kept as above.
+     Sold pups render after both, in their own loop. {%- endcomment -%}
+  {% assign _open = "" | split: "" %}
+  {% assign _held = "" | split: "" %}
+  {% for p in puppies_available %}
+    {% if p.held %}{% assign _held = _held | push: p %}{% else %}{% assign _open = _open | push: p %}{% endif %}
+  {% endfor %}
+  {% assign puppies_available = _open | concat: _held %}
   {% assign puppies_sold_all = puppies_all | where: "status", "sold" %}
   {%- comment -%} Grid shows only the 3 most recent placed puppies as "Found a Furever Home"
      placeholders. Every sold page stays live at its own URL for SEO equity — this only

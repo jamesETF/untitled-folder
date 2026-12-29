@@ -1,10 +1,11 @@
 ---
-title: Thumper
-description: Meet Thumper, a solid blue French Bulldog with a velvety coat, a white chest blaze and blue-grey eyes — playful, cheeky, and loyal.
-subtitle: Blue Frenchie Thumper
+title: Rex
+description: Meet Rex, a blue French Bulldog boy with a smooth blue-gray coat, cream toes and blue-gray eyes — gentle, sweet and big-hearted.
+subtitle: Blue Frenchie Rex
 width: full
-image: /uploads/french-bulldog-puppies/thumper/thumper-1.webp
-hero_focus: "22% 81%"
+image: /uploads/french-bulldog-puppies/rex/rex-1.webp
+hero_focus: "0% 100%"
+hero_zoom: 1.2
 topics: [Our Puppies, "Blue French Bulldog"]
 
 navbar:
@@ -15,23 +16,23 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/thumper
-hubspotneeded: true
+permalink: /french-bulldog-puppies/rex
+hubspotneeded: false
 chat: true
 
 gender: Male
 color_coat: Blue
-age_weeks: 14
-dob: 2026-08-15
-ready_date: 2026-10-10
+age_weeks: 11
+dob: 2026-10-12
+ready_date: 2026-12-07
 estimated_adult_weight_lbs: "25-28"
 price: 0
-status: available
+status: sold
 microchipped: true
 akc_papers: true
 parents: ""
-last_modified_at: 2026-12-08
-listed: 2026-11-26
+last_modified_at: 2026-12-29
+listed: 2026-12-18
 ---
 
 
@@ -432,6 +433,20 @@ html, body {
 @media (max-width: 640px) {
   .luna-gallery__item:first-child {
     grid-row: auto;
+  }
+}
+/* Rex: 1 hero + 7 thumbs in two columns (desktop). Phone keeps the single column. */
+@media (min-width: 641px) {
+  .luna-gallery.luna-gallery--split {
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    aspect-ratio: 4 / 3;
+  }
+  .luna-gallery--split .luna-gallery__img {
+    object-position: center 30%;
+  }
+  .luna-gallery--split .luna-gallery__item:last-child:nth-child(even) {
+    grid-column: span 2;
   }
 }
 .luna-gallery__img {
@@ -1078,6 +1093,11 @@ html, body {
   background: #e8f5e9;
   color: #2e7d32;
 }
+.luna-status--sold {
+  background: #F0DFE6;
+  color: #901941;
+}
+.luna-status--sold .luna-status__dot { animation: none; }
 .luna-status__dot {
   width: 8px;
   height: 8px;
@@ -1152,10 +1172,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Thumper hero">
+<section class="luna-hero" aria-label="Rex hero">
   <img
-    src="/uploads/french-bulldog-puppies/thumper/thumper-1.webp"
-    alt="Thumper, a Blue French Bulldog puppy with blue-grey eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/rex/rex-1.webp"
+    alt="Rex, a Blue French Bulldog pup with blue-gray eyes from Ethical Frenchie"
     class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
@@ -1164,17 +1184,17 @@ html, body {
   <div class="luna-hero__gradient" aria-hidden="true"></div>
   <div class="luna-hero__content">
     <div class="luna-hero__text">
-      <span class="luna-status {% include puppy-held.html mode="class" %} ef-ready">
+      <span class="luna-status luna-status--sold">
         <span class="luna-status__dot" aria-hidden="true"></span>
-        {% include puppy-ready.html %}
+        Found a Furever Home
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Thumper!</h1>
+      <h1 class="luna-hero__name">Hi, I'm Rex!</h1>
       <p class="luna-hero__breed">Blue French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">14 Weeks</span>
+        <span class="luna-hero__stat-value">7 Weeks</span>
         <span class="luna-hero__stat-label">Age</span>
       </div>
       <div class="luna-hero__stat">
@@ -1186,8 +1206,8 @@ html, body {
         <span class="luna-hero__stat-label">Adult Size</span>
       </div>
       <div class="luna-hero__stat">
-        <span class="luna-hero__stat-value">{% include puppy-ready.html mode="stat" %}</span>
-        <span class="luna-hero__stat-label">Ready</span>
+        <span class="luna-hero__stat-value">Placed</span>
+        <span class="luna-hero__stat-label">Status</span>
       </div>
     </div>
   </div>
@@ -1199,13 +1219,13 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Thumper">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Rex">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9794;&#65039;</span> Male</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Blue</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128197;</span> {% include puppy-age-weeks.html %} Weeks Old</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Grey Eyes</li>
-      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128062;</span> {% include puppy-ready.html mode="plain" %}</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128154;</span> Blue-Gray Eyes</li>
+      <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127969;</span> Found a Furever Home</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128272;</span> Microchipped</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128220;</span> AKC Registered</li>
     </ul>
@@ -1263,14 +1283,14 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Thumper's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Rex's photos">
   <div class="luna-container luna-reveal">
-    <div class="luna-gallery" data-uk-lightbox="animation: slide" style="grid-template-rows: repeat(5, 1fr);">
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Thumper - Blue French Bulldog">
+    <div class="luna-gallery luna-gallery--split" data-uk-lightbox="animation: slide">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-1.webp"
-          alt="Thumper the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-1.webp"
+          alt="Rex the French Bulldog - Photo 1"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1281,11 +1301,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-2.webp" class="luna-gallery__item" data-caption="Thumper - Blue French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-2.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-2.webp"
-          alt="Thumper the French Bulldog - Photo 2"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-2.webp"
+          alt="Rex the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1296,11 +1316,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-3.webp" class="luna-gallery__item" data-caption="Thumper - Blue French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-3.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-3.webp"
-          alt="Thumper the French Bulldog - Photo 3"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-3.webp"
+          alt="Rex the French Bulldog - Photo 3"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1311,11 +1331,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-4.webp" class="luna-gallery__item" data-caption="Thumper - Blue French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-4.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-4.webp"
-          alt="Thumper the French Bulldog - Photo 4"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-4.webp"
+          alt="Rex the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1326,11 +1346,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-5.webp" class="luna-gallery__item" data-caption="Thumper - Blue French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-5.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-5.webp"
-          alt="Thumper the French Bulldog - Photo 5"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-5.webp"
+          alt="Rex the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1341,11 +1361,71 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/thumper/thumper-6.webp" class="luna-gallery__item" data-caption="Thumper - Blue French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/rex/rex-6.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/thumper/thumper-6.webp"
-          alt="Thumper the French Bulldog - Photo 6"
+          data-src="/uploads/french-bulldog-puppies/rex/rex-6.webp"
+          alt="Rex the French Bulldog - Photo 6"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/rex/rex-7.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/rex/rex-7.webp"
+          alt="Rex the French Bulldog - Photo 7"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/rex/rex-8.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/rex/rex-8.webp"
+          alt="Rex the French Bulldog - Photo 8"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/rex/rex-9.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/rex/rex-9.webp"
+          alt="Rex the French Bulldog - Photo 9"
+          class="luna-gallery__img"
+          data-uk-img
+          loading="lazy"
+        >
+        <div class="luna-gallery__overlay" aria-hidden="true">
+          <div class="luna-gallery__zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+        </div>
+      </a>
+      <a href="/uploads/french-bulldog-puppies/rex/rex-10.webp" class="luna-gallery__item" data-caption="Rex - Blue French Bulldog">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="/uploads/french-bulldog-puppies/rex/rex-10.webp"
+          alt="Rex the French Bulldog - Photo 10"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1364,27 +1444,27 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Thumper">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Rex">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Thumper</span>
+        <span class="luna-eyebrow--accent">Meet Rex</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like the bunny from Bambi, Thumper meets every new friend with a happy little bounce — and plenty of opinions.</p>
+          <p class="luna-personality__quote">Like the lovable dinosaur from Toy Story, Rex has a big heart in a little body, and all he really wants is to be your best friend.</p>
           <div class="luna-personality__body">
-            <p>Named for Bambi's best buddy, <strong>Thumper</strong> is <strong>playful, cheeky and fiercely loyal</strong>. He's the first to scramble over and say hello, the one who turns any toy into a game, and the pup who'll keep you company through every movie night.</p>
-            <p>His <strong>solid blue coat</strong> is short, velvety and even from nose to tail, broken only by a <strong>little white blaze</strong> on his chest, with tall upright ears and a pair of <strong>soft blue-grey eyes</strong>. He's sturdy and well-built, with the deep chest and square frame the breed is loved for.</p>
-            <p><strong>Happy, playful and devoted</strong>, Thumper is a friend for life. At fourteen weeks he is <strong>ready to come home now</strong>.</p>
+            <p>Named for Toy Story's gentle, big-hearted dinosaur, Rex is <strong>sweet, gentle and a little bit shy</strong>. He loves to stretch out flat on the floor, chin down and ears up, watching everyone with a soft, hopeful expression until someone comes over to say hi.</p>
+            <p>His coat is a <strong>smooth, solid blue</strong> from nose to tail, with little cream toes and a soft pink belly. His <strong>blue-gray eyes</strong> and tall, pink-lined ears give him the sweetest, most earnest face.</p>
+            <p>Gentle, sweet and big-hearted, Rex is a one-of-a-kind boy who's ready to steal your heart. He has found his furever home.</p>
           </div>
           <div class="luna-traits">
-            <span class="luna-trait">&#128048; Playful</span>
-            <span class="luna-trait">&#128540; Cheeky</span>
-            <span class="luna-trait">&#129309; Loyal</span>
-            <span class="luna-trait">&#128516; Happy</span>
-            <span class="luna-trait">&#128150; Affectionate</span>
-            <span class="luna-trait">&#9889; Spirited</span>
+            <span class="luna-trait">&#129430; Gentle</span>
+            <span class="luna-trait">&#128153; Sweet</span>
+            <span class="luna-trait">&#128150; Big-Hearted</span>
+            <span class="luna-trait">&#128524; Calm</span>
+            <span class="luna-trait">&#128164; Cuddly</span>
+            <span class="luna-trait">&#128151; Loving</span>
           </div>
         </div>
       </div>
@@ -1393,11 +1473,10 @@ html, body {
       <div class="luna-reveal luna-reveal-delay-2">
         <span class="luna-eyebrow--accent">Investment</span>
         <div class="luna-price">
-          <span class="luna-status {% include puppy-held.html mode="class" %} ef-ready" style="margin-bottom:8px;">
+          <span class="luna-status luna-status--sold" style="margin-bottom:8px;">
             <span class="luna-status__dot" aria-hidden="true"></span>
-            {% include puppy-ready.html %}
+            Found a Furever Home
           </span>
-          {% include puppy-held.html mode="note" %}
           <!-- PRICING REMOVED — A/B test later. Original: $5,500 – $7,000 -->
           <div class="luna-price__amount" style="font-size: clamp(1.6rem, 3.5vw, 2.2rem);">Inquire for Pricing</div>
           <p class="luna-price__note">Individually priced based on coat, markings &amp; overall quality</p>
@@ -1412,9 +1491,9 @@ html, body {
             <li>Deworming complete</li>
             <li>Puppy starter kit</li>
           </ul>
-          <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
+          <a href="/french-bulldog-puppies/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Thumper — Apply Now
+            See Available Pups
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1442,11 +1521,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Thumper's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Rex's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Thumper's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Rex's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1460,7 +1539,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Thumper has been thoroughly examined by a licensed veterinarian and comes with a clean bill of health.</p>
+            <p>Rex will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1484,10 +1563,10 @@ html, body {
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
             <ul>
-              <li><strong>Personality:</strong> Playful, cheeky and loyal — a solid blue boy with a happy, bouncy energy</li>
-              <li><strong>Ideal Home:</strong> Great for families with children, active couples, or homes with other furbabies</li>
+              <li><strong>Personality:</strong> Sweet, gentle and a little shy — a calm blue boy who blossoms with affection</li>
+              <li><strong>Ideal Home:</strong> A calm, loving family, city apartment or suburb, who'll give him a cozy spot and lots of cuddles</li>
               <li><strong>Training:</strong> Started on basic commands, crate training, and early socialization</li>
-              <li><strong>Energy Level:</strong> Moderate — loves a game, then a good snooze</li>
+              <li><strong>Energy Level:</strong> Low to moderate — a relaxed pup who's happiest stretched out near his people</li>
             </ul>
           </div>
         </div>
@@ -1507,10 +1586,10 @@ html, body {
               <li><strong>Breed:</strong> French Bulldog</li>
               <li><strong>Gender:</strong> Male</li>
               <li><strong>Color:</strong> Blue</li>
-              <li><strong>Eye Color:</strong> Blue-Grey</li>
-              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old (ready now)</li>
+              <li><strong>Eye Color:</strong> Blue-Gray</li>
+              <li><strong>Age:</strong> {% include puppy-age-weeks.html %} weeks old</li>
               <li><strong>Estimated Adult Weight:</strong> 25-28 lbs</li>
-              <li><strong>Date of Birth:</strong> August 15, 2026</li>
+              <li><strong>Date of Birth:</strong> October 12, 2026</li>
               <li><strong>AKC Registration:</strong> Full AKC papers included</li>
             </ul>
           </div>
@@ -1530,7 +1609,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Thumper (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Rex (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1594,15 +1673,15 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Thumper">
+<section class="luna-final-cta luna-section" aria-label="Rex found a furever home">
   <div class="luna-container luna-container--narrow luna-reveal">
-    <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Thumper Before He's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Thumper is ready to come home now — start your application today and take the first step toward bringing Thumper home.</p>
+    <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Happily Homed</span>
+    <h2 class="luna-final-cta__heading">Rex Found a Furever Home</h2>
+    <p class="luna-final-cta__sub">Rex is going home with his family — and our current pups are still looking for theirs.</p>
     <div class="luna-final-cta__buttons">
-      <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
+      <a href="/french-bulldog-puppies/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-        Apply Now
+        Meet the Available Pups
       </a>
       <button type="button" class="luna-btn luna-btn--ghost luna-btn--lg" id="luna-chat-cta" onclick="if(window.efOpenChat){window.efOpenChat()}else{window.location.href='tel:212-739-0182'}">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
@@ -1614,9 +1693,15 @@ block_title="false"
 
 
 <!-- ═══════════════════════════════════════════════════════════
-     HUBSPOT FORM
+     SOLD-STATE BLOCK — form removed; Rex is placed
      ═══════════════════════════════════════════════════════════ -->
-{% include hubspotform.html %}
+<section class="luna-section--compact" style="background: var(--luna-bg);" aria-label="Looking for a pup like Rex">
+  <div class="luna-container luna-container--narrow luna-reveal" style="text-align: center;">
+    <h2 class="luna-heading luna-heading--md">Looking for a pup like Rex?</h2>
+    <p class="luna-body">Our current pups are looking for their families right now.</p>
+    <a href="/french-bulldog-puppies/" class="luna-btn luna-btn--primary luna-btn--lg" style="margin-top: 16px;">Meet the Available Pups</a>
+  </div>
+</section>
 
 
 <!-- Bottom spacer for mobile sticky CTA bar -->
@@ -1627,11 +1712,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Thumper">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Rex">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Thumper">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Rex">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1749,17 +1834,21 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Thumper - Blue French Bulldog Puppy",
-  "description": "Meet Thumper, a solid blue French Bulldog with a velvety coat, a white chest blaze and blue-grey eyes — playful, cheeky, and loyal.",
+  "name": "Rex - Blue French Bulldog Puppy",
+  "description": "Meet Rex, a blue French Bulldog boy with a smooth blue-gray coat, cream toes and blue-gray eyes — gentle, sweet and big-hearted.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-4.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-5.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/thumper/thumper-6.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-6.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-7.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-8.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-9.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/rex/rex-10.webp"
   ],
-  "sku": "thumper-2026",
+  "sku": "rex-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
@@ -1773,14 +1862,13 @@ block_title="false"
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/thumper",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/rex",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",
     "offerCount": "1",
-    "availability": "https://schema.org/InStock",
-    "availabilityStarts": "{{ page.ready_date }}",
-    "priceValidUntil": "2026-12-31"
+    "availability": "https://schema.org/SoldOut",
+    "availabilityStarts": "{{ page.ready_date }}"
   },
   "aggregateRating": {
     "@type": "AggregateRating",
