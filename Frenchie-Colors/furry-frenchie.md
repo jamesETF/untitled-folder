@@ -75,7 +75,7 @@ What surprises most buyers is that despite the longer coat, they are not a high-
 </div>
 
 <!-- ═══════════ AVAILABLE PUPS GALLERY (boxes link to the grid; James, Dec 28, 2026) ═══════════ -->
-{% include puppy-cta-gallery.html only="eeyore,piglet,tigger" title="Meet Our Fluffy Litter" text="Tap any pup to see everyone who's available." %}
+{% include puppy-cta-gallery.html only="eeyore,piglet,tigger" title="Meet Our Newest Litter" text="Tap any pup to see everyone who's available." %}
 
 <!-- ═══════════ PUREBRED? ═══════════ -->
 <div class="uk-section uk-section-muted">
