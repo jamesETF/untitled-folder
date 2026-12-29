@@ -74,6 +74,9 @@ What surprises most buyers is that despite the longer coat, they are not a high-
 </div>
 </div>
 
+<!-- ═══════════ AVAILABLE PUPS GALLERY (boxes link to the grid; James, Dec 28, 2026) ═══════════ -->
+{% include puppy-cta-gallery.html %}
+
 <!-- ═══════════ PUREBRED? ═══════════ -->
 <div class="uk-section uk-section-muted">
 <div class="uk-container uk-container-small" markdown="1">
