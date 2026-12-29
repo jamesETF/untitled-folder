@@ -180,6 +180,9 @@ The fluffy merles and fluffy lilacs tend to get the most attention from buyers, 
 </div>
 </div>
 
+<!-- ═══════════ SECOND PUPS GALLERY, further down the page (James, Dec 28, 2026: "I wanted another gallery further down the page") ═══════════ -->
+{% include puppy-cta-gallery.html title="See Who's Ready for a Home" text="Fluffy and standard coats, all on one page. Tap any pup to see them all." bg="muted" %}
+
 <!-- ═══════════ WHY CHOOSE US + TESTIMONIAL ═══════════ -->
 <div class="uk-section uk-section-muted">
 <div class="uk-container uk-container-small" markdown="1">
