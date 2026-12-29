@@ -74,6 +74,13 @@ RUBY_VERSION = "3.2.2"
 # --- GSC 404 cleanup (March 3, 2026) ---
 # Source: GSC Page Indexing > Not Found (404) report
 
+# Pup renamed Dec 28, 2026 (was live for about an hour under the old slug)
+[[redirects]]
+  from = "/french-bulldog-puppies/tigger"
+  to = "/french-bulldog-puppies/roo"
+  status = 301
+  force = true
+
 # Old sitemaps — consolidated into single sitemap.xml
 [[redirects]]
   from = "/sitemap-blog.xml"

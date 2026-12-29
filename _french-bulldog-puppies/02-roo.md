@@ -1,9 +1,9 @@
 ---
-title: Tigger
-description: Meet Tigger, a lilac and tan French Bulldog boy with a white blaze, blue eyes and huge upright ears — cheerful, bold and full of bounce.
-subtitle: Lilac and Tan Frenchie Tigger
+title: Roo
+description: Meet Roo, a lilac and tan French Bulldog boy with a white blaze, blue eyes and huge upright ears — cheerful, bold and full of bounce.
+subtitle: Lilac and Tan Frenchie Roo
 width: full
-image: /uploads/french-bulldog-puppies/tigger/tigger-1.webp
+image: /uploads/french-bulldog-puppies/roo/roo-1.webp
 hero_focus: "30% 43%"
 topics: [Our Puppies, "Lilac and Tan French Bulldog"]
 
@@ -15,7 +15,7 @@ navbar:
   transparent_color: light
 
 parallax: false
-permalink: /french-bulldog-puppies/tigger
+permalink: /french-bulldog-puppies/roo
 hubspotneeded: true
 chat: true
 
@@ -434,7 +434,7 @@ html, body {
     grid-row: auto;
   }
 }
-/* Tigger: 1 hero + 6 thumbs in two columns (desktop). Phone keeps the single column. */
+/* Roo: 1 hero + 6 thumbs in two columns (desktop). Phone keeps the single column. */
 @media (min-width: 641px) {
   .luna-gallery.luna-gallery--split {
     grid-template-columns: 2fr 1fr 1fr;
@@ -1166,10 +1166,10 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      HERO SECTION — Full-bleed cinematic
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-hero" aria-label="Tigger hero">
+<section class="luna-hero" aria-label="Roo hero">
   <img
-    src="/uploads/french-bulldog-puppies/tigger/tigger-1.webp"
-    alt="Tigger, a Lilac and Tan French Bulldog puppy with blue eyes available from Ethical Frenchie"
+    src="/uploads/french-bulldog-puppies/roo/roo-1.webp"
+    alt="Roo, a Lilac and Tan French Bulldog puppy with blue eyes available from Ethical Frenchie"
     class="luna-hero__img"{% include puppy-hero-focus.html %}
     fetchpriority="high"
     width="1200"
@@ -1183,7 +1183,7 @@ html, body {
         {% include puppy-ready.html %}
       </span>
       <span class="luna-hero__greeting">Meet</span>
-      <h1 class="luna-hero__name">Hi, I'm Tigger!</h1>
+      <h1 class="luna-hero__name">Hi, I'm Roo!</h1>
       <p class="luna-hero__breed">Lilac and Tan French Bulldog</p>
     </div>
     <div class="luna-hero__stats">
@@ -1213,7 +1213,7 @@ html, body {
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-section--compact" style="background: var(--luna-bg);">
   <div class="luna-container luna-reveal">
-    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Tigger">
+    <ul class="luna-pills luna-pills--scroll" aria-label="Quick details about Roo">
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#128054;</span> French Bulldog</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#9794;&#65039;</span> Male</li>
       <li class="luna-pill"><span class="luna-pill__icon" aria-hidden="true">&#127912;</span> Lilac and Tan</li>
@@ -1277,14 +1277,14 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PHOTO GALLERY — Bento grid layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Tigger's photos">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Roo's photos">
   <div class="luna-container luna-reveal">
     <div class="luna-gallery luna-gallery--split" data-uk-lightbox="animation: slide">
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-1.webp" class="luna-gallery__item" style="grid-row: 1 / -1;" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-1.webp"
-          alt="Tigger the French Bulldog - Photo 1"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-1.webp"
+          alt="Roo the French Bulldog - Photo 1"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1295,11 +1295,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-2.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-2.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-2.webp"
-          alt="Tigger the French Bulldog - Photo 2"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-2.webp"
+          alt="Roo the French Bulldog - Photo 2"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1310,11 +1310,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-3.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-3.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-3.webp"
-          alt="Tigger the French Bulldog - Photo 3"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-3.webp"
+          alt="Roo the French Bulldog - Photo 3"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1325,11 +1325,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-4.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-4.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-4.webp"
-          alt="Tigger the French Bulldog - Photo 4"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-4.webp"
+          alt="Roo the French Bulldog - Photo 4"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1340,11 +1340,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-5.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-5.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-5.webp"
-          alt="Tigger the French Bulldog - Photo 5"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-5.webp"
+          alt="Roo the French Bulldog - Photo 5"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1355,11 +1355,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-6.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-6.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-6.webp"
-          alt="Tigger the French Bulldog - Photo 6"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-6.webp"
+          alt="Roo the French Bulldog - Photo 6"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1370,11 +1370,11 @@ html, body {
           </div>
         </div>
       </a>
-      <a href="/uploads/french-bulldog-puppies/tigger/tigger-7.webp" class="luna-gallery__item" data-caption="Tigger - Lilac and Tan French Bulldog">
+      <a href="/uploads/french-bulldog-puppies/roo/roo-7.webp" class="luna-gallery__item" data-caption="Roo - Lilac and Tan French Bulldog">
         <img
           src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-          data-src="/uploads/french-bulldog-puppies/tigger/tigger-7.webp"
-          alt="Tigger the French Bulldog - Photo 7"
+          data-src="/uploads/french-bulldog-puppies/roo/roo-7.webp"
+          alt="Roo the French Bulldog - Photo 7"
           class="luna-gallery__img"
           data-uk-img
           loading="lazy"
@@ -1393,19 +1393,19 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      PERSONALITY CARD + PRICE — Two column layout
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Tigger">
+<section class="luna-section" style="background: var(--luna-bg-muted);" aria-label="About Roo">
   <div class="luna-container">
     <div class="luna-two-col">
 
       <!-- Personality Card -->
       <div class="luna-reveal">
-        <span class="luna-eyebrow--accent">Meet Tigger</span>
+        <span class="luna-eyebrow--accent">Meet Roo</span>
         <div class="luna-personality">
-          <p class="luna-personality__quote">Like his namesake from the Hundred Acre Wood, Tigger is bouncy, cheerful and sure he's the only one of his kind, and with that coat he might be right.</p>
+          <p class="luna-personality__quote">Like his namesake from the Hundred Acre Wood, Roo is small, cheerful and up for any adventure, and with that coat he stands out in any crowd.</p>
           <div class="luna-personality__body">
-            <p>Named for Pooh's bounciest friend, Tigger is <strong>cheerful, bold and full of bounce</strong>. Set him down on a blanket and he plants his big paws, perks those enormous ears and looks straight at you like he's waiting for the next adventure to start.</p>
+            <p>Named for the littlest adventurer in Pooh's gang, Roo is <strong>cheerful, bold and full of bounce</strong>. Set him down on a blanket and he plants his big paws, perks those enormous ears and looks straight at you like he's waiting for the next adventure to start.</p>
             <p>His short, smooth coat is <strong>lilac and tan with white</strong>: soft lilac-gray across his head and back, tan eyebrow dots and cheeks, and a <strong>white blaze</strong> that runs from his forehead down to a white chest and white paws. <strong>Blue eyes</strong> and tall, pink-lined ears finish the look.</p>
-            <p>Bouncy, bright and friendly, Tigger will be <strong>ready to come home in early January</strong>, and his spot is open to reserve right now.</p>
+            <p>Bouncy, bright and friendly, Roo will be <strong>ready to come home in early January</strong>, and his spot is open to reserve right now.</p>
           </div>
           <div class="luna-traits">
             <span class="luna-trait">&#128047; Bouncy</span>
@@ -1443,7 +1443,7 @@ html, body {
           </ul>
           <a href="/application/" class="luna-btn luna-btn--primary luna-btn--full luna-btn--lg" style="margin-bottom:12px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            Reserve Tigger — Apply Now
+            Reserve Roo — Apply Now
           </a>
           <a href="tel:212-739-0182" class="luna-btn luna-btn--outline luna-btn--full">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1471,11 +1471,11 @@ html, body {
 <!-- ═══════════════════════════════════════════════════════════
      DETAILS ACCORDION
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-section" style="background: var(--luna-bg);" aria-label="Tigger's details">
+<section class="luna-section" style="background: var(--luna-bg);" aria-label="Roo's details">
   <div class="luna-container luna-container--narrow">
     <div class="luna-reveal" style="text-align: center; margin-bottom: 40px;">
       <span class="luna-eyebrow">Everything You Need to Know</span>
-      <h2 class="luna-heading luna-heading--lg">Tigger's Details</h2>
+      <h2 class="luna-heading luna-heading--lg">Roo's Details</h2>
     </div>
 
     <div class="luna-accordion luna-reveal" id="luna-accordion" role="region" aria-label="Puppy details accordion">
@@ -1489,7 +1489,7 @@ html, body {
         </button>
         <div class="luna-accordion__body">
           <div class="luna-accordion__body-inner">
-            <p>Tigger will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
+            <p>Roo will receive a thorough examination by a licensed veterinarian before going home and comes with a clean bill of health.</p>
             <ul>
               <li><strong>Vaccinations:</strong> Up-to-date on DHPP</li>
               <li><strong>Deworming:</strong> Completed on schedule</li>
@@ -1559,7 +1559,7 @@ html, body {
             <ul>
               <li><strong>Payment Methods:</strong> Credit/Debit Cards, PayPal, Venmo, Zelle</li>
               <li><strong>Financing:</strong> Available to approved families</li>
-              <li><strong>Deposit:</strong> Required to reserve Tigger (non-refundable, transferable to future litter)</li>
+              <li><strong>Deposit:</strong> Required to reserve Roo (non-refundable, transferable to future litter)</li>
               <li><strong>Nationwide Delivery:</strong> We hand-deliver anywhere in the U.S. and personally hand-deliver in-cabin for a safe, low-stress experience</li>
               <li><strong>Local Pickup:</strong> Available in New York or Chicago</li>
             </ul>
@@ -1623,11 +1623,11 @@ block_title="false"
 <!-- ═══════════════════════════════════════════════════════════
      FINAL CTA — Conversion section
      ═══════════════════════════════════════════════════════════ -->
-<section class="luna-final-cta luna-section" aria-label="Apply for Tigger">
+<section class="luna-final-cta luna-section" aria-label="Apply for Roo">
   <div class="luna-container luna-container--narrow luna-reveal">
     <span class="luna-eyebrow" style="color: rgba(255,255,255,0.6);">Don't Wait</span>
-    <h2 class="luna-final-cta__heading">Reserve Tigger Before He's Gone</h2>
-    <p class="luna-final-cta__sub">A puppy this special won't be available long. Tigger will be ready to come home in early January — start your application today and take the first step toward bringing Tigger home.</p>
+    <h2 class="luna-final-cta__heading">Reserve Roo Before He's Gone</h2>
+    <p class="luna-final-cta__sub">A puppy this special won't be available long. Roo will be ready to come home in early January — start your application today and take the first step toward bringing Roo home.</p>
     <div class="luna-final-cta__buttons">
       <a href="/application/" class="luna-btn luna-btn--white luna-btn--lg">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -1656,11 +1656,11 @@ block_title="false"
      STICKY CTA BAR (Mobile only)
      ═══════════════════════════════════════════════════════════ -->
 <div class="luna-cta-bar" id="luna-cta-bar" aria-label="Quick actions">
-  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Tigger">
+  <button type="button" class="luna-cta-bar__btn luna-cta-bar__btn--primary" id="luna-mobile-chat" aria-label="Message us about Roo">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Message Us
   </button>
-  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Tigger">
+  <a href="tel:212-739-0182" class="luna-cta-bar__btn luna-cta-bar__btn--secondary" aria-label="Call us about Roo">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Us
   </a>
@@ -1778,18 +1778,18 @@ block_title="false"
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "Tigger - Lilac and Tan French Bulldog Puppy",
-  "description": "Meet Tigger, a lilac and tan French Bulldog boy with a white blaze, blue eyes and huge upright ears — cheerful, bold and full of bounce.",
+  "name": "Roo - Lilac and Tan French Bulldog Puppy",
+  "description": "Meet Roo, a lilac and tan French Bulldog boy with a white blaze, blue eyes and huge upright ears — cheerful, bold and full of bounce.",
   "image": [
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-1.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-2.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-3.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-4.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-5.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-6.webp",
-    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/tigger/tigger-7.webp"
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-1.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-2.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-3.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-4.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-5.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-6.webp",
+    "https://ethicalfrenchie.com/uploads/french-bulldog-puppies/roo/roo-7.webp"
   ],
-  "sku": "tigger-2026",
+  "sku": "roo-2026",
   "productionDate": "{{ page.dob }}",
   "brand": { "@type": "Organization", "name": "Ethical Frenchie" },
   "additionalProperty": [
@@ -1803,7 +1803,7 @@ block_title="false"
   ],
   "offers": {
     "@type": "AggregateOffer",
-    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/tigger",
+    "url": "https://ethicalfrenchie.com/french-bulldog-puppies/roo",
     "priceCurrency": "USD",
     "lowPrice": "4000",
     "highPrice": "5500",
